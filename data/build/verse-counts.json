@@ -1,0 +1,858 @@
+[
+ {
+  "verse": 1,
+  "mbhVerse": 14,
+  "raw": 9,
+  "verseLabel": 14,
+  "end": 9,
+  "repaired": false
+ },
+ {
+  "verse": 2,
+  "mbhVerse": 15,
+  "raw": 17,
+  "verseLabel": 15,
+  "end": 17,
+  "repaired": false
+ },
+ {
+  "verse": 3,
+  "mbhVerse": 16,
+  "raw": 24,
+  "verseLabel": 16,
+  "end": 24,
+  "repaired": false
+ },
+ {
+  "verse": 4,
+  "mbhVerse": 17,
+  "raw": 37,
+  "verseLabel": 17,
+  "end": 37,
+  "repaired": false
+ },
+ {
+  "verse": 5,
+  "mbhVerse": 18,
+  "raw": 46,
+  "verseLabel": 18,
+  "end": 46,
+  "repaired": false
+ },
+ {
+  "verse": 6,
+  "mbhVerse": 19,
+  "raw": 55,
+  "verseLabel": 19,
+  "end": 55,
+  "repaired": false
+ },
+ {
+  "verse": 7,
+  "mbhVerse": 20,
+  "raw": 64,
+  "verseLabel": 20,
+  "end": 64,
+  "repaired": false
+ },
+ {
+  "verse": 8,
+  "mbhVerse": 21,
+  "raw": 73,
+  "verseLabel": 21,
+  "end": 73,
+  "repaired": false
+ },
+ {
+  "verse": 9,
+  "mbhVerse": 22,
+  "raw": 84,
+  "verseLabel": 22,
+  "end": 84,
+  "repaired": false
+ },
+ {
+  "verse": 10,
+  "mbhVerse": 23,
+  "raw": 94,
+  "verseLabel": 23,
+  "end": 94,
+  "repaired": false
+ },
+ {
+  "verse": 11,
+  "mbhVerse": 24,
+  "raw": 103,
+  "verseLabel": 24,
+  "end": 103,
+  "repaired": false
+ },
+ {
+  "verse": 12,
+  "mbhVerse": 25,
+  "raw": 113,
+  "verseLabel": 25,
+  "end": 113,
+  "repaired": false
+ },
+ {
+  "verse": 13,
+  "mbhVerse": 26,
+  "raw": 122,
+  "verseLabel": 26,
+  "end": 122,
+  "repaired": false
+ },
+ {
+  "verse": 14,
+  "mbhVerse": 27,
+  "raw": 132,
+  "verseLabel": 27,
+  "end": 132,
+  "repaired": false
+ },
+ {
+  "verse": 15,
+  "mbhVerse": 28,
+  "raw": 140,
+  "verseLabel": 28,
+  "end": 140,
+  "repaired": false
+ },
+ {
+  "verse": 16,
+  "mbhVerse": 29,
+  "raw": 150,
+  "verseLabel": 29,
+  "end": 150,
+  "repaired": false
+ },
+ {
+  "verse": 17,
+  "mbhVerse": 30,
+  "raw": 162,
+  "verseLabel": 30,
+  "end": 162,
+  "repaired": false
+ },
+ {
+  "verse": 18,
+  "mbhVerse": 31,
+  "raw": 172,
+  "verseLabel": 31,
+  "end": 172,
+  "repaired": false
+ },
+ {
+  "verse": 19,
+  "mbhVerse": 32,
+  "raw": 180,
+  "verseLabel": 32,
+  "end": 180,
+  "repaired": false
+ },
+ {
+  "verse": 20,
+  "mbhVerse": 33,
+  "raw": 188,
+  "verseLabel": 33,
+  "end": 188,
+  "repaired": false
+ },
+ {
+  "verse": 21,
+  "mbhVerse": 34,
+  "raw": 197,
+  "verseLabel": 34,
+  "end": 197,
+  "repaired": false
+ },
+ {
+  "verse": 22,
+  "mbhVerse": 35,
+  "raw": 208,
+  "verseLabel": 35,
+  "end": 208,
+  "repaired": false
+ },
+ {
+  "verse": 23,
+  "mbhVerse": 36,
+  "raw": 217,
+  "verseLabel": 36,
+  "end": 217,
+  "repaired": false
+ },
+ {
+  "verse": 24,
+  "mbhVerse": 37,
+  "raw": 227,
+  "verseLabel": 37,
+  "end": 227,
+  "repaired": false
+ },
+ {
+  "verse": 25,
+  "mbhVerse": 38,
+  "raw": 235,
+  "verseLabel": 38,
+  "end": 235,
+  "repaired": false
+ },
+ {
+  "verse": 26,
+  "mbhVerse": 39,
+  "raw": 246,
+  "verseLabel": 39,
+  "end": 246,
+  "repaired": false
+ },
+ {
+  "verse": 27,
+  "mbhVerse": 40,
+  "raw": 255,
+  "verseLabel": 40,
+  "end": 255,
+  "repaired": false
+ },
+ {
+  "verse": 28,
+  "mbhVerse": 41,
+  "raw": 264,
+  "verseLabel": 41,
+  "end": 264,
+  "repaired": false
+ },
+ {
+  "verse": 29,
+  "mbhVerse": 42,
+  "raw": 274,
+  "verseLabel": 42,
+  "end": 274,
+  "repaired": false
+ },
+ {
+  "verse": 30,
+  "mbhVerse": 43,
+  "raw": 282,
+  "verseLabel": 43,
+  "end": 282,
+  "repaired": false
+ },
+ {
+  "verse": 31,
+  "mbhVerse": 44,
+  "raw": 289,
+  "verseLabel": 44,
+  "end": 289,
+  "repaired": false
+ },
+ {
+  "verse": 32,
+  "mbhVerse": 45,
+  "raw": 299,
+  "verseLabel": 45,
+  "end": 299,
+  "repaired": false
+ },
+ {
+  "verse": 33,
+  "mbhVerse": 46,
+  "raw": 307,
+  "verseLabel": 46,
+  "end": 307,
+  "repaired": false
+ },
+ {
+  "verse": 34,
+  "mbhVerse": 47,
+  "raw": 317,
+  "verseLabel": 47,
+  "end": 317,
+  "repaired": false
+ },
+ {
+  "verse": 35,
+  "mbhVerse": 48,
+  "raw": 326,
+  "verseLabel": 48,
+  "end": 326,
+  "repaired": false
+ },
+ {
+  "verse": 36,
+  "mbhVerse": 49,
+  "raw": 335,
+  "verseLabel": 49,
+  "end": 335,
+  "repaired": false
+ },
+ {
+  "verse": 37,
+  "mbhVerse": 50,
+  "raw": 345,
+  "verseLabel": 50,
+  "end": 345,
+  "repaired": false
+ },
+ {
+  "verse": 38,
+  "mbhVerse": 51,
+  "raw": 354,
+  "verseLabel": 51,
+  "end": 354,
+  "repaired": false
+ },
+ {
+  "verse": 39,
+  "mbhVerse": 52,
+  "raw": 862,
+  "verseLabel": 52,
+  "end": 362,
+  "repaired": true
+ },
+ {
+  "verse": 40,
+  "mbhVerse": 53,
+  "raw": 372,
+  "verseLabel": 53,
+  "end": 372,
+  "repaired": false
+ },
+ {
+  "verse": 41,
+  "mbhVerse": 54,
+  "raw": 888,
+  "verseLabel": 14,
+  "end": 388,
+  "repaired": true
+ },
+ {
+  "verse": 42,
+  "mbhVerse": 55,
+  "raw": 393,
+  "verseLabel": 55,
+  "end": 393,
+  "repaired": false
+ },
+ {
+  "verse": 43,
+  "mbhVerse": 56,
+  "raw": 404,
+  "verseLabel": 16,
+  "end": 404,
+  "repaired": false
+ },
+ {
+  "verse": 44,
+  "mbhVerse": 57,
+  "raw": 415,
+  "verseLabel": 57,
+  "end": 415,
+  "repaired": false
+ },
+ {
+  "verse": 45,
+  "mbhVerse": 58,
+  "raw": 425,
+  "verseLabel": 58,
+  "end": 425,
+  "repaired": false
+ },
+ {
+  "verse": 46,
+  "mbhVerse": 59,
+  "raw": 434,
+  "verseLabel": 59,
+  "end": 434,
+  "repaired": false
+ },
+ {
+  "verse": 47,
+  "mbhVerse": 60,
+  "raw": 444,
+  "verseLabel": 60,
+  "end": 444,
+  "repaired": false
+ },
+ {
+  "verse": 48,
+  "mbhVerse": 61,
+  "raw": 454,
+  "verseLabel": 61,
+  "end": 454,
+  "repaired": false
+ },
+ {
+  "verse": 49,
+  "mbhVerse": 62,
+  "raw": 464,
+  "verseLabel": 62,
+  "end": 464,
+  "repaired": false
+ },
+ {
+  "verse": 50,
+  "mbhVerse": 63,
+  "raw": 474,
+  "verseLabel": 63,
+  "end": 474,
+  "repaired": false
+ },
+ {
+  "verse": 51,
+  "mbhVerse": 64,
+  "raw": 485,
+  "verseLabel": 64,
+  "end": 485,
+  "repaired": false
+ },
+ {
+  "verse": 52,
+  "mbhVerse": 65,
+  "raw": 493,
+  "verseLabel": 65,
+  "end": 493,
+  "repaired": false
+ },
+ {
+  "verse": 53,
+  "mbhVerse": 66,
+  "raw": 502,
+  "verseLabel": 66,
+  "end": 502,
+  "repaired": false
+ },
+ {
+  "verse": 54,
+  "mbhVerse": 67,
+  "raw": 512,
+  "verseLabel": 67,
+  "end": 512,
+  "repaired": false
+ },
+ {
+  "verse": 55,
+  "mbhVerse": 68,
+  "raw": 520,
+  "verseLabel": 68,
+  "end": 520,
+  "repaired": false
+ },
+ {
+  "verse": 56,
+  "mbhVerse": 69,
+  "raw": 530,
+  "verseLabel": 69,
+  "end": 530,
+  "repaired": false
+ },
+ {
+  "verse": 57,
+  "mbhVerse": 70,
+  "raw": 537,
+  "verseLabel": 70,
+  "end": 537,
+  "repaired": false
+ },
+ {
+  "verse": 58,
+  "mbhVerse": 71,
+  "raw": 546,
+  "verseLabel": 71,
+  "end": 546,
+  "repaired": false
+ },
+ {
+  "verse": 59,
+  "mbhVerse": 72,
+  "raw": 557,
+  "verseLabel": 72,
+  "end": 557,
+  "repaired": false
+ },
+ {
+  "verse": 60,
+  "mbhVerse": 73,
+  "raw": 566,
+  "verseLabel": 73,
+  "end": 566,
+  "repaired": false
+ },
+ {
+  "verse": 61,
+  "mbhVerse": 74,
+  "raw": 573,
+  "verseLabel": 74,
+  "end": 573,
+  "repaired": false
+ },
+ {
+  "verse": 62,
+  "mbhVerse": 75,
+  "raw": 585,
+  "verseLabel": 75,
+  "end": 585,
+  "repaired": false
+ },
+ {
+  "verse": 63,
+  "mbhVerse": 76,
+  "raw": 595,
+  "verseLabel": 76,
+  "end": 595,
+  "repaired": false
+ },
+ {
+  "verse": 64,
+  "mbhVerse": 77,
+  "raw": 604,
+  "verseLabel": 77,
+  "end": 604,
+  "repaired": false
+ },
+ {
+  "verse": 65,
+  "mbhVerse": 78,
+  "raw": 614,
+  "verseLabel": 78,
+  "end": 614,
+  "repaired": false
+ },
+ {
+  "verse": 66,
+  "mbhVerse": 79,
+  "raw": 623,
+  "verseLabel": 79,
+  "end": 623,
+  "repaired": false
+ },
+ {
+  "verse": 67,
+  "mbhVerse": 80,
+  "raw": 632,
+  "verseLabel": 80,
+  "end": 632,
+  "repaired": false
+ },
+ {
+  "verse": 68,
+  "mbhVerse": 81,
+  "raw": 641,
+  "verseLabel": 81,
+  "end": 641,
+  "repaired": false
+ },
+ {
+  "verse": 69,
+  "mbhVerse": 82,
+  "raw": 650,
+  "verseLabel": 82,
+  "end": 650,
+  "repaired": false
+ },
+ {
+  "verse": 70,
+  "mbhVerse": 83,
+  "raw": 660,
+  "verseLabel": 83,
+  "end": 660,
+  "repaired": false
+ },
+ {
+  "verse": 71,
+  "mbhVerse": 84,
+  "raw": 670,
+  "verseLabel": 84,
+  "end": 670,
+  "repaired": false
+ },
+ {
+  "verse": 72,
+  "mbhVerse": 85,
+  "raw": 678,
+  "verseLabel": 85,
+  "end": 678,
+  "repaired": false
+ },
+ {
+  "verse": 73,
+  "mbhVerse": 86,
+  "raw": 689,
+  "verseLabel": 86,
+  "end": 689,
+  "repaired": false
+ },
+ {
+  "verse": 74,
+  "mbhVerse": 87,
+  "raw": 698,
+  "verseLabel": 87,
+  "end": 698,
+  "repaired": false
+ },
+ {
+  "verse": 75,
+  "mbhVerse": 88,
+  "raw": 707,
+  "verseLabel": 88,
+  "end": 707,
+  "repaired": false
+ },
+ {
+  "verse": 76,
+  "mbhVerse": 89,
+  "raw": 716,
+  "verseLabel": 89,
+  "end": 716,
+  "repaired": false
+ },
+ {
+  "verse": 77,
+  "mbhVerse": 90,
+  "raw": 724,
+  "verseLabel": 90,
+  "end": 724,
+  "repaired": false
+ },
+ {
+  "verse": 78,
+  "mbhVerse": 91,
+  "raw": 736,
+  "verseLabel": 91,
+  "end": 736,
+  "repaired": false
+ },
+ {
+  "verse": 79,
+  "mbhVerse": 92,
+  "raw": 746,
+  "verseLabel": 92,
+  "end": 746,
+  "repaired": false
+ },
+ {
+  "verse": 80,
+  "mbhVerse": 93,
+  "raw": 756,
+  "verseLabel": 93,
+  "end": 756,
+  "repaired": false
+ },
+ {
+  "verse": 81,
+  "mbhVerse": 94,
+  "raw": 764,
+  "verseLabel": 94,
+  "end": 764,
+  "repaired": false
+ },
+ {
+  "verse": 82,
+  "mbhVerse": 95,
+  "raw": null,
+  "verseLabel": null,
+  "missing": true,
+  "end": null
+ },
+ {
+  "verse": 83,
+  "mbhVerse": 96,
+  "raw": null,
+  "verseLabel": null,
+  "missing": true,
+  "end": null
+ },
+ {
+  "verse": 84,
+  "mbhVerse": 97,
+  "raw": null,
+  "verseLabel": null,
+  "missing": true,
+  "end": null
+ },
+ {
+  "verse": 85,
+  "mbhVerse": 98,
+  "raw": null,
+  "verseLabel": null,
+  "missing": true,
+  "end": null
+ },
+ {
+  "verse": 86,
+  "mbhVerse": 99,
+  "raw": 772,
+  "verseLabel": 99,
+  "end": 772,
+  "repaired": false
+ },
+ {
+  "verse": 87,
+  "mbhVerse": 100,
+  "raw": 781,
+  "verseLabel": 96,
+  "end": 781,
+  "repaired": false
+ },
+ {
+  "verse": 88,
+  "mbhVerse": 101,
+  "raw": 789,
+  "verseLabel": 97,
+  "end": 789,
+  "repaired": false
+ },
+ {
+  "verse": 89,
+  "mbhVerse": 102,
+  "raw": 799,
+  "verseLabel": 98,
+  "end": 799,
+  "repaired": false
+ },
+ {
+  "verse": 90,
+  "mbhVerse": 103,
+  "raw": 806,
+  "verseLabel": 99,
+  "end": 806,
+  "repaired": false
+ },
+ {
+  "verse": 91,
+  "mbhVerse": 104,
+  "raw": 816,
+  "verseLabel": 100,
+  "end": 816,
+  "repaired": false
+ },
+ {
+  "verse": 92,
+  "mbhVerse": 105,
+  "raw": 825,
+  "verseLabel": 101,
+  "end": 825,
+  "repaired": false
+ },
+ {
+  "verse": 93,
+  "mbhVerse": 106,
+  "raw": 834,
+  "verseLabel": 102,
+  "end": 834,
+  "repaired": false
+ },
+ {
+  "verse": 94,
+  "mbhVerse": 107,
+  "raw": 846,
+  "verseLabel": 103,
+  "end": 846,
+  "repaired": false
+ },
+ {
+  "verse": 95,
+  "mbhVerse": 108,
+  "raw": 856,
+  "verseLabel": 104,
+  "end": 856,
+  "repaired": false
+ },
+ {
+  "verse": 96,
+  "mbhVerse": 109,
+  "raw": 866,
+  "verseLabel": 105,
+  "end": 866,
+  "repaired": false
+ },
+ {
+  "verse": 97,
+  "mbhVerse": 110,
+  "raw": 885,
+  "verseLabel": 107,
+  "end": 881,
+  "repaired": true
+ },
+ {
+  "verse": 98,
+  "mbhVerse": 111,
+  "raw": 895,
+  "verseLabel": 108,
+  "end": 895,
+  "repaired": false
+ },
+ {
+  "verse": 99,
+  "mbhVerse": 112,
+  "raw": 914,
+  "verseLabel": 110,
+  "end": null,
+  "repaired": true
+ },
+ {
+  "verse": 100,
+  "mbhVerse": 113,
+  "raw": 922,
+  "verseLabel": 111,
+  "end": null,
+  "repaired": true
+ },
+ {
+  "verse": 101,
+  "mbhVerse": 114,
+  "raw": 981,
+  "verseLabel": 112,
+  "end": null,
+  "repaired": true
+ },
+ {
+  "verse": 102,
+  "mbhVerse": 115,
+  "raw": 940,
+  "verseLabel": 113,
+  "end": null,
+  "repaired": true
+ },
+ {
+  "verse": 103,
+  "mbhVerse": 116,
+  "raw": 949,
+  "verseLabel": 114,
+  "end": null,
+  "repaired": true
+ },
+ {
+  "verse": 104,
+  "mbhVerse": 117,
+  "raw": 958,
+  "verseLabel": 115,
+  "end": null,
+  "repaired": true
+ },
+ {
+  "verse": 105,
+  "mbhVerse": 118,
+  "raw": 966,
+  "verseLabel": 116,
+  "end": null,
+  "repaired": true
+ },
+ {
+  "verse": 106,
+  "mbhVerse": 119,
+  "raw": 975,
+  "verseLabel": 117,
+  "end": null,
+  "repaired": true
+ },
+ {
+  "verse": 107,
+  "mbhVerse": 120,
+  "raw": 984,
+  "verseLabel": 118,
+  "end": null,
+  "repaired": true
+ }
+]

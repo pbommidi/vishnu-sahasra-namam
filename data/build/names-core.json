@@ -1,0 +1,10170 @@
+{
+ "names": [
+  {
+   "n": 1,
+   "dev": "विश्वम्",
+   "witness": {
+    "hf": 1,
+    "op": "1:1"
+   },
+   "verse": 1,
+   "inVerse": true
+  },
+  {
+   "n": 2,
+   "dev": "विष्णुः",
+   "witness": {
+    "hf": 2,
+    "op": "1:1"
+   },
+   "verse": 1,
+   "inVerse": true
+  },
+  {
+   "n": 3,
+   "dev": "वषट्कारः",
+   "witness": {
+    "hf": 3,
+    "op": "1:1"
+   },
+   "verse": 1,
+   "inVerse": true
+  },
+  {
+   "n": 4,
+   "dev": "भूतभव्यभवत्प्रभुः",
+   "witness": {
+    "hf": 4,
+    "op": "1:1"
+   },
+   "verse": 1,
+   "inVerse": true
+  },
+  {
+   "n": 5,
+   "dev": "भूतकृत्",
+   "witness": {
+    "hf": 5,
+    "op": "1:1"
+   },
+   "verse": 1,
+   "inVerse": true
+  },
+  {
+   "n": 6,
+   "dev": "भूतभृत्",
+   "witness": {
+    "hf": 6,
+    "op": "1:1"
+   },
+   "verse": 1,
+   "inVerse": true
+  },
+  {
+   "n": 7,
+   "dev": "भावः",
+   "witness": {
+    "hf": 7,
+    "op": "1:1"
+   },
+   "verse": 1,
+   "inVerse": true
+  },
+  {
+   "n": 8,
+   "dev": "भूतात्मा",
+   "witness": {
+    "hf": 8,
+    "op": "1:1"
+   },
+   "verse": 1,
+   "inVerse": true
+  },
+  {
+   "n": 9,
+   "dev": "भूतभावनः",
+   "witness": {
+    "hf": 9,
+    "op": "1:1"
+   },
+   "verse": 1,
+   "inVerse": true
+  },
+  {
+   "n": 10,
+   "dev": "पूतात्मा",
+   "witness": {
+    "hf": 10,
+    "op": "1:1"
+   },
+   "verse": 2,
+   "inVerse": true
+  },
+  {
+   "n": 11,
+   "dev": "परमात्मा",
+   "witness": {
+    "hf": 11,
+    "op": "1:1"
+   },
+   "verse": 2,
+   "inVerse": true
+  },
+  {
+   "n": 12,
+   "dev": "मुक्तानां परमा गतिः",
+   "witness": {
+    "hf": 12,
+    "op": "1:1"
+   },
+   "verse": 2,
+   "inVerse": true
+  },
+  {
+   "n": 13,
+   "dev": "अव्ययः",
+   "witness": {
+    "hf": 13,
+    "op": "1:1"
+   },
+   "verse": 2,
+   "inVerse": true
+  },
+  {
+   "n": 14,
+   "dev": "पुरुषः",
+   "witness": {
+    "hf": 14,
+    "op": "1:1"
+   },
+   "verse": 2,
+   "inVerse": true
+  },
+  {
+   "n": 15,
+   "dev": "साक्षी",
+   "witness": {
+    "hf": 15,
+    "op": "1:1"
+   },
+   "verse": 2,
+   "inVerse": true
+  },
+  {
+   "n": 16,
+   "dev": "क्षेत्रज्ञः",
+   "witness": {
+    "hf": 16,
+    "op": "1:1"
+   },
+   "verse": 2,
+   "inVerse": true
+  },
+  {
+   "n": 17,
+   "dev": "अक्षरः",
+   "witness": {
+    "hf": 17,
+    "op": "1:1"
+   },
+   "verse": 2,
+   "inVerse": true
+  },
+  {
+   "n": 18,
+   "dev": "योगः",
+   "witness": {
+    "hf": 18,
+    "op": "1:1"
+   },
+   "verse": 3,
+   "inVerse": true
+  },
+  {
+   "n": 19,
+   "dev": "योगविदां नेता",
+   "witness": {
+    "hf": 19,
+    "op": "1:1"
+   },
+   "verse": 3,
+   "inVerse": true
+  },
+  {
+   "n": 20,
+   "dev": "प्रधानपुरुषेश्वरः",
+   "witness": {
+    "hf": 20,
+    "op": "1:1"
+   },
+   "verse": 3,
+   "inVerse": true
+  },
+  {
+   "n": 21,
+   "dev": "नारसिंहवपुः",
+   "witness": {
+    "hf": 21,
+    "op": "1:1"
+   },
+   "verse": 3,
+   "inVerse": true
+  },
+  {
+   "n": 22,
+   "dev": "श्रीमान्",
+   "witness": {
+    "hf": 22,
+    "op": "1:1"
+   },
+   "verse": 3,
+   "inVerse": true
+  },
+  {
+   "n": 23,
+   "dev": "केशवः",
+   "witness": {
+    "hf": 23,
+    "op": "1:1"
+   },
+   "verse": 3,
+   "inVerse": true
+  },
+  {
+   "n": 24,
+   "dev": "पुरुषोत्तमः",
+   "witness": {
+    "hf": 24,
+    "op": "1:1"
+   },
+   "verse": 3,
+   "inVerse": true
+  },
+  {
+   "n": 25,
+   "dev": "सर्वः",
+   "witness": {
+    "hf": 25,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 26,
+   "dev": "शर्वः",
+   "witness": {
+    "hf": 26,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 27,
+   "dev": "शिवः",
+   "witness": {
+    "hf": 27,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 28,
+   "dev": "स्थाणुः",
+   "witness": {
+    "hf": 28,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 29,
+   "dev": "भूतादिः",
+   "witness": {
+    "hf": 29,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 30,
+   "dev": "निधिः",
+   "witness": {
+    "hf": 30,
+    "op": "split"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 31,
+   "dev": "अव्ययः",
+   "witness": {
+    "hf": 30,
+    "op": "split"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 32,
+   "dev": "सम्भवः",
+   "witness": {
+    "hf": 31,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 33,
+   "dev": "भावनः",
+   "witness": {
+    "hf": 32,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 34,
+   "dev": "भर्ता",
+   "witness": {
+    "hf": 33,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 35,
+   "dev": "प्रभवः",
+   "witness": {
+    "hf": 34,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 36,
+   "dev": "प्रभुः",
+   "witness": {
+    "hf": 35,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 37,
+   "dev": "ईश्वरः",
+   "witness": {
+    "hf": 36,
+    "op": "1:1"
+   },
+   "verse": 4,
+   "inVerse": true
+  },
+  {
+   "n": 38,
+   "dev": "स्वयम्भूः",
+   "witness": {
+    "hf": 37,
+    "op": "1:1"
+   },
+   "verse": 5,
+   "inVerse": true
+  },
+  {
+   "n": 39,
+   "dev": "शम्भुः",
+   "witness": {
+    "hf": 38,
+    "op": "1:1"
+   },
+   "verse": 5,
+   "inVerse": true
+  },
+  {
+   "n": 40,
+   "dev": "आदित्यः",
+   "witness": {
+    "hf": 39,
+    "op": "1:1"
+   },
+   "verse": 5,
+   "inVerse": true
+  },
+  {
+   "n": 41,
+   "dev": "पुष्कराक्षः",
+   "witness": {
+    "hf": 40,
+    "op": "1:1"
+   },
+   "verse": 5,
+   "inVerse": true
+  },
+  {
+   "n": 42,
+   "dev": "महास्वनः",
+   "witness": {
+    "hf": 41,
+    "op": "1:1"
+   },
+   "verse": 5,
+   "inVerse": true
+  },
+  {
+   "n": 43,
+   "dev": "अनादिनिधनः",
+   "witness": {
+    "hf": 42,
+    "op": "1:1"
+   },
+   "verse": 5,
+   "inVerse": true
+  },
+  {
+   "n": 44,
+   "dev": "धाता",
+   "witness": {
+    "hf": 43,
+    "op": "1:1"
+   },
+   "verse": 5,
+   "inVerse": true
+  },
+  {
+   "n": 45,
+   "dev": "विधाता",
+   "witness": {
+    "hf": 44,
+    "op": "1:1"
+   },
+   "verse": 5,
+   "inVerse": true
+  },
+  {
+   "n": 46,
+   "dev": "धातुरुत्तमः",
+   "witness": {
+    "hf": 45,
+    "op": "1:1"
+   },
+   "verse": 5,
+   "inVerse": true
+  },
+  {
+   "n": 47,
+   "dev": "अप्रमेयः",
+   "witness": {
+    "hf": 46,
+    "op": "1:1"
+   },
+   "verse": 6,
+   "inVerse": true
+  },
+  {
+   "n": 48,
+   "dev": "हृषीकेशः",
+   "witness": {
+    "hf": 47,
+    "op": "1:1"
+   },
+   "verse": 6,
+   "inVerse": true
+  },
+  {
+   "n": 49,
+   "dev": "पद्मनाभः",
+   "witness": {
+    "hf": 48,
+    "op": "1:1"
+   },
+   "verse": 6,
+   "inVerse": true
+  },
+  {
+   "n": 50,
+   "dev": "अमरप्रभुः",
+   "witness": {
+    "hf": 49,
+    "op": "1:1"
+   },
+   "verse": 6,
+   "inVerse": true
+  },
+  {
+   "n": 51,
+   "dev": "विश्वकर्मा",
+   "witness": {
+    "hf": 50,
+    "op": "1:1"
+   },
+   "verse": 6,
+   "inVerse": true
+  },
+  {
+   "n": 52,
+   "dev": "मनुः",
+   "witness": {
+    "hf": 51,
+    "op": "1:1"
+   },
+   "verse": 6,
+   "inVerse": true
+  },
+  {
+   "n": 53,
+   "dev": "त्वष्टा",
+   "witness": {
+    "hf": 52,
+    "op": "1:1"
+   },
+   "verse": 6,
+   "inVerse": true
+  },
+  {
+   "n": 54,
+   "dev": "स्थविष्ठः",
+   "witness": {
+    "hf": 53,
+    "op": "1:1"
+   },
+   "verse": 6,
+   "inVerse": true
+  },
+  {
+   "n": 55,
+   "dev": "स्थविरो ध्रुवः",
+   "witness": {
+    "hf": 54,
+    "op": "1:1"
+   },
+   "verse": 6,
+   "inVerse": true
+  },
+  {
+   "n": 56,
+   "dev": "अग्राह्यः",
+   "witness": {
+    "hf": 55,
+    "op": "1:1"
+   },
+   "verse": 7,
+   "inVerse": true
+  },
+  {
+   "n": 57,
+   "dev": "शाश्वतः",
+   "witness": {
+    "hf": 56,
+    "op": "1:1"
+   },
+   "verse": 7,
+   "inVerse": true
+  },
+  {
+   "n": 58,
+   "dev": "कृष्णः",
+   "witness": {
+    "hf": 57,
+    "op": "1:1"
+   },
+   "verse": 7,
+   "inVerse": true
+  },
+  {
+   "n": 59,
+   "dev": "लोहिताक्षः",
+   "witness": {
+    "hf": 58,
+    "op": "1:1"
+   },
+   "verse": 7,
+   "inVerse": true
+  },
+  {
+   "n": 60,
+   "dev": "प्रतर्दनः",
+   "witness": {
+    "hf": 59,
+    "op": "1:1"
+   },
+   "verse": 7,
+   "inVerse": true
+  },
+  {
+   "n": 61,
+   "dev": "प्रभूतः",
+   "witness": {
+    "hf": 60,
+    "op": "1:1"
+   },
+   "verse": 7,
+   "inVerse": true
+  },
+  {
+   "n": 62,
+   "dev": "त्रिककुब्धाम",
+   "witness": {
+    "hf": 61,
+    "op": "1:1"
+   },
+   "verse": 7,
+   "inVerse": true
+  },
+  {
+   "n": 63,
+   "dev": "पवित्रम्",
+   "witness": {
+    "hf": 62,
+    "op": "1:1"
+   },
+   "verse": 7,
+   "inVerse": true
+  },
+  {
+   "n": 64,
+   "dev": "मङ्गलं परम्",
+   "witness": {
+    "hf": 63,
+    "op": "1:1"
+   },
+   "verse": 7,
+   "inVerse": true
+  },
+  {
+   "n": 65,
+   "dev": "ईशानः",
+   "witness": {
+    "hf": 64,
+    "op": "1:1"
+   },
+   "verse": 8,
+   "inVerse": true
+  },
+  {
+   "n": 66,
+   "dev": "प्राणदः",
+   "witness": {
+    "hf": 65,
+    "op": "1:1"
+   },
+   "verse": 8,
+   "inVerse": true
+  },
+  {
+   "n": 67,
+   "dev": "प्राणः",
+   "witness": {
+    "hf": 66,
+    "op": "1:1"
+   },
+   "verse": 8,
+   "inVerse": true
+  },
+  {
+   "n": 68,
+   "dev": "ज्येष्ठः श्रेष्ठः",
+   "witness": {
+    "hf": [
+     67,
+     68
+    ],
+    "op": "merge"
+   },
+   "verse": 8,
+   "inVerse": true
+  },
+  {
+   "n": 69,
+   "dev": "प्रजापतिः",
+   "witness": {
+    "hf": 69,
+    "op": "1:1"
+   },
+   "verse": 8,
+   "inVerse": true
+  },
+  {
+   "n": 70,
+   "dev": "हिरण्यगर्भः",
+   "witness": {
+    "hf": 70,
+    "op": "1:1"
+   },
+   "verse": 8,
+   "inVerse": true
+  },
+  {
+   "n": 71,
+   "dev": "भूगर्भः",
+   "witness": {
+    "hf": 71,
+    "op": "1:1"
+   },
+   "verse": 8,
+   "inVerse": true
+  },
+  {
+   "n": 72,
+   "dev": "माधवः",
+   "witness": {
+    "hf": 72,
+    "op": "1:1"
+   },
+   "verse": 8,
+   "inVerse": true
+  },
+  {
+   "n": 73,
+   "dev": "मधुसूदनः",
+   "witness": {
+    "hf": 73,
+    "op": "1:1"
+   },
+   "verse": 8,
+   "inVerse": true
+  },
+  {
+   "n": 74,
+   "dev": "ईश्वरः",
+   "witness": {
+    "hf": 74,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 75,
+   "dev": "विक्रमी",
+   "witness": {
+    "hf": 75,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 76,
+   "dev": "धन्वी",
+   "witness": {
+    "hf": 76,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 77,
+   "dev": "मेधावी",
+   "witness": {
+    "hf": 77,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 78,
+   "dev": "विक्रमः",
+   "witness": {
+    "hf": 78,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 79,
+   "dev": "क्रमः",
+   "witness": {
+    "hf": 79,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 80,
+   "dev": "अनुत्तमः",
+   "witness": {
+    "hf": 80,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 81,
+   "dev": "दुराधर्षः",
+   "witness": {
+    "hf": 81,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 82,
+   "dev": "कृतज्ञः",
+   "witness": {
+    "hf": 82,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 83,
+   "dev": "कृतिः",
+   "witness": {
+    "hf": 83,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 84,
+   "dev": "आत्मवान्",
+   "witness": {
+    "hf": 84,
+    "op": "1:1"
+   },
+   "verse": 9,
+   "inVerse": true
+  },
+  {
+   "n": 85,
+   "dev": "सुरेशः",
+   "witness": {
+    "hf": 85,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 86,
+   "dev": "शरणम्",
+   "witness": {
+    "hf": 86,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 87,
+   "dev": "शर्म",
+   "witness": {
+    "hf": 87,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 88,
+   "dev": "विश्वरेताः",
+   "witness": {
+    "hf": 88,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 89,
+   "dev": "प्रजाभवः",
+   "witness": {
+    "hf": 89,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 90,
+   "dev": "अहः",
+   "witness": {
+    "hf": 90,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 91,
+   "dev": "संवत्सरः",
+   "witness": {
+    "hf": 91,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 92,
+   "dev": "व्यालः",
+   "witness": {
+    "hf": 92,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 93,
+   "dev": "प्रत्ययः",
+   "witness": {
+    "hf": 93,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 94,
+   "dev": "सर्वदर्शनः",
+   "witness": {
+    "hf": 94,
+    "op": "1:1"
+   },
+   "verse": 10,
+   "inVerse": true
+  },
+  {
+   "n": 95,
+   "dev": "अजः",
+   "witness": {
+    "hf": 95,
+    "op": "1:1"
+   },
+   "verse": 11,
+   "inVerse": true
+  },
+  {
+   "n": 96,
+   "dev": "सर्वेश्वरः",
+   "witness": {
+    "hf": 96,
+    "op": "1:1"
+   },
+   "verse": 11,
+   "inVerse": true
+  },
+  {
+   "n": 97,
+   "dev": "सिद्धः",
+   "witness": {
+    "hf": 97,
+    "op": "1:1"
+   },
+   "verse": 11,
+   "inVerse": true
+  },
+  {
+   "n": 98,
+   "dev": "सिद्धिः",
+   "witness": {
+    "hf": 98,
+    "op": "1:1"
+   },
+   "verse": 11,
+   "inVerse": true
+  },
+  {
+   "n": 99,
+   "dev": "सर्वादिः",
+   "witness": {
+    "hf": 99,
+    "op": "1:1"
+   },
+   "verse": 11,
+   "inVerse": true
+  },
+  {
+   "n": 100,
+   "dev": "अच्युतः",
+   "witness": {
+    "hf": 100,
+    "op": "1:1"
+   },
+   "verse": 11,
+   "inVerse": true
+  },
+  {
+   "n": 101,
+   "dev": "वृषाकपिः",
+   "witness": {
+    "hf": 101,
+    "op": "1:1"
+   },
+   "verse": 11,
+   "inVerse": true
+  },
+  {
+   "n": 102,
+   "dev": "अमेयात्मा",
+   "witness": {
+    "hf": 102,
+    "op": "1:1"
+   },
+   "verse": 11,
+   "inVerse": true
+  },
+  {
+   "n": 103,
+   "dev": "सर्वयोगविनिःसृतः",
+   "witness": {
+    "hf": 103,
+    "op": "1:1"
+   },
+   "verse": 11,
+   "inVerse": true
+  },
+  {
+   "n": 104,
+   "dev": "वसुः",
+   "witness": {
+    "hf": 104,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 105,
+   "dev": "वसुमनाः",
+   "witness": {
+    "hf": 105,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 106,
+   "dev": "सत्यः",
+   "witness": {
+    "hf": 106,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 107,
+   "dev": "समात्मा",
+   "witness": {
+    "hf": 107,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 108,
+   "dev": "असम्मितः",
+   "witness": {
+    "hf": 108,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 109,
+   "dev": "समः",
+   "witness": {
+    "hf": 109,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 110,
+   "dev": "अमोघः",
+   "witness": {
+    "hf": 110,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 111,
+   "dev": "पुण्डरीकाक्षः",
+   "witness": {
+    "hf": 111,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 112,
+   "dev": "वृषकर्मा",
+   "witness": {
+    "hf": 112,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 113,
+   "dev": "वृषाकृतिः",
+   "witness": {
+    "hf": 113,
+    "op": "1:1"
+   },
+   "verse": 12,
+   "inVerse": true
+  },
+  {
+   "n": 114,
+   "dev": "रुद्रः",
+   "witness": {
+    "hf": 114,
+    "op": "1:1"
+   },
+   "verse": 13,
+   "inVerse": true
+  },
+  {
+   "n": 115,
+   "dev": "बहुशिराः",
+   "witness": {
+    "hf": 115,
+    "op": "1:1"
+   },
+   "verse": 13,
+   "inVerse": true
+  },
+  {
+   "n": 116,
+   "dev": "बभ्रुः",
+   "witness": {
+    "hf": 116,
+    "op": "1:1"
+   },
+   "verse": 13,
+   "inVerse": true
+  },
+  {
+   "n": 117,
+   "dev": "विश्वयोनिः",
+   "witness": {
+    "hf": 117,
+    "op": "1:1"
+   },
+   "verse": 13,
+   "inVerse": true
+  },
+  {
+   "n": 118,
+   "dev": "शुचिश्रवाः",
+   "witness": {
+    "hf": 118,
+    "op": "1:1"
+   },
+   "verse": 13,
+   "inVerse": true
+  },
+  {
+   "n": 119,
+   "dev": "अमृतः",
+   "witness": {
+    "hf": 119,
+    "op": "1:1"
+   },
+   "verse": 13,
+   "inVerse": true
+  },
+  {
+   "n": 120,
+   "dev": "शाश्वतः स्थाणुः",
+   "witness": {
+    "hf": 120,
+    "op": "1:1"
+   },
+   "witnessDev": "शाश्वतस्थाणुः",
+   "variant": {
+    "recited": "शाश्वतस्थाणुः",
+    "ce": "शाश्वतः स्थाणुः",
+    "note": "CE 13.135.26c and Sastry (Sasvatassthanuh) read two words śāśvataḥ sthāṇuḥ (one name); the vulgate compounds them."
+   },
+   "verse": 13,
+   "inVerse": true
+  },
+  {
+   "n": 121,
+   "dev": "वरारोहः",
+   "witness": {
+    "hf": 121,
+    "op": "1:1"
+   },
+   "verse": 13,
+   "inVerse": true
+  },
+  {
+   "n": 122,
+   "dev": "महातपाः",
+   "witness": {
+    "hf": 122,
+    "op": "1:1"
+   },
+   "verse": 13,
+   "inVerse": true
+  },
+  {
+   "n": 123,
+   "dev": "सर्वगः",
+   "witness": {
+    "hf": 123,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 124,
+   "dev": "सर्वविद्भानुः",
+   "witness": {
+    "hf": 124,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 125,
+   "dev": "विष्वक्सेनः",
+   "witness": {
+    "hf": 125,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 126,
+   "dev": "जनार्दनः",
+   "witness": {
+    "hf": 126,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 127,
+   "dev": "वेदः",
+   "witness": {
+    "hf": 127,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 128,
+   "dev": "वेदविद्",
+   "witness": {
+    "hf": 128,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 129,
+   "dev": "अव्यङ्गः",
+   "witness": {
+    "hf": 129,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 130,
+   "dev": "वेदाङ्गः",
+   "witness": {
+    "hf": 130,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 131,
+   "dev": "वेदवित्",
+   "witness": {
+    "hf": 131,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 132,
+   "dev": "कविः",
+   "witness": {
+    "hf": 132,
+    "op": "1:1"
+   },
+   "verse": 14,
+   "inVerse": true
+  },
+  {
+   "n": 133,
+   "dev": "लोकाध्यक्षः",
+   "witness": {
+    "hf": 133,
+    "op": "1:1"
+   },
+   "verse": 15,
+   "inVerse": true
+  },
+  {
+   "n": 134,
+   "dev": "सुराध्यक्षः",
+   "witness": {
+    "hf": 134,
+    "op": "1:1"
+   },
+   "verse": 15,
+   "inVerse": true
+  },
+  {
+   "n": 135,
+   "dev": "धर्माध्यक्षः",
+   "witness": {
+    "hf": 135,
+    "op": "1:1"
+   },
+   "verse": 15,
+   "inVerse": true
+  },
+  {
+   "n": 136,
+   "dev": "कृताकृतः",
+   "witness": {
+    "hf": 136,
+    "op": "1:1"
+   },
+   "verse": 15,
+   "inVerse": true
+  },
+  {
+   "n": 137,
+   "dev": "चतुरात्मा",
+   "witness": {
+    "hf": 137,
+    "op": "1:1"
+   },
+   "verse": 15,
+   "inVerse": true
+  },
+  {
+   "n": 138,
+   "dev": "चतुर्व्यूहः",
+   "witness": {
+    "hf": 138,
+    "op": "1:1"
+   },
+   "verse": 15,
+   "inVerse": true
+  },
+  {
+   "n": 139,
+   "dev": "चतुर्दंष्ट्रः",
+   "witness": {
+    "hf": 139,
+    "op": "1:1"
+   },
+   "verse": 15,
+   "inVerse": true
+  },
+  {
+   "n": 140,
+   "dev": "चतुर्भुजः",
+   "witness": {
+    "hf": 140,
+    "op": "1:1"
+   },
+   "verse": 15,
+   "inVerse": true
+  },
+  {
+   "n": 141,
+   "dev": "भ्राजिष्णुः",
+   "witness": {
+    "hf": 141,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 142,
+   "dev": "भोजनम्",
+   "witness": {
+    "hf": 142,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 143,
+   "dev": "भोक्ता",
+   "witness": {
+    "hf": 143,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 144,
+   "dev": "सहिष्णुः",
+   "witness": {
+    "hf": 144,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 145,
+   "dev": "जगदादिजः",
+   "witness": {
+    "hf": 145,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 146,
+   "dev": "अनघः",
+   "witness": {
+    "hf": 146,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 147,
+   "dev": "विजयः",
+   "witness": {
+    "hf": 147,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 148,
+   "dev": "जेता",
+   "witness": {
+    "hf": 148,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 149,
+   "dev": "विश्वयोनिः",
+   "witness": {
+    "hf": 149,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 150,
+   "dev": "पुनर्वसुः",
+   "witness": {
+    "hf": 150,
+    "op": "1:1"
+   },
+   "verse": 16,
+   "inVerse": true
+  },
+  {
+   "n": 151,
+   "dev": "उपेन्द्रः",
+   "witness": {
+    "hf": 151,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 152,
+   "dev": "वामनः",
+   "witness": {
+    "hf": 152,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 153,
+   "dev": "प्रांशुः",
+   "witness": {
+    "hf": 153,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 154,
+   "dev": "अमोघः",
+   "witness": {
+    "hf": 154,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 155,
+   "dev": "शुचिः",
+   "witness": {
+    "hf": 155,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 156,
+   "dev": "ऊर्जितः",
+   "witness": {
+    "hf": 156,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 157,
+   "dev": "अतीन्द्रः",
+   "witness": {
+    "hf": 157,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 158,
+   "dev": "संग्रहः",
+   "witness": {
+    "hf": 158,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 159,
+   "dev": "सर्गः",
+   "witness": {
+    "hf": 159,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 160,
+   "dev": "धृतात्मा",
+   "witness": {
+    "hf": 160,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 161,
+   "dev": "नियमः",
+   "witness": {
+    "hf": 161,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 162,
+   "dev": "यमः",
+   "witness": {
+    "hf": 162,
+    "op": "1:1"
+   },
+   "verse": 17,
+   "inVerse": true
+  },
+  {
+   "n": 163,
+   "dev": "वेद्यः",
+   "witness": {
+    "hf": 163,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 164,
+   "dev": "वैद्यः",
+   "witness": {
+    "hf": 164,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 165,
+   "dev": "सदायोगी",
+   "witness": {
+    "hf": 165,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 166,
+   "dev": "वीरहा",
+   "witness": {
+    "hf": 166,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 167,
+   "dev": "माधवः",
+   "witness": {
+    "hf": 167,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 168,
+   "dev": "मधुः",
+   "witness": {
+    "hf": 168,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 169,
+   "dev": "अतीन्द्रियः",
+   "witness": {
+    "hf": 169,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 170,
+   "dev": "महामायः",
+   "witness": {
+    "hf": 170,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 171,
+   "dev": "महोत्साहः",
+   "witness": {
+    "hf": 171,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 172,
+   "dev": "महाबलः",
+   "witness": {
+    "hf": 172,
+    "op": "1:1"
+   },
+   "verse": 18,
+   "inVerse": true
+  },
+  {
+   "n": 173,
+   "dev": "महाबुद्धिः",
+   "witness": {
+    "hf": 173,
+    "op": "1:1"
+   },
+   "verse": 19,
+   "inVerse": true
+  },
+  {
+   "n": 174,
+   "dev": "महावीर्यः",
+   "witness": {
+    "hf": 174,
+    "op": "1:1"
+   },
+   "verse": 19,
+   "inVerse": true
+  },
+  {
+   "n": 175,
+   "dev": "महाशक्तिः",
+   "witness": {
+    "hf": 175,
+    "op": "1:1"
+   },
+   "verse": 19,
+   "inVerse": true
+  },
+  {
+   "n": 176,
+   "dev": "महाद्युतिः",
+   "witness": {
+    "hf": 176,
+    "op": "1:1"
+   },
+   "verse": 19,
+   "inVerse": true
+  },
+  {
+   "n": 177,
+   "dev": "अनिर्देश्यवपुः",
+   "witness": {
+    "hf": 177,
+    "op": "1:1"
+   },
+   "verse": 19,
+   "inVerse": true
+  },
+  {
+   "n": 178,
+   "dev": "श्रीमान्",
+   "witness": {
+    "hf": 178,
+    "op": "1:1"
+   },
+   "verse": 19,
+   "inVerse": true
+  },
+  {
+   "n": 179,
+   "dev": "अमेयात्मा",
+   "witness": {
+    "hf": 179,
+    "op": "1:1"
+   },
+   "verse": 19,
+   "inVerse": true
+  },
+  {
+   "n": 180,
+   "dev": "महाद्रिधृक्",
+   "witness": {
+    "hf": 180,
+    "op": "1:1"
+   },
+   "verse": 19,
+   "inVerse": true
+  },
+  {
+   "n": 181,
+   "dev": "महेष्वासः",
+   "witness": {
+    "hf": 181,
+    "op": "1:1"
+   },
+   "verse": 20,
+   "inVerse": true
+  },
+  {
+   "n": 182,
+   "dev": "महीभर्ता",
+   "witness": {
+    "hf": 182,
+    "op": "1:1"
+   },
+   "verse": 20,
+   "inVerse": true
+  },
+  {
+   "n": 183,
+   "dev": "श्रीनिवासः",
+   "witness": {
+    "hf": 183,
+    "op": "1:1"
+   },
+   "verse": 20,
+   "inVerse": true
+  },
+  {
+   "n": 184,
+   "dev": "सतां गतिः",
+   "witness": {
+    "hf": 184,
+    "op": "1:1"
+   },
+   "verse": 20,
+   "inVerse": true
+  },
+  {
+   "n": 185,
+   "dev": "अनिरुद्धः",
+   "witness": {
+    "hf": 185,
+    "op": "1:1"
+   },
+   "verse": 20,
+   "inVerse": true
+  },
+  {
+   "n": 186,
+   "dev": "सुरानन्दः",
+   "witness": {
+    "hf": 186,
+    "op": "1:1"
+   },
+   "verse": 20,
+   "inVerse": true
+  },
+  {
+   "n": 187,
+   "dev": "गोविन्दः",
+   "witness": {
+    "hf": 187,
+    "op": "1:1"
+   },
+   "verse": 20,
+   "inVerse": true
+  },
+  {
+   "n": 188,
+   "dev": "गोविदां पतिः",
+   "witness": {
+    "hf": 188,
+    "op": "1:1"
+   },
+   "verse": 20,
+   "inVerse": true
+  },
+  {
+   "n": 189,
+   "dev": "मरीचिः",
+   "witness": {
+    "hf": 189,
+    "op": "1:1"
+   },
+   "verse": 21,
+   "inVerse": true
+  },
+  {
+   "n": 190,
+   "dev": "दमनः",
+   "witness": {
+    "hf": 190,
+    "op": "1:1"
+   },
+   "verse": 21,
+   "inVerse": true
+  },
+  {
+   "n": 191,
+   "dev": "हंसः",
+   "witness": {
+    "hf": 191,
+    "op": "1:1"
+   },
+   "verse": 21,
+   "inVerse": true
+  },
+  {
+   "n": 192,
+   "dev": "सुपर्णः",
+   "witness": {
+    "hf": 192,
+    "op": "1:1"
+   },
+   "verse": 21,
+   "inVerse": true
+  },
+  {
+   "n": 193,
+   "dev": "भुजगोत्तमः",
+   "witness": {
+    "hf": 193,
+    "op": "1:1"
+   },
+   "verse": 21,
+   "inVerse": true
+  },
+  {
+   "n": 194,
+   "dev": "हिरण्यनाभः",
+   "witness": {
+    "hf": 194,
+    "op": "1:1"
+   },
+   "verse": 21,
+   "inVerse": true
+  },
+  {
+   "n": 195,
+   "dev": "सुतपाः",
+   "witness": {
+    "hf": 195,
+    "op": "1:1"
+   },
+   "verse": 21,
+   "inVerse": true
+  },
+  {
+   "n": 196,
+   "dev": "पद्मनाभः",
+   "witness": {
+    "hf": 196,
+    "op": "1:1"
+   },
+   "verse": 21,
+   "inVerse": true
+  },
+  {
+   "n": 197,
+   "dev": "प्रजापतिः",
+   "witness": {
+    "hf": 197,
+    "op": "1:1"
+   },
+   "verse": 21,
+   "inVerse": true
+  },
+  {
+   "n": 198,
+   "dev": "अमृत्युः",
+   "witness": {
+    "hf": 198,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 199,
+   "dev": "सर्वदृक्",
+   "witness": {
+    "hf": 199,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 200,
+   "dev": "सिंहः",
+   "witness": {
+    "hf": 200,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 201,
+   "dev": "सन्धाता",
+   "witness": {
+    "hf": 201,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 202,
+   "dev": "सन्धिमान्",
+   "witness": {
+    "hf": 202,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 203,
+   "dev": "स्थिरः",
+   "witness": {
+    "hf": 203,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 204,
+   "dev": "अजः",
+   "witness": {
+    "hf": 204,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 205,
+   "dev": "दुर्मर्षणः",
+   "witness": {
+    "hf": 205,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 206,
+   "dev": "शास्ता",
+   "witness": {
+    "hf": 206,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 207,
+   "dev": "विश्रुतात्मा",
+   "witness": {
+    "hf": 207,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 208,
+   "dev": "सुरारिहा",
+   "witness": {
+    "hf": 208,
+    "op": "1:1"
+   },
+   "verse": 22,
+   "inVerse": true
+  },
+  {
+   "n": 209,
+   "dev": "गुरुः",
+   "witness": {
+    "hf": 209,
+    "op": "1:1"
+   },
+   "verse": 23,
+   "inVerse": true
+  },
+  {
+   "n": 210,
+   "dev": "गुरुतमः",
+   "witness": {
+    "hf": 210,
+    "op": "1:1"
+   },
+   "verse": 23,
+   "inVerse": true
+  },
+  {
+   "n": 211,
+   "dev": "धाम",
+   "witness": {
+    "hf": 211,
+    "op": "1:1"
+   },
+   "verse": 23,
+   "inVerse": true
+  },
+  {
+   "n": 212,
+   "dev": "सत्यः",
+   "witness": {
+    "hf": 212,
+    "op": "1:1"
+   },
+   "witnessDev": "सत्यम्",
+   "correction": "Witness सत्यम्; verse (सत्यः सत्यपराक्रमः), CE 13.135.36a and Sastry (Satyah) read सत्यः.",
+   "verse": 23,
+   "inVerse": true
+  },
+  {
+   "n": 213,
+   "dev": "सत्यपराक्रमः",
+   "witness": {
+    "hf": 213,
+    "op": "1:1"
+   },
+   "verse": 23,
+   "inVerse": true
+  },
+  {
+   "n": 214,
+   "dev": "निमिषः",
+   "witness": {
+    "hf": 214,
+    "op": "1:1"
+   },
+   "verse": 23,
+   "inVerse": true
+  },
+  {
+   "n": 215,
+   "dev": "अनिमिषः",
+   "witness": {
+    "hf": 215,
+    "op": "1:1"
+   },
+   "verse": 23,
+   "inVerse": true
+  },
+  {
+   "n": 216,
+   "dev": "स्रग्वी",
+   "witness": {
+    "hf": 216,
+    "op": "1:1"
+   },
+   "verse": 23,
+   "inVerse": true
+  },
+  {
+   "n": 217,
+   "dev": "वाचस्पतिरुदारधीः",
+   "witness": {
+    "hf": 217,
+    "op": "1:1"
+   },
+   "verse": 23,
+   "inVerse": true
+  },
+  {
+   "n": 218,
+   "dev": "अग्रणीः",
+   "witness": {
+    "hf": 218,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 219,
+   "dev": "ग्रामणीः",
+   "witness": {
+    "hf": 219,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 220,
+   "dev": "श्रीमान्",
+   "witness": {
+    "hf": 220,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 221,
+   "dev": "न्यायः",
+   "witness": {
+    "hf": 221,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 222,
+   "dev": "नेता",
+   "witness": {
+    "hf": 222,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 223,
+   "dev": "समीरणः",
+   "witness": {
+    "hf": 223,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 224,
+   "dev": "सहस्रमूर्धा",
+   "witness": {
+    "hf": 224,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 225,
+   "dev": "विश्वात्मा",
+   "witness": {
+    "hf": 225,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 226,
+   "dev": "सहस्राक्षः",
+   "witness": {
+    "hf": 226,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 227,
+   "dev": "सहस्रपात्",
+   "witness": {
+    "hf": 227,
+    "op": "1:1"
+   },
+   "verse": 24,
+   "inVerse": true
+  },
+  {
+   "n": 228,
+   "dev": "आवर्तनः",
+   "witness": {
+    "hf": 228,
+    "op": "1:1"
+   },
+   "verse": 25,
+   "inVerse": true
+  },
+  {
+   "n": 229,
+   "dev": "निवृत्तात्मा",
+   "witness": {
+    "hf": 229,
+    "op": "1:1"
+   },
+   "verse": 25,
+   "inVerse": true
+  },
+  {
+   "n": 230,
+   "dev": "संवृतः",
+   "witness": {
+    "hf": 230,
+    "op": "1:1"
+   },
+   "verse": 25,
+   "inVerse": true
+  },
+  {
+   "n": 231,
+   "dev": "संप्रमर्दनः",
+   "witness": {
+    "hf": 231,
+    "op": "1:1"
+   },
+   "verse": 25,
+   "inVerse": true
+  },
+  {
+   "n": 232,
+   "dev": "अहःसंवर्तकः",
+   "witness": {
+    "hf": 232,
+    "op": "1:1"
+   },
+   "verse": 25,
+   "inVerse": true
+  },
+  {
+   "n": 233,
+   "dev": "वह्निः",
+   "witness": {
+    "hf": 233,
+    "op": "1:1"
+   },
+   "verse": 25,
+   "inVerse": true
+  },
+  {
+   "n": 234,
+   "dev": "अनिलः",
+   "witness": {
+    "hf": 234,
+    "op": "1:1"
+   },
+   "verse": 25,
+   "inVerse": true
+  },
+  {
+   "n": 235,
+   "dev": "धरणीधरः",
+   "witness": {
+    "hf": 235,
+    "op": "1:1"
+   },
+   "verse": 25,
+   "inVerse": true
+  },
+  {
+   "n": 236,
+   "dev": "सुप्रसादः",
+   "witness": {
+    "hf": 236,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 237,
+   "dev": "प्रसन्नात्मा",
+   "witness": {
+    "hf": 237,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 238,
+   "dev": "विश्वधृक्",
+   "witness": {
+    "hf": 238,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 239,
+   "dev": "विश्वभुक्",
+   "witness": {
+    "hf": 239,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 240,
+   "dev": "विभुः",
+   "witness": {
+    "hf": 240,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 241,
+   "dev": "सत्कर्ता",
+   "witness": {
+    "hf": 241,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 242,
+   "dev": "सत्कृतः",
+   "witness": {
+    "hf": 242,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 243,
+   "dev": "साधुः",
+   "witness": {
+    "hf": 243,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 244,
+   "dev": "जह्नुः",
+   "witness": {
+    "hf": 244,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 245,
+   "dev": "नारायणः",
+   "witness": {
+    "hf": 245,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 246,
+   "dev": "नरः",
+   "witness": {
+    "hf": 246,
+    "op": "1:1"
+   },
+   "verse": 26,
+   "inVerse": true
+  },
+  {
+   "n": 247,
+   "dev": "असंख्येयः",
+   "witness": {
+    "hf": 247,
+    "op": "1:1"
+   },
+   "verse": 27,
+   "inVerse": true
+  },
+  {
+   "n": 248,
+   "dev": "अप्रमेयात्मा",
+   "witness": {
+    "hf": 248,
+    "op": "1:1"
+   },
+   "verse": 27,
+   "inVerse": true
+  },
+  {
+   "n": 249,
+   "dev": "विशिष्टः",
+   "witness": {
+    "hf": 249,
+    "op": "1:1"
+   },
+   "verse": 27,
+   "inVerse": true
+  },
+  {
+   "n": 250,
+   "dev": "शिष्टकृत्",
+   "witness": {
+    "hf": 250,
+    "op": "1:1"
+   },
+   "verse": 27,
+   "inVerse": true
+  },
+  {
+   "n": 251,
+   "dev": "शुचिः",
+   "witness": {
+    "hf": 251,
+    "op": "1:1"
+   },
+   "verse": 27,
+   "inVerse": true
+  },
+  {
+   "n": 252,
+   "dev": "सिद्धार्थः",
+   "witness": {
+    "hf": 252,
+    "op": "1:1"
+   },
+   "verse": 27,
+   "inVerse": true
+  },
+  {
+   "n": 253,
+   "dev": "सिद्धसङ्कल्पः",
+   "witness": {
+    "hf": 253,
+    "op": "1:1"
+   },
+   "verse": 27,
+   "inVerse": true
+  },
+  {
+   "n": 254,
+   "dev": "सिद्धिदः",
+   "witness": {
+    "hf": 254,
+    "op": "1:1"
+   },
+   "verse": 27,
+   "inVerse": true
+  },
+  {
+   "n": 255,
+   "dev": "सिद्धिसाधनः",
+   "witness": {
+    "hf": 255,
+    "op": "1:1"
+   },
+   "verse": 27,
+   "inVerse": true
+  },
+  {
+   "n": 256,
+   "dev": "वृषाही",
+   "witness": {
+    "hf": 256,
+    "op": "1:1"
+   },
+   "verse": 28,
+   "inVerse": true
+  },
+  {
+   "n": 257,
+   "dev": "वृषभः",
+   "witness": {
+    "hf": 257,
+    "op": "1:1"
+   },
+   "verse": 28,
+   "inVerse": true
+  },
+  {
+   "n": 258,
+   "dev": "विष्णुः",
+   "witness": {
+    "hf": 258,
+    "op": "1:1"
+   },
+   "verse": 28,
+   "inVerse": true
+  },
+  {
+   "n": 259,
+   "dev": "वृषपर्वा",
+   "witness": {
+    "hf": 259,
+    "op": "1:1"
+   },
+   "verse": 28,
+   "inVerse": true
+  },
+  {
+   "n": 260,
+   "dev": "वृषोदरः",
+   "witness": {
+    "hf": 260,
+    "op": "1:1"
+   },
+   "verse": 28,
+   "inVerse": true
+  },
+  {
+   "n": 261,
+   "dev": "वर्धनः",
+   "witness": {
+    "hf": 261,
+    "op": "1:1"
+   },
+   "verse": 28,
+   "inVerse": true
+  },
+  {
+   "n": 262,
+   "dev": "वर्धमानः",
+   "witness": {
+    "hf": 262,
+    "op": "1:1"
+   },
+   "witnessDev": "वर्तमानः",
+   "correction": "Witness typo वर्तमानः; verse, CE 13.135.41c and Sastry (Vardhamanah) read वर्धमानः.",
+   "verse": 28,
+   "inVerse": true
+  },
+  {
+   "n": 263,
+   "dev": "विविक्तः",
+   "witness": {
+    "hf": 263,
+    "op": "1:1"
+   },
+   "verse": 28,
+   "inVerse": true
+  },
+  {
+   "n": 264,
+   "dev": "श्रुतिसागरः",
+   "witness": {
+    "hf": 264,
+    "op": "1:1"
+   },
+   "verse": 28,
+   "inVerse": true
+  },
+  {
+   "n": 265,
+   "dev": "सुभुजः",
+   "witness": {
+    "hf": 265,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 266,
+   "dev": "दुर्धरः",
+   "witness": {
+    "hf": 266,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 267,
+   "dev": "वाग्मी",
+   "witness": {
+    "hf": 267,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 268,
+   "dev": "महेन्द्रः",
+   "witness": {
+    "hf": 268,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 269,
+   "dev": "वसुदः",
+   "witness": {
+    "hf": 269,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 270,
+   "dev": "वसुः",
+   "witness": {
+    "hf": 270,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 271,
+   "dev": "नैकरूपः",
+   "witness": {
+    "hf": 271,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 272,
+   "dev": "बृहद्रूपः",
+   "witness": {
+    "hf": 272,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 273,
+   "dev": "शिपिविष्टः",
+   "witness": {
+    "hf": 273,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 274,
+   "dev": "प्रकाशनः",
+   "witness": {
+    "hf": 274,
+    "op": "1:1"
+   },
+   "verse": 29,
+   "inVerse": true
+  },
+  {
+   "n": 275,
+   "dev": "ओजस्तेजोद्युतिधरः",
+   "witness": {
+    "hf": 275,
+    "op": "1:1"
+   },
+   "verse": 30,
+   "inVerse": true
+  },
+  {
+   "n": 276,
+   "dev": "प्रकाशात्मा",
+   "witness": {
+    "hf": 276,
+    "op": "1:1"
+   },
+   "verse": 30,
+   "inVerse": true
+  },
+  {
+   "n": 277,
+   "dev": "प्रतापनः",
+   "witness": {
+    "hf": 277,
+    "op": "1:1"
+   },
+   "verse": 30,
+   "inVerse": true
+  },
+  {
+   "n": 278,
+   "dev": "ऋद्धः",
+   "witness": {
+    "hf": 278,
+    "op": "1:1"
+   },
+   "verse": 30,
+   "inVerse": true
+  },
+  {
+   "n": 279,
+   "dev": "स्पष्टाक्षरः",
+   "witness": {
+    "hf": 279,
+    "op": "1:1"
+   },
+   "verse": 30,
+   "inVerse": true
+  },
+  {
+   "n": 280,
+   "dev": "मन्त्रः",
+   "witness": {
+    "hf": 280,
+    "op": "1:1"
+   },
+   "verse": 30,
+   "inVerse": true
+  },
+  {
+   "n": 281,
+   "dev": "चन्द्रांशुः",
+   "witness": {
+    "hf": 281,
+    "op": "1:1"
+   },
+   "verse": 30,
+   "inVerse": true
+  },
+  {
+   "n": 282,
+   "dev": "भास्करद्युतिः",
+   "witness": {
+    "hf": 282,
+    "op": "1:1"
+   },
+   "verse": 30,
+   "inVerse": true
+  },
+  {
+   "n": 283,
+   "dev": "अमृतांशूद्भवः",
+   "witness": {
+    "hf": 283,
+    "op": "1:1"
+   },
+   "verse": 31,
+   "inVerse": true
+  },
+  {
+   "n": 284,
+   "dev": "भानुः",
+   "witness": {
+    "hf": 284,
+    "op": "1:1"
+   },
+   "verse": 31,
+   "inVerse": true
+  },
+  {
+   "n": 285,
+   "dev": "शशबिन्दुः",
+   "witness": {
+    "hf": 285,
+    "op": "1:1"
+   },
+   "verse": 31,
+   "inVerse": true
+  },
+  {
+   "n": 286,
+   "dev": "सुरेश्वरः",
+   "witness": {
+    "hf": 286,
+    "op": "1:1"
+   },
+   "verse": 31,
+   "inVerse": true
+  },
+  {
+   "n": 287,
+   "dev": "औषधम्",
+   "witness": {
+    "hf": 287,
+    "op": "1:1"
+   },
+   "verse": 31,
+   "inVerse": true
+  },
+  {
+   "n": 288,
+   "dev": "जगतः सेतुः",
+   "witness": {
+    "hf": 288,
+    "op": "1:1"
+   },
+   "verse": 31,
+   "inVerse": true
+  },
+  {
+   "n": 289,
+   "dev": "सत्यधर्मपराक्रमः",
+   "witness": {
+    "hf": 289,
+    "op": "1:1"
+   },
+   "verse": 31,
+   "inVerse": true
+  },
+  {
+   "n": 290,
+   "dev": "भूतभव्यभवन्नाथः",
+   "witness": {
+    "hf": 290,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 291,
+   "dev": "पवनः",
+   "witness": {
+    "hf": 291,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 292,
+   "dev": "पावनः",
+   "witness": {
+    "hf": 292,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 293,
+   "dev": "अनलः",
+   "witness": {
+    "hf": 293,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 294,
+   "dev": "कामहा",
+   "witness": {
+    "hf": 294,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 295,
+   "dev": "कामकृत्",
+   "witness": {
+    "hf": 295,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 296,
+   "dev": "कान्तः",
+   "witness": {
+    "hf": 296,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 297,
+   "dev": "कामः",
+   "witness": {
+    "hf": 297,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 298,
+   "dev": "कामप्रदः",
+   "witness": {
+    "hf": 298,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 299,
+   "dev": "प्रभुः",
+   "witness": {
+    "hf": 299,
+    "op": "1:1"
+   },
+   "verse": 32,
+   "inVerse": true
+  },
+  {
+   "n": 300,
+   "dev": "युगादिकृत्",
+   "witness": {
+    "hf": 300,
+    "op": "1:1"
+   },
+   "verse": 33,
+   "inVerse": true
+  },
+  {
+   "n": 301,
+   "dev": "युगावर्तः",
+   "witness": {
+    "hf": 301,
+    "op": "1:1"
+   },
+   "verse": 33,
+   "inVerse": true
+  },
+  {
+   "n": 302,
+   "dev": "नैकमायः",
+   "witness": {
+    "hf": 302,
+    "op": "1:1"
+   },
+   "verse": 33,
+   "inVerse": true
+  },
+  {
+   "n": 303,
+   "dev": "महाशनः",
+   "witness": {
+    "hf": 303,
+    "op": "1:1"
+   },
+   "verse": 33,
+   "inVerse": true
+  },
+  {
+   "n": 304,
+   "dev": "अदृश्यः",
+   "witness": {
+    "hf": 304,
+    "op": "1:1"
+   },
+   "verse": 33,
+   "inVerse": true
+  },
+  {
+   "n": 305,
+   "dev": "व्यक्तरूपः",
+   "witness": {
+    "hf": 305,
+    "op": "1:1"
+   },
+   "verse": 33,
+   "inVerse": true
+  },
+  {
+   "n": 306,
+   "dev": "सहस्रजित्",
+   "witness": {
+    "hf": 306,
+    "op": "1:1"
+   },
+   "verse": 33,
+   "inVerse": true
+  },
+  {
+   "n": 307,
+   "dev": "अनन्तजित्",
+   "witness": {
+    "hf": 307,
+    "op": "1:1"
+   },
+   "verse": 33,
+   "inVerse": true
+  },
+  {
+   "n": 308,
+   "dev": "इष्टः",
+   "witness": {
+    "hf": 308,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 309,
+   "dev": "अविशिष्टः",
+   "witness": {
+    "hf": 309,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 310,
+   "dev": "शिष्टेष्टः",
+   "witness": {
+    "hf": 310,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 311,
+   "dev": "शिखण्डी",
+   "witness": {
+    "hf": 311,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 312,
+   "dev": "नहुषः",
+   "witness": {
+    "hf": 312,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 313,
+   "dev": "वृषः",
+   "witness": {
+    "hf": 313,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 314,
+   "dev": "क्रोधहा",
+   "witness": {
+    "hf": 314,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 315,
+   "dev": "क्रोधकृत्कर्ता",
+   "witness": {
+    "hf": 315,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 316,
+   "dev": "विश्वबाहुः",
+   "witness": {
+    "hf": 316,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 317,
+   "dev": "महीधरः",
+   "witness": {
+    "hf": 317,
+    "op": "1:1"
+   },
+   "verse": 34,
+   "inVerse": true
+  },
+  {
+   "n": 318,
+   "dev": "अच्युतः",
+   "witness": {
+    "hf": 318,
+    "op": "1:1"
+   },
+   "verse": 35,
+   "inVerse": true
+  },
+  {
+   "n": 319,
+   "dev": "प्रथितः",
+   "witness": {
+    "hf": 319,
+    "op": "1:1"
+   },
+   "verse": 35,
+   "inVerse": true
+  },
+  {
+   "n": 320,
+   "dev": "प्राणः",
+   "witness": {
+    "hf": 320,
+    "op": "1:1"
+   },
+   "verse": 35,
+   "inVerse": true
+  },
+  {
+   "n": 321,
+   "dev": "प्राणदः",
+   "witness": {
+    "hf": 321,
+    "op": "1:1"
+   },
+   "verse": 35,
+   "inVerse": true
+  },
+  {
+   "n": 322,
+   "dev": "वासवानुजः",
+   "witness": {
+    "hf": 322,
+    "op": "1:1"
+   },
+   "verse": 35,
+   "inVerse": true
+  },
+  {
+   "n": 323,
+   "dev": "अपां निधिः",
+   "witness": {
+    "hf": 323,
+    "op": "1:1"
+   },
+   "verse": 35,
+   "inVerse": true
+  },
+  {
+   "n": 324,
+   "dev": "अधिष्ठानम्",
+   "witness": {
+    "hf": 324,
+    "op": "1:1"
+   },
+   "verse": 35,
+   "inVerse": true
+  },
+  {
+   "n": 325,
+   "dev": "अप्रमत्तः",
+   "witness": {
+    "hf": 325,
+    "op": "1:1"
+   },
+   "verse": 35,
+   "inVerse": true
+  },
+  {
+   "n": 326,
+   "dev": "प्रतिष्ठितः",
+   "witness": {
+    "hf": 326,
+    "op": "1:1"
+   },
+   "verse": 35,
+   "inVerse": true
+  },
+  {
+   "n": 327,
+   "dev": "स्कन्दः",
+   "witness": {
+    "hf": 327,
+    "op": "1:1"
+   },
+   "verse": 36,
+   "inVerse": true
+  },
+  {
+   "n": 328,
+   "dev": "स्कन्दधरः",
+   "witness": {
+    "hf": 328,
+    "op": "1:1"
+   },
+   "verse": 36,
+   "inVerse": true
+  },
+  {
+   "n": 329,
+   "dev": "धुर्यः",
+   "witness": {
+    "hf": 329,
+    "op": "1:1"
+   },
+   "verse": 36,
+   "inVerse": true
+  },
+  {
+   "n": 330,
+   "dev": "वरदः",
+   "witness": {
+    "hf": 330,
+    "op": "1:1"
+   },
+   "verse": 36,
+   "inVerse": true
+  },
+  {
+   "n": 331,
+   "dev": "वायुवाहनः",
+   "witness": {
+    "hf": 331,
+    "op": "1:1"
+   },
+   "verse": 36,
+   "inVerse": true
+  },
+  {
+   "n": 332,
+   "dev": "वासुदेवः",
+   "witness": {
+    "hf": 332,
+    "op": "1:1"
+   },
+   "verse": 36,
+   "inVerse": true
+  },
+  {
+   "n": 333,
+   "dev": "बृहद्भानुः",
+   "witness": {
+    "hf": 333,
+    "op": "1:1"
+   },
+   "verse": 36,
+   "inVerse": true
+  },
+  {
+   "n": 334,
+   "dev": "आदिदेवः",
+   "witness": {
+    "hf": 334,
+    "op": "1:1"
+   },
+   "verse": 36,
+   "inVerse": true
+  },
+  {
+   "n": 335,
+   "dev": "पुरन्दरः",
+   "witness": {
+    "hf": 335,
+    "op": "1:1"
+   },
+   "verse": 36,
+   "inVerse": true
+  },
+  {
+   "n": 336,
+   "dev": "अशोकः",
+   "witness": {
+    "hf": 336,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 337,
+   "dev": "तारणः",
+   "witness": {
+    "hf": 337,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 338,
+   "dev": "तारः",
+   "witness": {
+    "hf": 338,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 339,
+   "dev": "शूरः",
+   "witness": {
+    "hf": 339,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 340,
+   "dev": "शौरिः",
+   "witness": {
+    "hf": 340,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 341,
+   "dev": "जनेश्वरः",
+   "witness": {
+    "hf": 341,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 342,
+   "dev": "अनुकूलः",
+   "witness": {
+    "hf": 342,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 343,
+   "dev": "शतावर्तः",
+   "witness": {
+    "hf": 343,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 344,
+   "dev": "पद्मी",
+   "witness": {
+    "hf": 344,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 345,
+   "dev": "पद्मनिभेक्षणः",
+   "witness": {
+    "hf": 345,
+    "op": "1:1"
+   },
+   "verse": 37,
+   "inVerse": true
+  },
+  {
+   "n": 346,
+   "dev": "पद्मनाभः",
+   "witness": {
+    "hf": 346,
+    "op": "1:1"
+   },
+   "verse": 38,
+   "inVerse": true
+  },
+  {
+   "n": 347,
+   "dev": "अरविन्दाक्षः",
+   "witness": {
+    "hf": 347,
+    "op": "1:1"
+   },
+   "verse": 38,
+   "inVerse": true
+  },
+  {
+   "n": 348,
+   "dev": "पद्मगर्भः",
+   "witness": {
+    "hf": 348,
+    "op": "1:1"
+   },
+   "verse": 38,
+   "inVerse": true
+  },
+  {
+   "n": 349,
+   "dev": "शरीरभृत्",
+   "witness": {
+    "hf": 349,
+    "op": "1:1"
+   },
+   "verse": 38,
+   "inVerse": true
+  },
+  {
+   "n": 350,
+   "dev": "महर्द्धिः",
+   "witness": {
+    "hf": 350,
+    "op": "1:1"
+   },
+   "verse": 38,
+   "inVerse": true
+  },
+  {
+   "n": 351,
+   "dev": "ऋद्धः",
+   "witness": {
+    "hf": 351,
+    "op": "1:1"
+   },
+   "verse": 38,
+   "inVerse": true
+  },
+  {
+   "n": 352,
+   "dev": "वृद्धात्मा",
+   "witness": {
+    "hf": 352,
+    "op": "1:1"
+   },
+   "verse": 38,
+   "inVerse": true
+  },
+  {
+   "n": 353,
+   "dev": "महाक्षः",
+   "witness": {
+    "hf": 353,
+    "op": "1:1"
+   },
+   "verse": 38,
+   "inVerse": true
+  },
+  {
+   "n": 354,
+   "dev": "गरुडध्वजः",
+   "witness": {
+    "hf": 354,
+    "op": "1:1"
+   },
+   "verse": 38,
+   "inVerse": true
+  },
+  {
+   "n": 355,
+   "dev": "अतुलः",
+   "witness": {
+    "hf": 355,
+    "op": "1:1"
+   },
+   "verse": 39,
+   "inVerse": true
+  },
+  {
+   "n": 356,
+   "dev": "शरभः",
+   "witness": {
+    "hf": 356,
+    "op": "1:1"
+   },
+   "verse": 39,
+   "inVerse": true
+  },
+  {
+   "n": 357,
+   "dev": "भीमः",
+   "witness": {
+    "hf": 357,
+    "op": "1:1"
+   },
+   "verse": 39,
+   "inVerse": true
+  },
+  {
+   "n": 358,
+   "dev": "समयज्ञः",
+   "witness": {
+    "hf": 358,
+    "op": "1:1"
+   },
+   "verse": 39,
+   "inVerse": true
+  },
+  {
+   "n": 359,
+   "dev": "हविर्हरिः",
+   "witness": {
+    "hf": 359,
+    "op": "1:1"
+   },
+   "verse": 39,
+   "inVerse": true
+  },
+  {
+   "n": 360,
+   "dev": "सर्वलक्षणलक्षण्यः",
+   "witness": {
+    "hf": 360,
+    "op": "1:1"
+   },
+   "verse": 39,
+   "inVerse": true
+  },
+  {
+   "n": 361,
+   "dev": "लक्ष्मीवान्",
+   "witness": {
+    "hf": 361,
+    "op": "1:1"
+   },
+   "verse": 39,
+   "inVerse": true
+  },
+  {
+   "n": 362,
+   "dev": "समितिञ्जयः",
+   "witness": {
+    "hf": 362,
+    "op": "1:1"
+   },
+   "verse": 39,
+   "inVerse": true
+  },
+  {
+   "n": 363,
+   "dev": "विक्षरः",
+   "witness": {
+    "hf": 363,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 364,
+   "dev": "रोहितः",
+   "witness": {
+    "hf": 364,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 365,
+   "dev": "मार्गः",
+   "witness": {
+    "hf": 365,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 366,
+   "dev": "हेतुः",
+   "witness": {
+    "hf": 366,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 367,
+   "dev": "दामोदरः",
+   "witness": {
+    "hf": 367,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 368,
+   "dev": "सहः",
+   "witness": {
+    "hf": 368,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 369,
+   "dev": "महीधरः",
+   "witness": {
+    "hf": 369,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 370,
+   "dev": "महाभागः",
+   "witness": {
+    "hf": 370,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 371,
+   "dev": "वेगवान्",
+   "witness": {
+    "hf": 371,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 372,
+   "dev": "अमिताशनः",
+   "witness": {
+    "hf": 372,
+    "op": "1:1"
+   },
+   "verse": 40,
+   "inVerse": true
+  },
+  {
+   "n": 373,
+   "dev": "उद्भवः",
+   "witness": {
+    "hf": 373,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 374,
+   "dev": "क्षोभणः",
+   "witness": {
+    "hf": 374,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 375,
+   "dev": "देवः",
+   "witness": {
+    "hf": 375,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 376,
+   "dev": "श्रीगर्भः",
+   "witness": {
+    "hf": 376,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 377,
+   "dev": "परमेश्वरः",
+   "witness": {
+    "hf": 377,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 378,
+   "dev": "करणम्",
+   "witness": {
+    "hf": 378,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 379,
+   "dev": "कारणम्",
+   "witness": {
+    "hf": 379,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 380,
+   "dev": "कर्ता",
+   "witness": {
+    "hf": 380,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 381,
+   "dev": "विकर्ता",
+   "witness": {
+    "hf": 381,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 382,
+   "dev": "गहनः",
+   "witness": {
+    "hf": 382,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 383,
+   "dev": "गुहः",
+   "witness": {
+    "hf": 383,
+    "op": "1:1"
+   },
+   "verse": 41,
+   "inVerse": true
+  },
+  {
+   "n": 384,
+   "dev": "व्यवसायः",
+   "witness": {
+    "hf": 384,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 385,
+   "dev": "व्यवस्थानः",
+   "witness": {
+    "hf": 385,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 386,
+   "dev": "संस्थानः",
+   "witness": {
+    "hf": 386,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 387,
+   "dev": "स्थानदः",
+   "witness": {
+    "hf": 387,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 388,
+   "dev": "ध्रुवः",
+   "witness": {
+    "hf": 388,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 389,
+   "dev": "परर्द्धिः",
+   "witness": {
+    "hf": 389,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 390,
+   "dev": "परमस्पष्टः",
+   "witness": {
+    "hf": 390,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 391,
+   "dev": "तुष्टः",
+   "witness": {
+    "hf": 391,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 392,
+   "dev": "पुष्टः",
+   "witness": {
+    "hf": 392,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 393,
+   "dev": "शुभेक्षणः",
+   "witness": {
+    "hf": 393,
+    "op": "1:1"
+   },
+   "verse": 42,
+   "inVerse": true
+  },
+  {
+   "n": 394,
+   "dev": "रामः",
+   "witness": {
+    "hf": 394,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 395,
+   "dev": "विरामः",
+   "witness": {
+    "hf": 395,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 396,
+   "dev": "विरजः",
+   "witness": {
+    "hf": 396,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 397,
+   "dev": "मार्गः",
+   "witness": {
+    "hf": 397,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 398,
+   "dev": "नेयः",
+   "witness": {
+    "hf": 398,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 399,
+   "dev": "नयः",
+   "witness": {
+    "hf": 399,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 400,
+   "dev": "अनयः",
+   "witness": {
+    "hf": 400,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 401,
+   "dev": "वीरः",
+   "witness": {
+    "hf": 401,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 402,
+   "dev": "शक्तिमतां श्रेष्ठः",
+   "witness": {
+    "hf": 402,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 403,
+   "dev": "धर्मः",
+   "witness": {
+    "hf": 403,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 404,
+   "dev": "धर्मविदुत्तमः",
+   "witness": {
+    "hf": 404,
+    "op": "1:1"
+   },
+   "verse": 43,
+   "inVerse": true
+  },
+  {
+   "n": 405,
+   "dev": "वैकुण्ठः",
+   "witness": {
+    "hf": 405,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 406,
+   "dev": "पुरुषः",
+   "witness": {
+    "hf": 406,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 407,
+   "dev": "प्राणः",
+   "witness": {
+    "hf": 407,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 408,
+   "dev": "प्राणदः",
+   "witness": {
+    "hf": 408,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 409,
+   "dev": "प्रणवः",
+   "witness": {
+    "hf": 409,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 410,
+   "dev": "पृथुः",
+   "witness": {
+    "hf": 410,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 411,
+   "dev": "हिरण्यगर्भः",
+   "witness": {
+    "hf": 411,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 412,
+   "dev": "शत्रुघ्नः",
+   "witness": {
+    "hf": 412,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 413,
+   "dev": "व्याप्तः",
+   "witness": {
+    "hf": 413,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 414,
+   "dev": "वायुः",
+   "witness": {
+    "hf": 414,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 415,
+   "dev": "अधोक्षजः",
+   "witness": {
+    "hf": 415,
+    "op": "1:1"
+   },
+   "verse": 44,
+   "inVerse": true
+  },
+  {
+   "n": 416,
+   "dev": "ऋतुः",
+   "witness": {
+    "hf": 416,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 417,
+   "dev": "सुदर्शनः",
+   "witness": {
+    "hf": 417,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 418,
+   "dev": "कालः",
+   "witness": {
+    "hf": 418,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 419,
+   "dev": "परमेष्ठी",
+   "witness": {
+    "hf": 419,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 420,
+   "dev": "परिग्रहः",
+   "witness": {
+    "hf": 420,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 421,
+   "dev": "उग्रः",
+   "witness": {
+    "hf": 421,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 422,
+   "dev": "संवत्सरः",
+   "witness": {
+    "hf": 422,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 423,
+   "dev": "दक्षः",
+   "witness": {
+    "hf": 423,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 424,
+   "dev": "विश्रामः",
+   "witness": {
+    "hf": 424,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 425,
+   "dev": "विश्वदक्षिणः",
+   "witness": {
+    "hf": 425,
+    "op": "1:1"
+   },
+   "verse": 45,
+   "inVerse": true
+  },
+  {
+   "n": 426,
+   "dev": "विस्तारः",
+   "witness": {
+    "hf": 426,
+    "op": "1:1"
+   },
+   "verse": 46,
+   "inVerse": true
+  },
+  {
+   "n": 427,
+   "dev": "स्थावरः स्थाणुः",
+   "witness": {
+    "hf": 427,
+    "op": "1:1"
+   },
+   "variant": {
+    "recited": "स्थावरस्थाणुः",
+    "ce": "स्थावरः स्थाणुः",
+    "note": "CE 13.135.59a and Sastry (Sthavarassthānuh) read two words sthāvaraḥ sthāṇuḥ (one name); the recited text compounds them."
+   },
+   "verse": 46,
+   "inVerse": true
+  },
+  {
+   "n": 428,
+   "dev": "प्रमाणम्",
+   "witness": {
+    "hf": 428,
+    "op": "1:1"
+   },
+   "verse": 46,
+   "inVerse": true
+  },
+  {
+   "n": 429,
+   "dev": "बीजमव्ययम्",
+   "witness": {
+    "hf": 429,
+    "op": "1:1"
+   },
+   "verse": 46,
+   "inVerse": true
+  },
+  {
+   "n": 430,
+   "dev": "अर्थः",
+   "witness": {
+    "hf": 430,
+    "op": "1:1"
+   },
+   "verse": 46,
+   "inVerse": true
+  },
+  {
+   "n": 431,
+   "dev": "अनर्थः",
+   "witness": {
+    "hf": 431,
+    "op": "1:1"
+   },
+   "verse": 46,
+   "inVerse": true
+  },
+  {
+   "n": 432,
+   "dev": "महाकोशः",
+   "witness": {
+    "hf": 432,
+    "op": "1:1"
+   },
+   "verse": 46,
+   "inVerse": true
+  },
+  {
+   "n": 433,
+   "dev": "महाभोगः",
+   "witness": {
+    "hf": 433,
+    "op": "1:1"
+   },
+   "verse": 46,
+   "inVerse": true
+  },
+  {
+   "n": 434,
+   "dev": "महाधनः",
+   "witness": {
+    "hf": 434,
+    "op": "1:1"
+   },
+   "verse": 46,
+   "inVerse": true
+  },
+  {
+   "n": 435,
+   "dev": "अनिर्विण्णः",
+   "witness": {
+    "hf": 435,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 436,
+   "dev": "स्थविष्ठः",
+   "witness": {
+    "hf": 436,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 437,
+   "dev": "अभूः",
+   "witness": {
+    "hf": 437,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 438,
+   "dev": "धर्मयूपः",
+   "witness": {
+    "hf": 438,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 439,
+   "dev": "महामखः",
+   "witness": {
+    "hf": 439,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 440,
+   "dev": "नक्षत्रनेमिः",
+   "witness": {
+    "hf": 440,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 441,
+   "dev": "नक्षत्री",
+   "witness": {
+    "hf": 441,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 442,
+   "dev": "क्षमः",
+   "witness": {
+    "hf": 442,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 443,
+   "dev": "क्षामः",
+   "witness": {
+    "hf": 443,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 444,
+   "dev": "समीहनः",
+   "witness": {
+    "hf": 444,
+    "op": "1:1"
+   },
+   "verse": 47,
+   "inVerse": true
+  },
+  {
+   "n": 445,
+   "dev": "यज्ञः",
+   "witness": {
+    "hf": 445,
+    "op": "1:1"
+   },
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 446,
+   "dev": "इज्यः",
+   "witness": {
+    "hf": 446,
+    "op": "1:1"
+   },
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 447,
+   "dev": "महेज्यः",
+   "witness": {
+    "hf": 447,
+    "op": "1:1"
+   },
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 448,
+   "dev": "क्रतुः",
+   "witness": {
+    "hf": 448,
+    "op": "1:1"
+   },
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 449,
+   "dev": "सत्रम्",
+   "witness": {
+    "hf": 449,
+    "op": "1:1"
+   },
+   "witnessDev": "सत्त्रम्",
+   "correction": "Witness सत्त्रम्; verse, CE 13.135.61a and Sastry read सत्रम्.",
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 450,
+   "dev": "सतां गतिः",
+   "witness": {
+    "hf": 450,
+    "op": "1:1"
+   },
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 451,
+   "dev": "सर्वदर्शी",
+   "witness": {
+    "hf": 451,
+    "op": "1:1"
+   },
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 452,
+   "dev": "विमुक्तात्मा",
+   "witness": {
+    "hf": 452,
+    "op": "1:1"
+   },
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 453,
+   "dev": "सर्वज्ञः",
+   "witness": {
+    "hf": 453,
+    "op": "1:1"
+   },
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 454,
+   "dev": "ज्ञानमुत्तमम्",
+   "witness": {
+    "hf": 454,
+    "op": "1:1"
+   },
+   "verse": 48,
+   "inVerse": true
+  },
+  {
+   "n": 455,
+   "dev": "सुव्रतः",
+   "witness": {
+    "hf": 455,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 456,
+   "dev": "सुमुखः",
+   "witness": {
+    "hf": 456,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 457,
+   "dev": "सूक्ष्मः",
+   "witness": {
+    "hf": 457,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 458,
+   "dev": "सुघोषः",
+   "witness": {
+    "hf": 458,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 459,
+   "dev": "सुखदः",
+   "witness": {
+    "hf": 459,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 460,
+   "dev": "सुहृत्",
+   "witness": {
+    "hf": 460,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 461,
+   "dev": "मनोहरः",
+   "witness": {
+    "hf": 461,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 462,
+   "dev": "जितक्रोधः",
+   "witness": {
+    "hf": 462,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 463,
+   "dev": "वीरबाहुः",
+   "witness": {
+    "hf": 463,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 464,
+   "dev": "विदारणः",
+   "witness": {
+    "hf": 464,
+    "op": "1:1"
+   },
+   "verse": 49,
+   "inVerse": true
+  },
+  {
+   "n": 465,
+   "dev": "स्वापनः",
+   "witness": {
+    "hf": 465,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 466,
+   "dev": "स्ववशः",
+   "witness": {
+    "hf": 466,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 467,
+   "dev": "व्यापी",
+   "witness": {
+    "hf": 467,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 468,
+   "dev": "नैकात्मा",
+   "witness": {
+    "hf": 468,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 469,
+   "dev": "नैककर्मकृत्",
+   "witness": {
+    "hf": 469,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 470,
+   "dev": "वत्सरः",
+   "witness": {
+    "hf": 470,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 471,
+   "dev": "वत्सलः",
+   "witness": {
+    "hf": 471,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 472,
+   "dev": "वत्सी",
+   "witness": {
+    "hf": 472,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 473,
+   "dev": "रत्नगर्भः",
+   "witness": {
+    "hf": 473,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 474,
+   "dev": "धनेश्वरः",
+   "witness": {
+    "hf": 474,
+    "op": "1:1"
+   },
+   "verse": 50,
+   "inVerse": true
+  },
+  {
+   "n": 475,
+   "dev": "धर्मगुप्",
+   "witness": {
+    "hf": 475,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 476,
+   "dev": "धर्मकृत्",
+   "witness": {
+    "hf": 476,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 477,
+   "dev": "धर्मी",
+   "witness": {
+    "hf": 477,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 478,
+   "dev": "सत्",
+   "witness": {
+    "hf": 478,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 479,
+   "dev": "असत्",
+   "witness": {
+    "hf": 479,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 480,
+   "dev": "क्षरम्",
+   "witness": {
+    "hf": 480,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 481,
+   "dev": "अक्षरम्",
+   "witness": {
+    "hf": 481,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 482,
+   "dev": "अविज्ञाता",
+   "witness": {
+    "hf": 482,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 483,
+   "dev": "सहस्रांशुः",
+   "witness": {
+    "hf": 483,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 484,
+   "dev": "विधाता",
+   "witness": {
+    "hf": 484,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 485,
+   "dev": "कृतलक्षणः",
+   "witness": {
+    "hf": 485,
+    "op": "1:1"
+   },
+   "verse": 51,
+   "inVerse": true
+  },
+  {
+   "n": 486,
+   "dev": "गभस्तिनेमिः",
+   "witness": {
+    "hf": 486,
+    "op": "1:1"
+   },
+   "verse": 52,
+   "inVerse": true
+  },
+  {
+   "n": 487,
+   "dev": "सत्त्वस्थः",
+   "witness": {
+    "hf": 487,
+    "op": "1:1"
+   },
+   "verse": 52,
+   "inVerse": true
+  },
+  {
+   "n": 488,
+   "dev": "सिंहः",
+   "witness": {
+    "hf": 488,
+    "op": "1:1"
+   },
+   "verse": 52,
+   "inVerse": true
+  },
+  {
+   "n": 489,
+   "dev": "भूतमहेश्वरः",
+   "witness": {
+    "hf": 489,
+    "op": "1:1"
+   },
+   "verse": 52,
+   "inVerse": true
+  },
+  {
+   "n": 490,
+   "dev": "आदिदेवः",
+   "witness": {
+    "hf": 490,
+    "op": "1:1"
+   },
+   "verse": 52,
+   "inVerse": true
+  },
+  {
+   "n": 491,
+   "dev": "महादेवः",
+   "witness": {
+    "hf": 491,
+    "op": "1:1"
+   },
+   "verse": 52,
+   "inVerse": true
+  },
+  {
+   "n": 492,
+   "dev": "देवेशः",
+   "witness": {
+    "hf": 492,
+    "op": "1:1"
+   },
+   "verse": 52,
+   "inVerse": true
+  },
+  {
+   "n": 493,
+   "dev": "देवभृद्गुरुः",
+   "witness": {
+    "hf": 493,
+    "op": "1:1"
+   },
+   "verse": 52,
+   "inVerse": true
+  },
+  {
+   "n": 494,
+   "dev": "उत्तरः",
+   "witness": {
+    "hf": 494,
+    "op": "1:1"
+   },
+   "verse": 53,
+   "inVerse": true
+  },
+  {
+   "n": 495,
+   "dev": "गोपतिः",
+   "witness": {
+    "hf": 495,
+    "op": "1:1"
+   },
+   "verse": 53,
+   "inVerse": true
+  },
+  {
+   "n": 496,
+   "dev": "गोप्ता",
+   "witness": {
+    "hf": 496,
+    "op": "1:1"
+   },
+   "verse": 53,
+   "inVerse": true
+  },
+  {
+   "n": 497,
+   "dev": "ज्ञानगम्यः",
+   "witness": {
+    "hf": 497,
+    "op": "1:1"
+   },
+   "verse": 53,
+   "inVerse": true
+  },
+  {
+   "n": 498,
+   "dev": "पुरातनः",
+   "witness": {
+    "hf": 498,
+    "op": "1:1"
+   },
+   "verse": 53,
+   "inVerse": true
+  },
+  {
+   "n": 499,
+   "dev": "शरीरभूतभृत्",
+   "witness": {
+    "hf": 499,
+    "op": "1:1"
+   },
+   "verse": 53,
+   "inVerse": true
+  },
+  {
+   "n": 500,
+   "dev": "भोक्ता",
+   "witness": {
+    "hf": 500,
+    "op": "1:1"
+   },
+   "verse": 53,
+   "inVerse": true
+  },
+  {
+   "n": 501,
+   "dev": "कपीन्द्रः",
+   "witness": {
+    "hf": 501,
+    "op": "1:1"
+   },
+   "verse": 53,
+   "inVerse": true
+  },
+  {
+   "n": 502,
+   "dev": "भूरिदक्षिणः",
+   "witness": {
+    "hf": 502,
+    "op": "1:1"
+   },
+   "verse": 53,
+   "inVerse": true
+  },
+  {
+   "n": 503,
+   "dev": "सोमपः",
+   "witness": {
+    "hf": 503,
+    "op": "1:1"
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 504,
+   "dev": "अमृतपः",
+   "witness": {
+    "hf": 504,
+    "op": "1:1"
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 505,
+   "dev": "सोमः",
+   "witness": {
+    "hf": 505,
+    "op": "1:1"
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 506,
+   "dev": "पुरुजित्",
+   "witness": {
+    "hf": 506,
+    "op": "1:1"
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 507,
+   "dev": "पुरुसत्तमः",
+   "witness": {
+    "hf": 507,
+    "op": "1:1"
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 508,
+   "dev": "विनयः",
+   "witness": {
+    "hf": 508,
+    "op": "1:1"
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 509,
+   "dev": "जयः",
+   "witness": {
+    "hf": 509,
+    "op": "1:1"
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 510,
+   "dev": "सत्यसन्धः",
+   "witness": {
+    "hf": 510,
+    "op": "1:1"
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 511,
+   "dev": "दाशार्हः",
+   "witness": {
+    "hf": 511,
+    "op": "1:1"
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 512,
+   "dev": "सात्वतां पतिः",
+   "witness": {
+    "hf": 512,
+    "op": "1:1"
+   },
+   "variant": {
+    "recited": "सात्त्वतांपतिः",
+    "ce": "सात्वतां पतिः",
+    "note": "CE 13.135.67c and Sastry (Satvatāmpatih) read sātvatāṃ patiḥ; the recited text has sāttvatāṃpatiḥ."
+   },
+   "verse": 54,
+   "inVerse": true
+  },
+  {
+   "n": 513,
+   "dev": "जीवः",
+   "witness": {
+    "hf": 513,
+    "op": "1:1"
+   },
+   "verse": 55,
+   "inVerse": true
+  },
+  {
+   "n": 514,
+   "dev": "विनयितासाक्षी",
+   "witness": {
+    "hf": 514,
+    "op": "1:1"
+   },
+   "verse": 55,
+   "inVerse": true
+  },
+  {
+   "n": 515,
+   "dev": "मुकुन्दः",
+   "witness": {
+    "hf": 515,
+    "op": "1:1"
+   },
+   "verse": 55,
+   "inVerse": true
+  },
+  {
+   "n": 516,
+   "dev": "अमितविक्रमः",
+   "witness": {
+    "hf": 516,
+    "op": "1:1"
+   },
+   "verse": 55,
+   "inVerse": true
+  },
+  {
+   "n": 517,
+   "dev": "अम्भोनिधिः",
+   "witness": {
+    "hf": 517,
+    "op": "1:1"
+   },
+   "verse": 55,
+   "inVerse": true
+  },
+  {
+   "n": 518,
+   "dev": "अनन्तात्मा",
+   "witness": {
+    "hf": 518,
+    "op": "1:1"
+   },
+   "verse": 55,
+   "inVerse": true
+  },
+  {
+   "n": 519,
+   "dev": "महोदधिशयः",
+   "witness": {
+    "hf": 519,
+    "op": "1:1"
+   },
+   "verse": 55,
+   "inVerse": true
+  },
+  {
+   "n": 520,
+   "dev": "अन्तकः",
+   "witness": {
+    "hf": 520,
+    "op": "1:1"
+   },
+   "verse": 55,
+   "inVerse": true
+  },
+  {
+   "n": 521,
+   "dev": "अजः",
+   "witness": {
+    "hf": 521,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 522,
+   "dev": "महार्हः",
+   "witness": {
+    "hf": 522,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 523,
+   "dev": "स्वाभाव्यः",
+   "witness": {
+    "hf": 523,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 524,
+   "dev": "जितामित्रः",
+   "witness": {
+    "hf": 524,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 525,
+   "dev": "प्रमोदनः",
+   "witness": {
+    "hf": 525,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 526,
+   "dev": "आनन्दः",
+   "witness": {
+    "hf": 526,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 527,
+   "dev": "नन्दनः",
+   "witness": {
+    "hf": 527,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 528,
+   "dev": "नन्दः",
+   "witness": {
+    "hf": 528,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 529,
+   "dev": "सत्यधर्मा",
+   "witness": {
+    "hf": 529,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 530,
+   "dev": "त्रिविक्रमः",
+   "witness": {
+    "hf": 530,
+    "op": "1:1"
+   },
+   "verse": 56,
+   "inVerse": true
+  },
+  {
+   "n": 531,
+   "dev": "महर्षिः कपिलाचार्यः",
+   "witness": {
+    "hf": 531,
+    "op": "1:1"
+   },
+   "verse": 57,
+   "inVerse": true
+  },
+  {
+   "n": 532,
+   "dev": "कृतज्ञः",
+   "witness": {
+    "hf": 532,
+    "op": "1:1"
+   },
+   "verse": 57,
+   "inVerse": true
+  },
+  {
+   "n": 533,
+   "dev": "मेदिनीपतिः",
+   "witness": {
+    "hf": 533,
+    "op": "1:1"
+   },
+   "verse": 57,
+   "inVerse": true
+  },
+  {
+   "n": 534,
+   "dev": "त्रिपदः",
+   "witness": {
+    "hf": 534,
+    "op": "1:1"
+   },
+   "verse": 57,
+   "inVerse": true
+  },
+  {
+   "n": 535,
+   "dev": "त्रिदशाध्यक्षः",
+   "witness": {
+    "hf": 535,
+    "op": "1:1"
+   },
+   "verse": 57,
+   "inVerse": true
+  },
+  {
+   "n": 536,
+   "dev": "महाशृङ्गः",
+   "witness": {
+    "hf": 536,
+    "op": "1:1"
+   },
+   "verse": 57,
+   "inVerse": true
+  },
+  {
+   "n": 537,
+   "dev": "कृतान्तकृत्",
+   "witness": {
+    "hf": 537,
+    "op": "1:1"
+   },
+   "verse": 57,
+   "inVerse": true
+  },
+  {
+   "n": 538,
+   "dev": "महावराहः",
+   "witness": {
+    "hf": 538,
+    "op": "1:1"
+   },
+   "verse": 58,
+   "inVerse": true
+  },
+  {
+   "n": 539,
+   "dev": "गोविन्दः",
+   "witness": {
+    "hf": 539,
+    "op": "1:1"
+   },
+   "verse": 58,
+   "inVerse": true
+  },
+  {
+   "n": 540,
+   "dev": "सुषेणः",
+   "witness": {
+    "hf": 540,
+    "op": "1:1"
+   },
+   "verse": 58,
+   "inVerse": true
+  },
+  {
+   "n": 541,
+   "dev": "कनकाङ्गदी",
+   "witness": {
+    "hf": 541,
+    "op": "1:1"
+   },
+   "verse": 58,
+   "inVerse": true
+  },
+  {
+   "n": 542,
+   "dev": "गुह्यः",
+   "witness": {
+    "hf": 542,
+    "op": "1:1"
+   },
+   "verse": 58,
+   "inVerse": true
+  },
+  {
+   "n": 543,
+   "dev": "गभीरः",
+   "witness": {
+    "hf": 543,
+    "op": "1:1"
+   },
+   "verse": 58,
+   "inVerse": true
+  },
+  {
+   "n": 544,
+   "dev": "गहनः",
+   "witness": {
+    "hf": 544,
+    "op": "1:1"
+   },
+   "verse": 58,
+   "inVerse": true
+  },
+  {
+   "n": 545,
+   "dev": "गुप्तः",
+   "witness": {
+    "hf": 545,
+    "op": "1:1"
+   },
+   "verse": 58,
+   "inVerse": true
+  },
+  {
+   "n": 546,
+   "dev": "चक्रगदाधरः",
+   "witness": {
+    "hf": 546,
+    "op": "1:1"
+   },
+   "verse": 58,
+   "inVerse": true
+  },
+  {
+   "n": 547,
+   "dev": "वेधाः",
+   "witness": {
+    "hf": 547,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 548,
+   "dev": "स्वाङ्गः",
+   "witness": {
+    "hf": 548,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 549,
+   "dev": "अजितः",
+   "witness": {
+    "hf": 549,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 550,
+   "dev": "कृष्णः",
+   "witness": {
+    "hf": 550,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 551,
+   "dev": "दृढः",
+   "witness": {
+    "hf": 551,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 552,
+   "dev": "सङ्कर्षणोऽच्युतः",
+   "witness": {
+    "hf": 552,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 553,
+   "dev": "वरुणः",
+   "witness": {
+    "hf": 553,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 554,
+   "dev": "वारुणः",
+   "witness": {
+    "hf": 554,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 555,
+   "dev": "वृक्षः",
+   "witness": {
+    "hf": 555,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 556,
+   "dev": "पुष्कराक्षः",
+   "witness": {
+    "hf": 556,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 557,
+   "dev": "महामनाः",
+   "witness": {
+    "hf": 557,
+    "op": "1:1"
+   },
+   "verse": 59,
+   "inVerse": true
+  },
+  {
+   "n": 558,
+   "dev": "भगवान्",
+   "witness": {
+    "hf": 558,
+    "op": "1:1"
+   },
+   "verse": 60,
+   "inVerse": true
+  },
+  {
+   "n": 559,
+   "dev": "भगहा",
+   "witness": {
+    "hf": 559,
+    "op": "1:1"
+   },
+   "verse": 60,
+   "inVerse": true
+  },
+  {
+   "n": 560,
+   "dev": "आनन्दी",
+   "witness": {
+    "hf": 560,
+    "op": "1:1"
+   },
+   "verse": 60,
+   "inVerse": true
+  },
+  {
+   "n": 561,
+   "dev": "वनमाली",
+   "witness": {
+    "hf": 561,
+    "op": "1:1"
+   },
+   "verse": 60,
+   "inVerse": true
+  },
+  {
+   "n": 562,
+   "dev": "हलायुधः",
+   "witness": {
+    "hf": 562,
+    "op": "1:1"
+   },
+   "verse": 60,
+   "inVerse": true
+  },
+  {
+   "n": 563,
+   "dev": "आदित्यः",
+   "witness": {
+    "hf": 563,
+    "op": "1:1"
+   },
+   "verse": 60,
+   "inVerse": true
+  },
+  {
+   "n": 564,
+   "dev": "ज्योतिरादित्यः",
+   "witness": {
+    "hf": 564,
+    "op": "1:1"
+   },
+   "verse": 60,
+   "inVerse": true
+  },
+  {
+   "n": 565,
+   "dev": "सहिष्णुः",
+   "witness": {
+    "hf": 565,
+    "op": "1:1"
+   },
+   "verse": 60,
+   "inVerse": true
+  },
+  {
+   "n": 566,
+   "dev": "गतिसत्तमः",
+   "witness": {
+    "hf": 566,
+    "op": "1:1"
+   },
+   "verse": 60,
+   "inVerse": true
+  },
+  {
+   "n": 567,
+   "dev": "सुधन्वा",
+   "witness": {
+    "hf": 567,
+    "op": "1:1"
+   },
+   "verse": 61,
+   "inVerse": true
+  },
+  {
+   "n": 568,
+   "dev": "खण्डपरशुः",
+   "witness": {
+    "hf": 568,
+    "op": "1:1"
+   },
+   "verse": 61,
+   "inVerse": true
+  },
+  {
+   "n": 569,
+   "dev": "दारुणः",
+   "witness": {
+    "hf": 569,
+    "op": "1:1"
+   },
+   "verse": 61,
+   "inVerse": true
+  },
+  {
+   "n": 570,
+   "dev": "द्रविणप्रदः",
+   "witness": {
+    "hf": 570,
+    "op": "1:1"
+   },
+   "verse": 61,
+   "inVerse": true
+  },
+  {
+   "n": 571,
+   "dev": "दिवस्पृक्",
+   "witness": {
+    "hf": 571,
+    "op": "1:1"
+   },
+   "verse": 61,
+   "inVerse": true
+  },
+  {
+   "n": 572,
+   "dev": "सर्वदृग्व्यासः",
+   "witness": {
+    "hf": 572,
+    "op": "1:1"
+   },
+   "verse": 61,
+   "inVerse": true
+  },
+  {
+   "n": 573,
+   "dev": "वाचस्पतिरयोनिजः",
+   "witness": {
+    "hf": 573,
+    "op": "1:1"
+   },
+   "verse": 61,
+   "inVerse": true
+  },
+  {
+   "n": 574,
+   "dev": "त्रिसामा",
+   "witness": {
+    "hf": 574,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 575,
+   "dev": "सामगः",
+   "witness": {
+    "hf": 575,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 576,
+   "dev": "साम",
+   "witness": {
+    "hf": 576,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 577,
+   "dev": "निर्वाणम्",
+   "witness": {
+    "hf": 577,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 578,
+   "dev": "भेषजम्",
+   "witness": {
+    "hf": 578,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 579,
+   "dev": "भिषक्",
+   "witness": {
+    "hf": 579,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 580,
+   "dev": "संन्यासकृत्",
+   "witness": {
+    "hf": 580,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 581,
+   "dev": "शमः",
+   "witness": {
+    "hf": 581,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 582,
+   "dev": "शान्तः",
+   "witness": {
+    "hf": 582,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 583,
+   "dev": "निष्ठा",
+   "witness": {
+    "hf": 583,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 584,
+   "dev": "शान्तिः",
+   "witness": {
+    "hf": 584,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 585,
+   "dev": "परायणम्",
+   "witness": {
+    "hf": 585,
+    "op": "1:1"
+   },
+   "verse": 62,
+   "inVerse": true
+  },
+  {
+   "n": 586,
+   "dev": "शुभाङ्गः",
+   "witness": {
+    "hf": 586,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 587,
+   "dev": "शान्तिदः",
+   "witness": {
+    "hf": 587,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 588,
+   "dev": "स्रष्टा",
+   "witness": {
+    "hf": 588,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 589,
+   "dev": "कुमुदः",
+   "witness": {
+    "hf": 589,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 590,
+   "dev": "कुवलेशयः",
+   "witness": {
+    "hf": 590,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 591,
+   "dev": "गोहितः",
+   "witness": {
+    "hf": 591,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 592,
+   "dev": "गोपतिः",
+   "witness": {
+    "hf": 592,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 593,
+   "dev": "गोप्ता",
+   "witness": {
+    "hf": 593,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 594,
+   "dev": "वृषभाक्षः",
+   "witness": {
+    "hf": 594,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 595,
+   "dev": "वृषप्रियः",
+   "witness": {
+    "hf": 595,
+    "op": "1:1"
+   },
+   "verse": 63,
+   "inVerse": true
+  },
+  {
+   "n": 596,
+   "dev": "अनिवर्ती",
+   "witness": {
+    "hf": 596,
+    "op": "1:1"
+   },
+   "verse": 64,
+   "inVerse": true
+  },
+  {
+   "n": 597,
+   "dev": "निवृत्तात्मा",
+   "witness": {
+    "hf": 597,
+    "op": "1:1"
+   },
+   "verse": 64,
+   "inVerse": true
+  },
+  {
+   "n": 598,
+   "dev": "संक्षेप्ता",
+   "witness": {
+    "hf": 598,
+    "op": "1:1"
+   },
+   "verse": 64,
+   "inVerse": true
+  },
+  {
+   "n": 599,
+   "dev": "क्षेमकृत्",
+   "witness": {
+    "hf": 599,
+    "op": "1:1"
+   },
+   "verse": 64,
+   "inVerse": true
+  },
+  {
+   "n": 600,
+   "dev": "शिवः",
+   "witness": {
+    "hf": 600,
+    "op": "1:1"
+   },
+   "verse": 64,
+   "inVerse": true
+  },
+  {
+   "n": 601,
+   "dev": "श्रीवत्सवक्षाः",
+   "witness": {
+    "hf": 601,
+    "op": "1:1"
+   },
+   "verse": 64,
+   "inVerse": true
+  },
+  {
+   "n": 602,
+   "dev": "श्रीवासः",
+   "witness": {
+    "hf": 602,
+    "op": "1:1"
+   },
+   "verse": 64,
+   "inVerse": true
+  },
+  {
+   "n": 603,
+   "dev": "श्रीपतिः",
+   "witness": {
+    "hf": 603,
+    "op": "1:1"
+   },
+   "verse": 64,
+   "inVerse": true
+  },
+  {
+   "n": 604,
+   "dev": "श्रीमतां वरः",
+   "witness": {
+    "hf": 604,
+    "op": "1:1"
+   },
+   "verse": 64,
+   "inVerse": true
+  },
+  {
+   "n": 605,
+   "dev": "श्रीदः",
+   "witness": {
+    "hf": 605,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 606,
+   "dev": "श्रीशः",
+   "witness": {
+    "hf": 606,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 607,
+   "dev": "श्रीनिवासः",
+   "witness": {
+    "hf": 607,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 608,
+   "dev": "श्रीनिधिः",
+   "witness": {
+    "hf": 608,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 609,
+   "dev": "श्रीविभावनः",
+   "witness": {
+    "hf": 609,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 610,
+   "dev": "श्रीधरः",
+   "witness": {
+    "hf": 610,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 611,
+   "dev": "श्रीकरः",
+   "witness": {
+    "hf": 611,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 612,
+   "dev": "श्रेयः",
+   "witness": {
+    "hf": 612,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 613,
+   "dev": "श्रीमान्",
+   "witness": {
+    "hf": 613,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 614,
+   "dev": "लोकत्रयाश्रयः",
+   "witness": {
+    "hf": 614,
+    "op": "1:1"
+   },
+   "verse": 65,
+   "inVerse": true
+  },
+  {
+   "n": 615,
+   "dev": "स्वक्षः",
+   "witness": {
+    "hf": 615,
+    "op": "1:1"
+   },
+   "verse": 66,
+   "inVerse": true
+  },
+  {
+   "n": 616,
+   "dev": "स्वङ्गः",
+   "witness": {
+    "hf": 616,
+    "op": "1:1"
+   },
+   "witnessDev": "स्वाङ्गः",
+   "correction": "Witness स्वाङ्गः; verse, CE 13.135.79a and Sastry (Svangah) read स्वङ्गः.",
+   "verse": 66,
+   "inVerse": true
+  },
+  {
+   "n": 617,
+   "dev": "शतानन्दः",
+   "witness": {
+    "hf": 617,
+    "op": "1:1"
+   },
+   "verse": 66,
+   "inVerse": true
+  },
+  {
+   "n": 618,
+   "dev": "नन्दिः",
+   "witness": {
+    "hf": 618,
+    "op": "1:1"
+   },
+   "verse": 66,
+   "inVerse": true
+  },
+  {
+   "n": 619,
+   "dev": "ज्योतिर्गणेश्वरः",
+   "witness": {
+    "hf": 619,
+    "op": "1:1"
+   },
+   "verse": 66,
+   "inVerse": true
+  },
+  {
+   "n": 620,
+   "dev": "विजितात्मा",
+   "witness": {
+    "hf": 620,
+    "op": "1:1"
+   },
+   "verse": 66,
+   "inVerse": true
+  },
+  {
+   "n": 621,
+   "dev": "अविधेयात्मा",
+   "witness": {
+    "hf": 621,
+    "op": "1:1"
+   },
+   "verse": 66,
+   "inVerse": true
+  },
+  {
+   "n": 622,
+   "dev": "सत्कीर्तिः",
+   "witness": {
+    "hf": 622,
+    "op": "1:1"
+   },
+   "verse": 66,
+   "inVerse": true
+  },
+  {
+   "n": 623,
+   "dev": "छिन्नसंशयः",
+   "witness": {
+    "hf": 623,
+    "op": "1:1"
+   },
+   "verse": 66,
+   "inVerse": true
+  },
+  {
+   "n": 624,
+   "dev": "उदीर्णः",
+   "witness": {
+    "hf": 624,
+    "op": "1:1"
+   },
+   "verse": 67,
+   "inVerse": true
+  },
+  {
+   "n": 625,
+   "dev": "सर्वतश्चक्षुः",
+   "witness": {
+    "hf": 625,
+    "op": "1:1"
+   },
+   "verse": 67,
+   "inVerse": true
+  },
+  {
+   "n": 626,
+   "dev": "अनीशः",
+   "witness": {
+    "hf": 626,
+    "op": "1:1"
+   },
+   "verse": 67,
+   "inVerse": true
+  },
+  {
+   "n": 627,
+   "dev": "शाश्वतस्थिरः",
+   "witness": {
+    "hf": 627,
+    "op": "1:1"
+   },
+   "verse": 67,
+   "inVerse": true
+  },
+  {
+   "n": 628,
+   "dev": "भूशयः",
+   "witness": {
+    "hf": 628,
+    "op": "1:1"
+   },
+   "verse": 67,
+   "inVerse": true
+  },
+  {
+   "n": 629,
+   "dev": "भूषणः",
+   "witness": {
+    "hf": 629,
+    "op": "1:1"
+   },
+   "verse": 67,
+   "inVerse": true
+  },
+  {
+   "n": 630,
+   "dev": "भूतिः",
+   "witness": {
+    "hf": 630,
+    "op": "1:1"
+   },
+   "verse": 67,
+   "inVerse": true
+  },
+  {
+   "n": 631,
+   "dev": "विशोकः",
+   "witness": {
+    "hf": 631,
+    "op": "1:1"
+   },
+   "verse": 67,
+   "inVerse": true
+  },
+  {
+   "n": 632,
+   "dev": "शोकनाशनः",
+   "witness": {
+    "hf": 632,
+    "op": "1:1"
+   },
+   "verse": 67,
+   "inVerse": true
+  },
+  {
+   "n": 633,
+   "dev": "अर्चिष्मान्",
+   "witness": {
+    "hf": 633,
+    "op": "1:1"
+   },
+   "verse": 68,
+   "inVerse": true
+  },
+  {
+   "n": 634,
+   "dev": "अर्चितः",
+   "witness": {
+    "hf": 634,
+    "op": "1:1"
+   },
+   "verse": 68,
+   "inVerse": true
+  },
+  {
+   "n": 635,
+   "dev": "कुम्भः",
+   "witness": {
+    "hf": 635,
+    "op": "1:1"
+   },
+   "verse": 68,
+   "inVerse": true
+  },
+  {
+   "n": 636,
+   "dev": "विशुद्धात्मा",
+   "witness": {
+    "hf": 636,
+    "op": "1:1"
+   },
+   "verse": 68,
+   "inVerse": true
+  },
+  {
+   "n": 637,
+   "dev": "विशोधनः",
+   "witness": {
+    "hf": 637,
+    "op": "1:1"
+   },
+   "verse": 68,
+   "inVerse": true
+  },
+  {
+   "n": 638,
+   "dev": "अनिरुद्धः",
+   "witness": {
+    "hf": 638,
+    "op": "1:1"
+   },
+   "verse": 68,
+   "inVerse": true
+  },
+  {
+   "n": 639,
+   "dev": "अप्रतिरथः",
+   "witness": {
+    "hf": 639,
+    "op": "1:1"
+   },
+   "verse": 68,
+   "inVerse": true
+  },
+  {
+   "n": 640,
+   "dev": "प्रद्युम्नः",
+   "witness": {
+    "hf": 640,
+    "op": "1:1"
+   },
+   "verse": 68,
+   "inVerse": true
+  },
+  {
+   "n": 641,
+   "dev": "अमितविक्रमः",
+   "witness": {
+    "hf": 641,
+    "op": "1:1"
+   },
+   "verse": 68,
+   "inVerse": true
+  },
+  {
+   "n": 642,
+   "dev": "कालनेमिनिहा",
+   "witness": {
+    "hf": 642,
+    "op": "1:1"
+   },
+   "witnessDev": "कालनेमीनिहा",
+   "correction": "Witness typo कालनेमीनिहा; verse and CE 13.135.82a read कालनेमिनिहा.",
+   "verse": 69,
+   "inVerse": true
+  },
+  {
+   "n": 643,
+   "dev": "वीरः",
+   "witness": {
+    "hf": 643,
+    "op": "1:1"
+   },
+   "verse": 69,
+   "inVerse": true
+  },
+  {
+   "n": 644,
+   "dev": "शौरिः",
+   "witness": {
+    "hf": 644,
+    "op": "1:1"
+   },
+   "verse": 69,
+   "inVerse": true
+  },
+  {
+   "n": 645,
+   "dev": "शूरजनेश्वरः",
+   "witness": {
+    "hf": 645,
+    "op": "1:1"
+   },
+   "verse": 69,
+   "inVerse": true
+  },
+  {
+   "n": 646,
+   "dev": "त्रिलोकात्मा",
+   "witness": {
+    "hf": 646,
+    "op": "1:1"
+   },
+   "verse": 69,
+   "inVerse": true
+  },
+  {
+   "n": 647,
+   "dev": "त्रिलोकेशः",
+   "witness": {
+    "hf": 647,
+    "op": "1:1"
+   },
+   "verse": 69,
+   "inVerse": true
+  },
+  {
+   "n": 648,
+   "dev": "केशवः",
+   "witness": {
+    "hf": 648,
+    "op": "1:1"
+   },
+   "verse": 69,
+   "inVerse": true
+  },
+  {
+   "n": 649,
+   "dev": "केशिहा",
+   "witness": {
+    "hf": 649,
+    "op": "1:1"
+   },
+   "witnessDev": "केशीहा",
+   "correction": "Witness typo केशीहा; verse and CE 13.135.82c read केशिहा.",
+   "verse": 69,
+   "inVerse": true
+  },
+  {
+   "n": 650,
+   "dev": "हरिः",
+   "witness": {
+    "hf": 650,
+    "op": "1:1"
+   },
+   "verse": 69,
+   "inVerse": true
+  },
+  {
+   "n": 651,
+   "dev": "कामदेवः",
+   "witness": {
+    "hf": 651,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 652,
+   "dev": "कामपालः",
+   "witness": {
+    "hf": 652,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 653,
+   "dev": "कामी",
+   "witness": {
+    "hf": 653,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 654,
+   "dev": "कान्तः",
+   "witness": {
+    "hf": 654,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 655,
+   "dev": "कृतागमः",
+   "witness": {
+    "hf": 655,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 656,
+   "dev": "अनिर्देश्यवपुः",
+   "witness": {
+    "hf": 656,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 657,
+   "dev": "विष्णुः",
+   "witness": {
+    "hf": 657,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 658,
+   "dev": "वीरः",
+   "witness": {
+    "hf": 658,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 659,
+   "dev": "अनन्तः",
+   "witness": {
+    "hf": 659,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 660,
+   "dev": "धनञ्जयः",
+   "witness": {
+    "hf": 660,
+    "op": "1:1"
+   },
+   "verse": 70,
+   "inVerse": true
+  },
+  {
+   "n": 661,
+   "dev": "ब्रह्मण्यः",
+   "witness": {
+    "hf": 661,
+    "op": "1:1"
+   },
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 662,
+   "dev": "ब्रह्मकृत्",
+   "witness": {
+    "hf": 662,
+    "op": "1:1"
+   },
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 663,
+   "dev": "ब्रह्मा",
+   "witness": {
+    "hf": 663,
+    "op": "1:1"
+   },
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 664,
+   "dev": "ब्रह्म",
+   "witness": {
+    "hf": 664,
+    "op": "1:1"
+   },
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 665,
+   "dev": "ब्रह्मविवर्धनः",
+   "witness": {
+    "hf": 665,
+    "op": "1:1"
+   },
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 666,
+   "dev": "ब्रह्मविद्",
+   "witness": {
+    "hf": 666,
+    "op": "1:1"
+   },
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 667,
+   "dev": "ब्राह्मणः",
+   "witness": {
+    "hf": 667,
+    "op": "1:1"
+   },
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 668,
+   "dev": "ब्रह्मी",
+   "witness": {
+    "hf": 668,
+    "op": "1:1"
+   },
+   "witnessDev": "ब्राह्मी",
+   "correction": "Witness ब्राह्मी; verse (ब्राह्मणो ब्रह्मी), CE 13.135.84 and Sastry (Brahmi) read ब्रह्मी.",
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 669,
+   "dev": "ब्रह्मज्ञः",
+   "witness": {
+    "hf": 669,
+    "op": "1:1"
+   },
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 670,
+   "dev": "ब्राह्मणप्रियः",
+   "witness": {
+    "hf": 670,
+    "op": "1:1"
+   },
+   "verse": 71,
+   "inVerse": true
+  },
+  {
+   "n": 671,
+   "dev": "महाक्रमः",
+   "witness": {
+    "hf": 671,
+    "op": "1:1"
+   },
+   "verse": 72,
+   "inVerse": true
+  },
+  {
+   "n": 672,
+   "dev": "महाकर्मा",
+   "witness": {
+    "hf": 672,
+    "op": "1:1"
+   },
+   "verse": 72,
+   "inVerse": true
+  },
+  {
+   "n": 673,
+   "dev": "महातेजाः",
+   "witness": {
+    "hf": 673,
+    "op": "1:1"
+   },
+   "verse": 72,
+   "inVerse": true
+  },
+  {
+   "n": 674,
+   "dev": "महोरगः",
+   "witness": {
+    "hf": 674,
+    "op": "1:1"
+   },
+   "verse": 72,
+   "inVerse": true
+  },
+  {
+   "n": 675,
+   "dev": "महाक्रतुः",
+   "witness": {
+    "hf": 675,
+    "op": "1:1"
+   },
+   "verse": 72,
+   "inVerse": true
+  },
+  {
+   "n": 676,
+   "dev": "महायज्वा",
+   "witness": {
+    "hf": 676,
+    "op": "1:1"
+   },
+   "verse": 72,
+   "inVerse": true
+  },
+  {
+   "n": 677,
+   "dev": "महायज्ञः",
+   "witness": {
+    "hf": 677,
+    "op": "1:1"
+   },
+   "verse": 72,
+   "inVerse": true
+  },
+  {
+   "n": 678,
+   "dev": "महाहविः",
+   "witness": {
+    "hf": 678,
+    "op": "1:1"
+   },
+   "verse": 72,
+   "inVerse": true
+  },
+  {
+   "n": 679,
+   "dev": "स्तव्यः",
+   "witness": {
+    "hf": 679,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 680,
+   "dev": "स्तवप्रियः",
+   "witness": {
+    "hf": 680,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 681,
+   "dev": "स्तोत्रम्",
+   "witness": {
+    "hf": 681,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 682,
+   "dev": "स्तुतिः",
+   "witness": {
+    "hf": 682,
+    "op": "1:1"
+   },
+   "witnessDev": "स्तुतः",
+   "correction": "Witness स्तुतः; verse (स्तोत्रं स्तुतिः स्तोता), CE and Sastry (682. The act of praising, Stutih) read स्तुतिः.",
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 683,
+   "dev": "स्तोता",
+   "witness": {
+    "hf": 683,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 684,
+   "dev": "रणप्रियः",
+   "witness": {
+    "hf": 684,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 685,
+   "dev": "पूर्णः",
+   "witness": {
+    "hf": 685,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 686,
+   "dev": "पूरयिता",
+   "witness": {
+    "hf": 686,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 687,
+   "dev": "पुण्यः",
+   "witness": {
+    "hf": 687,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 688,
+   "dev": "पुण्यकीर्तिः",
+   "witness": {
+    "hf": 688,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 689,
+   "dev": "अनामयः",
+   "witness": {
+    "hf": 689,
+    "op": "1:1"
+   },
+   "verse": 73,
+   "inVerse": true
+  },
+  {
+   "n": 690,
+   "dev": "मनोजवः",
+   "witness": {
+    "hf": 690,
+    "op": "1:1"
+   },
+   "verse": 74,
+   "inVerse": true
+  },
+  {
+   "n": 691,
+   "dev": "तीर्थकरः",
+   "witness": {
+    "hf": 691,
+    "op": "1:1"
+   },
+   "verse": 74,
+   "inVerse": true
+  },
+  {
+   "n": 692,
+   "dev": "वसुरेताः",
+   "witness": {
+    "hf": 692,
+    "op": "1:1"
+   },
+   "verse": 74,
+   "inVerse": true
+  },
+  {
+   "n": 693,
+   "dev": "वसुप्रदः",
+   "witness": {
+    "hf": 693,
+    "op": "1:1"
+   },
+   "verse": 74,
+   "inVerse": true
+  },
+  {
+   "n": 694,
+   "dev": "वसुप्रदः",
+   "witness": {
+    "hf": 694,
+    "op": "1:1"
+   },
+   "verse": 74,
+   "inVerse": true
+  },
+  {
+   "n": 695,
+   "dev": "वासुदेवः",
+   "witness": {
+    "hf": 695,
+    "op": "1:1"
+   },
+   "verse": 74,
+   "inVerse": true
+  },
+  {
+   "n": 696,
+   "dev": "वसुः",
+   "witness": {
+    "hf": 696,
+    "op": "1:1"
+   },
+   "verse": 74,
+   "inVerse": true
+  },
+  {
+   "n": 697,
+   "dev": "वसुमनाः",
+   "witness": {
+    "hf": 697,
+    "op": "1:1"
+   },
+   "verse": 74,
+   "inVerse": true
+  },
+  {
+   "n": 698,
+   "dev": "हविः",
+   "witness": {
+    "hf": 698,
+    "op": "1:1"
+   },
+   "verse": 74,
+   "inVerse": true
+  },
+  {
+   "n": 699,
+   "dev": "सद्गतिः",
+   "witness": {
+    "hf": 699,
+    "op": "1:1"
+   },
+   "verse": 75,
+   "inVerse": true
+  },
+  {
+   "n": 700,
+   "dev": "सत्कृतिः",
+   "witness": {
+    "hf": 700,
+    "op": "1:1"
+   },
+   "verse": 75,
+   "inVerse": true
+  },
+  {
+   "n": 701,
+   "dev": "सत्ता",
+   "witness": {
+    "hf": 701,
+    "op": "1:1"
+   },
+   "verse": 75,
+   "inVerse": true
+  },
+  {
+   "n": 702,
+   "dev": "सद्भूतिः",
+   "witness": {
+    "hf": 702,
+    "op": "1:1"
+   },
+   "verse": 75,
+   "inVerse": true
+  },
+  {
+   "n": 703,
+   "dev": "सत्परायणः",
+   "witness": {
+    "hf": 703,
+    "op": "1:1"
+   },
+   "verse": 75,
+   "inVerse": true
+  },
+  {
+   "n": 704,
+   "dev": "शूरसेनः",
+   "witness": {
+    "hf": 704,
+    "op": "1:1"
+   },
+   "verse": 75,
+   "inVerse": true
+  },
+  {
+   "n": 705,
+   "dev": "यदुश्रेष्ठः",
+   "witness": {
+    "hf": 705,
+    "op": "1:1"
+   },
+   "verse": 75,
+   "inVerse": true
+  },
+  {
+   "n": 706,
+   "dev": "सन्निवासः",
+   "witness": {
+    "hf": 706,
+    "op": "1:1"
+   },
+   "verse": 75,
+   "inVerse": true
+  },
+  {
+   "n": 707,
+   "dev": "सुयामुनः",
+   "witness": {
+    "hf": 707,
+    "op": "1:1"
+   },
+   "verse": 75,
+   "inVerse": true
+  },
+  {
+   "n": 708,
+   "dev": "भूतावासः",
+   "witness": {
+    "hf": 708,
+    "op": "1:1"
+   },
+   "verse": 76,
+   "inVerse": true
+  },
+  {
+   "n": 709,
+   "dev": "वासुदेवः",
+   "witness": {
+    "hf": 709,
+    "op": "1:1"
+   },
+   "verse": 76,
+   "inVerse": true
+  },
+  {
+   "n": 710,
+   "dev": "सर्वासुनिलयः",
+   "witness": {
+    "hf": 710,
+    "op": "1:1"
+   },
+   "verse": 76,
+   "inVerse": true
+  },
+  {
+   "n": 711,
+   "dev": "अनलः",
+   "witness": {
+    "hf": 711,
+    "op": "1:1"
+   },
+   "verse": 76,
+   "inVerse": true
+  },
+  {
+   "n": 712,
+   "dev": "दर्पहा",
+   "witness": {
+    "hf": 712,
+    "op": "1:1"
+   },
+   "verse": 76,
+   "inVerse": true
+  },
+  {
+   "n": 713,
+   "dev": "दर्पदः",
+   "witness": {
+    "hf": 713,
+    "op": "1:1"
+   },
+   "verse": 76,
+   "inVerse": true
+  },
+  {
+   "n": 714,
+   "dev": "दृप्तः",
+   "witness": {
+    "hf": 714,
+    "op": "1:1"
+   },
+   "verse": 76,
+   "inVerse": true
+  },
+  {
+   "n": 715,
+   "dev": "दुर्धरः",
+   "witness": {
+    "hf": 715,
+    "op": "1:1"
+   },
+   "verse": 76,
+   "inVerse": true
+  },
+  {
+   "n": 716,
+   "dev": "अपराजितः",
+   "witness": {
+    "hf": 716,
+    "op": "1:1"
+   },
+   "verse": 76,
+   "inVerse": true
+  },
+  {
+   "n": 717,
+   "dev": "विश्वमूर्तिः",
+   "witness": {
+    "hf": 717,
+    "op": "1:1"
+   },
+   "verse": 77,
+   "inVerse": true
+  },
+  {
+   "n": 718,
+   "dev": "महामूर्तिः",
+   "witness": {
+    "hf": 718,
+    "op": "1:1"
+   },
+   "verse": 77,
+   "inVerse": true
+  },
+  {
+   "n": 719,
+   "dev": "दीप्तमूर्तिः",
+   "witness": {
+    "hf": 719,
+    "op": "1:1"
+   },
+   "verse": 77,
+   "inVerse": true
+  },
+  {
+   "n": 720,
+   "dev": "अमूर्तिमान्",
+   "witness": {
+    "hf": 720,
+    "op": "1:1"
+   },
+   "verse": 77,
+   "inVerse": true
+  },
+  {
+   "n": 721,
+   "dev": "अनेकमूर्तिः",
+   "witness": {
+    "hf": 721,
+    "op": "1:1"
+   },
+   "verse": 77,
+   "inVerse": true
+  },
+  {
+   "n": 722,
+   "dev": "अव्यक्तः",
+   "witness": {
+    "hf": 722,
+    "op": "1:1"
+   },
+   "verse": 77,
+   "inVerse": true
+  },
+  {
+   "n": 723,
+   "dev": "शतमूर्तिः",
+   "witness": {
+    "hf": 723,
+    "op": "1:1"
+   },
+   "verse": 77,
+   "inVerse": true
+  },
+  {
+   "n": 724,
+   "dev": "शताननः",
+   "witness": {
+    "hf": 724,
+    "op": "1:1"
+   },
+   "verse": 77,
+   "inVerse": true
+  },
+  {
+   "n": 725,
+   "dev": "एकः",
+   "witness": {
+    "hf": 725,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 726,
+   "dev": "नैकः",
+   "witness": {
+    "hf": 726,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 727,
+   "dev": "सवः",
+   "witness": {
+    "hf": 727,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 728,
+   "dev": "कः",
+   "witness": {
+    "hf": 728,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 729,
+   "dev": "किम्",
+   "witness": {
+    "hf": 729,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 730,
+   "dev": "यत्",
+   "witness": {
+    "hf": 730,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 731,
+   "dev": "तत्",
+   "witness": {
+    "hf": 731,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 732,
+   "dev": "पदमनुत्तमम्",
+   "witness": {
+    "hf": 732,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 733,
+   "dev": "लोकबन्धुः",
+   "witness": {
+    "hf": 733,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 734,
+   "dev": "लोकनाथः",
+   "witness": {
+    "hf": 734,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 735,
+   "dev": "माधवः",
+   "witness": {
+    "hf": 735,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 736,
+   "dev": "भक्तवत्सलः",
+   "witness": {
+    "hf": 736,
+    "op": "1:1"
+   },
+   "verse": 78,
+   "inVerse": true
+  },
+  {
+   "n": 737,
+   "dev": "सुवर्णवर्णः",
+   "witness": {
+    "hf": 737,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 738,
+   "dev": "हेमाङ्गः",
+   "witness": {
+    "hf": 738,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 739,
+   "dev": "वराङ्गः",
+   "witness": {
+    "hf": 739,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 740,
+   "dev": "चन्दनाङ्गदी",
+   "witness": {
+    "hf": 740,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 741,
+   "dev": "वीरहा",
+   "witness": {
+    "hf": 741,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 742,
+   "dev": "विषमः",
+   "witness": {
+    "hf": 742,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 743,
+   "dev": "शून्यः",
+   "witness": {
+    "hf": 743,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 744,
+   "dev": "घृताशीः",
+   "witness": {
+    "hf": 744,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 745,
+   "dev": "अचलः",
+   "witness": {
+    "hf": 745,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 746,
+   "dev": "चलः",
+   "witness": {
+    "hf": 746,
+    "op": "1:1"
+   },
+   "verse": 79,
+   "inVerse": true
+  },
+  {
+   "n": 747,
+   "dev": "अमानी",
+   "witness": {
+    "hf": 747,
+    "op": "1:1"
+   },
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 748,
+   "dev": "मानदः",
+   "witness": {
+    "hf": 748,
+    "op": "1:1"
+   },
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 749,
+   "dev": "मान्यः",
+   "witness": {
+    "hf": 749,
+    "op": "1:1"
+   },
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 750,
+   "dev": "लोकस्वामी",
+   "witness": {
+    "hf": 750,
+    "op": "1:1"
+   },
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 751,
+   "dev": "त्रिलोकधृक्",
+   "witness": {
+    "hf": 751,
+    "op": "1:1"
+   },
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 752,
+   "dev": "सुमेधाः",
+   "witness": {
+    "hf": 752,
+    "op": "1:1"
+   },
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 753,
+   "dev": "मेधजः",
+   "witness": {
+    "hf": 753,
+    "op": "1:1"
+   },
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 754,
+   "dev": "धन्यः",
+   "witness": {
+    "hf": 754,
+    "op": "1:1"
+   },
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 755,
+   "dev": "सत्यमेधाः",
+   "witness": {
+    "hf": 755,
+    "op": "1:1"
+   },
+   "witnessDev": "सत्यमेधः",
+   "correction": "Witness सत्यमेधः; verse and CE read सत्यमेधा (as-stem, nom. सत्यमेधाः).",
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 756,
+   "dev": "धराधरः",
+   "witness": {
+    "hf": 756,
+    "op": "1:1"
+   },
+   "verse": 80,
+   "inVerse": true
+  },
+  {
+   "n": 757,
+   "dev": "तेजोवृषः",
+   "witness": {
+    "hf": 757,
+    "op": "1:1"
+   },
+   "verse": 81,
+   "inVerse": true
+  },
+  {
+   "n": 758,
+   "dev": "द्युतिधरः",
+   "witness": {
+    "hf": 758,
+    "op": "1:1"
+   },
+   "verse": 81,
+   "inVerse": true
+  },
+  {
+   "n": 759,
+   "dev": "सर्वशस्त्रभृतां वरः",
+   "witness": {
+    "hf": 759,
+    "op": "1:1"
+   },
+   "verse": 81,
+   "inVerse": true
+  },
+  {
+   "n": 760,
+   "dev": "प्रग्रहः",
+   "witness": {
+    "hf": 760,
+    "op": "1:1"
+   },
+   "verse": 81,
+   "inVerse": true
+  },
+  {
+   "n": 761,
+   "dev": "निग्रहः",
+   "witness": {
+    "hf": 761,
+    "op": "1:1"
+   },
+   "verse": 81,
+   "inVerse": true
+  },
+  {
+   "n": 762,
+   "dev": "व्यग्रः",
+   "witness": {
+    "hf": 762,
+    "op": "1:1"
+   },
+   "verse": 81,
+   "inVerse": true
+  },
+  {
+   "n": 763,
+   "dev": "नैकशृङ्गः",
+   "witness": {
+    "hf": 763,
+    "op": "1:1"
+   },
+   "verse": 81,
+   "inVerse": true
+  },
+  {
+   "n": 764,
+   "dev": "गदाग्रजः",
+   "witness": {
+    "hf": 764,
+    "op": "1:1"
+   },
+   "verse": 81,
+   "inVerse": true
+  },
+  {
+   "n": 765,
+   "dev": "चतुर्मूर्तिः",
+   "witness": {
+    "hf": 765,
+    "op": "1:1"
+   },
+   "verse": 82,
+   "inVerse": true
+  },
+  {
+   "n": 766,
+   "dev": "चतुर्बाहुः",
+   "witness": {
+    "hf": 766,
+    "op": "1:1"
+   },
+   "verse": 82,
+   "inVerse": true
+  },
+  {
+   "n": 767,
+   "dev": "चतुर्व्यूहः",
+   "witness": {
+    "hf": 767,
+    "op": "1:1"
+   },
+   "verse": 82,
+   "inVerse": true
+  },
+  {
+   "n": 768,
+   "dev": "चतुर्गतिः",
+   "witness": {
+    "hf": 768,
+    "op": "1:1"
+   },
+   "verse": 82,
+   "inVerse": true
+  },
+  {
+   "n": 769,
+   "dev": "चतुरात्मा",
+   "witness": {
+    "hf": 769,
+    "op": "1:1"
+   },
+   "verse": 82,
+   "inVerse": true
+  },
+  {
+   "n": 770,
+   "dev": "चतुर्भावः",
+   "witness": {
+    "hf": 770,
+    "op": "1:1"
+   },
+   "verse": 82,
+   "inVerse": true
+  },
+  {
+   "n": 771,
+   "dev": "चतुर्वेदविद्",
+   "witness": {
+    "hf": 771,
+    "op": "1:1"
+   },
+   "verse": 82,
+   "inVerse": true
+  },
+  {
+   "n": 772,
+   "dev": "एकपात्",
+   "witness": {
+    "hf": 772,
+    "op": "1:1"
+   },
+   "verse": 82,
+   "inVerse": true
+  },
+  {
+   "n": 773,
+   "dev": "समावर्तः",
+   "witness": {
+    "hf": 773,
+    "op": "1:1"
+   },
+   "verse": 83,
+   "inVerse": true
+  },
+  {
+   "n": 774,
+   "dev": "निवृत्तात्मा",
+   "witness": {
+    "hf": 774,
+    "op": "1:1"
+   },
+   "verse": 83,
+   "inVerse": true
+  },
+  {
+   "n": 775,
+   "dev": "दुर्जयः",
+   "witness": {
+    "hf": 775,
+    "op": "1:1"
+   },
+   "verse": 83,
+   "inVerse": true
+  },
+  {
+   "n": 776,
+   "dev": "दुरतिक्रमः",
+   "witness": {
+    "hf": 776,
+    "op": "1:1"
+   },
+   "verse": 83,
+   "inVerse": true
+  },
+  {
+   "n": 777,
+   "dev": "दुर्लभः",
+   "witness": {
+    "hf": 777,
+    "op": "1:1"
+   },
+   "verse": 83,
+   "inVerse": true
+  },
+  {
+   "n": 778,
+   "dev": "दुर्गमः",
+   "witness": {
+    "hf": 778,
+    "op": "1:1"
+   },
+   "verse": 83,
+   "inVerse": true
+  },
+  {
+   "n": 779,
+   "dev": "दुर्गः",
+   "witness": {
+    "hf": 779,
+    "op": "1:1"
+   },
+   "verse": 83,
+   "inVerse": true
+  },
+  {
+   "n": 780,
+   "dev": "दुरावासः",
+   "witness": {
+    "hf": 780,
+    "op": "1:1"
+   },
+   "verse": 83,
+   "inVerse": true
+  },
+  {
+   "n": 781,
+   "dev": "दुरारिहा",
+   "witness": {
+    "hf": 781,
+    "op": "1:1"
+   },
+   "verse": 83,
+   "inVerse": true
+  },
+  {
+   "n": 782,
+   "dev": "शुभाङ्गः",
+   "witness": {
+    "hf": 782,
+    "op": "1:1"
+   },
+   "verse": 84,
+   "inVerse": true
+  },
+  {
+   "n": 783,
+   "dev": "लोकसारङ्गः",
+   "witness": {
+    "hf": 783,
+    "op": "1:1"
+   },
+   "verse": 84,
+   "inVerse": true
+  },
+  {
+   "n": 784,
+   "dev": "सुतन्तुः",
+   "witness": {
+    "hf": 784,
+    "op": "1:1"
+   },
+   "verse": 84,
+   "inVerse": true
+  },
+  {
+   "n": 785,
+   "dev": "तन्तुवर्धनः",
+   "witness": {
+    "hf": 785,
+    "op": "1:1"
+   },
+   "verse": 84,
+   "inVerse": true
+  },
+  {
+   "n": 786,
+   "dev": "इन्द्रकर्मा",
+   "witness": {
+    "hf": 786,
+    "op": "1:1"
+   },
+   "verse": 84,
+   "inVerse": true
+  },
+  {
+   "n": 787,
+   "dev": "महाकर्मा",
+   "witness": {
+    "hf": 787,
+    "op": "1:1"
+   },
+   "verse": 84,
+   "inVerse": true
+  },
+  {
+   "n": 788,
+   "dev": "कृतकर्मा",
+   "witness": {
+    "hf": 788,
+    "op": "1:1"
+   },
+   "verse": 84,
+   "inVerse": true
+  },
+  {
+   "n": 789,
+   "dev": "कृतागमः",
+   "witness": {
+    "hf": 789,
+    "op": "1:1"
+   },
+   "verse": 84,
+   "inVerse": true
+  },
+  {
+   "n": 790,
+   "dev": "उद्भवः",
+   "witness": {
+    "hf": 790,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 791,
+   "dev": "सुन्दरः",
+   "witness": {
+    "hf": 791,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 792,
+   "dev": "सुन्दः",
+   "witness": {
+    "hf": 792,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 793,
+   "dev": "रत्ननाभः",
+   "witness": {
+    "hf": 793,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 794,
+   "dev": "सुलोचनः",
+   "witness": {
+    "hf": 794,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 795,
+   "dev": "अर्कः",
+   "witness": {
+    "hf": 795,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 796,
+   "dev": "वाजसनः",
+   "witness": {
+    "hf": 796,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 797,
+   "dev": "शृङ्गी",
+   "witness": {
+    "hf": 797,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 798,
+   "dev": "जयन्तः",
+   "witness": {
+    "hf": 798,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 799,
+   "dev": "सर्वविज्जयी",
+   "witness": {
+    "hf": 799,
+    "op": "1:1"
+   },
+   "verse": 85,
+   "inVerse": true
+  },
+  {
+   "n": 800,
+   "dev": "सुवर्णबिन्दुः",
+   "witness": {
+    "hf": 800,
+    "op": "1:1"
+   },
+   "verse": 86,
+   "inVerse": true
+  },
+  {
+   "n": 801,
+   "dev": "अक्षोभ्यः",
+   "witness": {
+    "hf": 801,
+    "op": "1:1"
+   },
+   "verse": 86,
+   "inVerse": true
+  },
+  {
+   "n": 802,
+   "dev": "सर्ववागीश्वरेश्वरः",
+   "witness": {
+    "hf": 802,
+    "op": "1:1"
+   },
+   "verse": 86,
+   "inVerse": true
+  },
+  {
+   "n": 803,
+   "dev": "महाह्रदः",
+   "witness": {
+    "hf": 803,
+    "op": "1:1"
+   },
+   "verse": 86,
+   "inVerse": true
+  },
+  {
+   "n": 804,
+   "dev": "महागर्तः",
+   "witness": {
+    "hf": 804,
+    "op": "1:1"
+   },
+   "verse": 86,
+   "inVerse": true
+  },
+  {
+   "n": 805,
+   "dev": "महाभूतः",
+   "witness": {
+    "hf": 805,
+    "op": "1:1"
+   },
+   "verse": 86,
+   "inVerse": true
+  },
+  {
+   "n": 806,
+   "dev": "महानिधिः",
+   "witness": {
+    "hf": 806,
+    "op": "1:1"
+   },
+   "verse": 86,
+   "inVerse": true
+  },
+  {
+   "n": 807,
+   "dev": "कुमुदः",
+   "witness": {
+    "hf": 807,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 808,
+   "dev": "कुन्दरः",
+   "witness": {
+    "hf": 808,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 809,
+   "dev": "कुन्दः",
+   "witness": {
+    "hf": 809,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 810,
+   "dev": "पर्जन्यः",
+   "witness": {
+    "hf": 810,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 811,
+   "dev": "पावनः",
+   "witness": {
+    "hf": 811,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 812,
+   "dev": "अनिलः",
+   "witness": {
+    "hf": 812,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 813,
+   "dev": "अमृताशः",
+   "witness": {
+    "hf": 813,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 814,
+   "dev": "अमृतवपुः",
+   "witness": {
+    "hf": 814,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 815,
+   "dev": "सर्वज्ञः",
+   "witness": {
+    "hf": 815,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 816,
+   "dev": "सर्वतोमुखः",
+   "witness": {
+    "hf": 816,
+    "op": "1:1"
+   },
+   "verse": 87,
+   "inVerse": true
+  },
+  {
+   "n": 817,
+   "dev": "सुलभः",
+   "witness": {
+    "hf": 817,
+    "op": "1:1"
+   },
+   "verse": 88,
+   "inVerse": true
+  },
+  {
+   "n": 818,
+   "dev": "सुव्रतः",
+   "witness": {
+    "hf": 818,
+    "op": "1:1"
+   },
+   "verse": 88,
+   "inVerse": true
+  },
+  {
+   "n": 819,
+   "dev": "सिद्धः",
+   "witness": {
+    "hf": 819,
+    "op": "1:1"
+   },
+   "verse": 88,
+   "inVerse": true
+  },
+  {
+   "n": 820,
+   "dev": "शत्रुजित्",
+   "witness": {
+    "hf": 820,
+    "op": "1:1"
+   },
+   "verse": 88,
+   "inVerse": true
+  },
+  {
+   "n": 821,
+   "dev": "शत्रुतापनः",
+   "witness": {
+    "hf": 821,
+    "op": "1:1"
+   },
+   "verse": 88,
+   "inVerse": true
+  },
+  {
+   "n": 822,
+   "dev": "न्यग्रोधः",
+   "witness": {
+    "hf": 822,
+    "op": "1:1"
+   },
+   "verse": 88,
+   "inVerse": true
+  },
+  {
+   "n": 823,
+   "dev": "उदुम्बरः",
+   "witness": {
+    "hf": 823,
+    "op": "1:1"
+   },
+   "verse": 88,
+   "inVerse": true
+  },
+  {
+   "n": 824,
+   "dev": "अश्वत्थः",
+   "witness": {
+    "hf": 824,
+    "op": "1:1"
+   },
+   "verse": 88,
+   "inVerse": true
+  },
+  {
+   "n": 825,
+   "dev": "चाणूरान्ध्रनिषूदनः",
+   "witness": {
+    "hf": 825,
+    "op": "1:1"
+   },
+   "verse": 88,
+   "inVerse": true
+  },
+  {
+   "n": 826,
+   "dev": "सहस्रार्चिः",
+   "witness": {
+    "hf": 826,
+    "op": "1:1"
+   },
+   "verse": 89,
+   "inVerse": true
+  },
+  {
+   "n": 827,
+   "dev": "सप्तजिह्वः",
+   "witness": {
+    "hf": 827,
+    "op": "1:1"
+   },
+   "verse": 89,
+   "inVerse": true
+  },
+  {
+   "n": 828,
+   "dev": "सप्तैधाः",
+   "witness": {
+    "hf": 828,
+    "op": "1:1"
+   },
+   "witnessDev": "सप्तधैधाः",
+   "correction": "Witness typo सप्तधैधाः; verse, CE 13.135.102a and Sastry (Saptaidhāh) read सप्तैधाः.",
+   "verse": 89,
+   "inVerse": true
+  },
+  {
+   "n": 829,
+   "dev": "सप्तवाहनः",
+   "witness": {
+    "hf": 829,
+    "op": "1:1"
+   },
+   "verse": 89,
+   "inVerse": true
+  },
+  {
+   "n": 830,
+   "dev": "अमूर्तिः",
+   "witness": {
+    "hf": 830,
+    "op": "1:1"
+   },
+   "verse": 89,
+   "inVerse": true
+  },
+  {
+   "n": 831,
+   "dev": "अनघः",
+   "witness": {
+    "hf": 832,
+    "op": "1:1"
+   },
+   "witnessDev": "अचिन्त्यः",
+   "correction": "Witness has 831/832 in reverse order; verse (अमूर्तिरनघोऽचिन्त्यो), CE 13.135.102c and Sastry (831 Anaghah, 832 Achintyah) agree.",
+   "verse": 89,
+   "inVerse": true
+  },
+  {
+   "n": 832,
+   "dev": "अचिन्त्यः",
+   "witness": {
+    "hf": 831,
+    "op": "1:1"
+   },
+   "witnessDev": "अनघः",
+   "correction": "Witness has 831/832 in reverse order; verse (अमूर्तिरनघोऽचिन्त्यो), CE 13.135.102c and Sastry (831 Anaghah, 832 Achintyah) agree.",
+   "verse": 89,
+   "inVerse": true
+  },
+  {
+   "n": 833,
+   "dev": "भयकृत्",
+   "witness": {
+    "hf": 833,
+    "op": "1:1"
+   },
+   "verse": 89,
+   "inVerse": true
+  },
+  {
+   "n": 834,
+   "dev": "भयनाशनः",
+   "witness": {
+    "hf": 834,
+    "op": "1:1"
+   },
+   "verse": 89,
+   "inVerse": true
+  },
+  {
+   "n": 835,
+   "dev": "अणुः",
+   "witness": {
+    "hf": 835,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 836,
+   "dev": "बृहत्",
+   "witness": {
+    "hf": 836,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 837,
+   "dev": "कृशः",
+   "witness": {
+    "hf": 837,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 838,
+   "dev": "स्थूलः",
+   "witness": {
+    "hf": 838,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 839,
+   "dev": "गुणभृत्",
+   "witness": {
+    "hf": 839,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 840,
+   "dev": "निर्गुणः",
+   "witness": {
+    "hf": 840,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 841,
+   "dev": "महान्",
+   "witness": {
+    "hf": 841,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 842,
+   "dev": "अधृतः",
+   "witness": {
+    "hf": 842,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 843,
+   "dev": "स्वधृतः",
+   "witness": {
+    "hf": 843,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 844,
+   "dev": "स्वास्यः",
+   "witness": {
+    "hf": 844,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 845,
+   "dev": "प्राग्वंशः",
+   "witness": {
+    "hf": 845,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 846,
+   "dev": "वंशवर्धनः",
+   "witness": {
+    "hf": 846,
+    "op": "1:1"
+   },
+   "verse": 90,
+   "inVerse": true
+  },
+  {
+   "n": 847,
+   "dev": "भारभृत्",
+   "witness": {
+    "hf": 847,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 848,
+   "dev": "कथितः",
+   "witness": {
+    "hf": 848,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 849,
+   "dev": "योगी",
+   "witness": {
+    "hf": 849,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 850,
+   "dev": "योगीशः",
+   "witness": {
+    "hf": 850,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 851,
+   "dev": "सर्वकामदः",
+   "witness": {
+    "hf": 851,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 852,
+   "dev": "आश्रमः",
+   "witness": {
+    "hf": 852,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 853,
+   "dev": "श्रमणः",
+   "witness": {
+    "hf": 853,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 854,
+   "dev": "क्षामः",
+   "witness": {
+    "hf": 854,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 855,
+   "dev": "सुपर्णः",
+   "witness": {
+    "hf": 855,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 856,
+   "dev": "वायुवाहनः",
+   "witness": {
+    "hf": 856,
+    "op": "1:1"
+   },
+   "verse": 91,
+   "inVerse": true
+  },
+  {
+   "n": 857,
+   "dev": "धनुर्धरः",
+   "witness": {
+    "hf": 857,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 858,
+   "dev": "धनुर्वेदः",
+   "witness": {
+    "hf": 858,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 859,
+   "dev": "दण्डः",
+   "witness": {
+    "hf": 859,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 860,
+   "dev": "दमयिता",
+   "witness": {
+    "hf": 860,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 861,
+   "dev": "दमः",
+   "witness": {
+    "hf": 861,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 862,
+   "dev": "अपराजितः",
+   "witness": {
+    "hf": 862,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 863,
+   "dev": "सर्वसहः",
+   "witness": {
+    "hf": 863,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 864,
+   "dev": "नियन्ता",
+   "witness": {
+    "hf": 864,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 865,
+   "dev": "नियमः",
+   "witness": {
+    "hf": 865,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 866,
+   "dev": "यमः",
+   "witness": {
+    "hf": 866,
+    "op": "1:1"
+   },
+   "verse": 92,
+   "inVerse": true
+  },
+  {
+   "n": 867,
+   "dev": "सत्त्ववान्",
+   "witness": {
+    "hf": 867,
+    "op": "1:1"
+   },
+   "verse": 93,
+   "inVerse": true
+  },
+  {
+   "n": 868,
+   "dev": "सात्त्विकः",
+   "witness": {
+    "hf": 868,
+    "op": "1:1"
+   },
+   "verse": 93,
+   "inVerse": true
+  },
+  {
+   "n": 869,
+   "dev": "सत्यः",
+   "witness": {
+    "hf": 869,
+    "op": "1:1"
+   },
+   "verse": 93,
+   "inVerse": true
+  },
+  {
+   "n": 870,
+   "dev": "सत्यधर्मपरायणः",
+   "witness": {
+    "hf": 870,
+    "op": "1:1"
+   },
+   "verse": 93,
+   "inVerse": true
+  },
+  {
+   "n": 871,
+   "dev": "अभिप्रायः",
+   "witness": {
+    "hf": 871,
+    "op": "1:1"
+   },
+   "verse": 93,
+   "inVerse": true
+  },
+  {
+   "n": 872,
+   "dev": "प्रियार्हः",
+   "witness": {
+    "hf": 872,
+    "op": "1:1"
+   },
+   "verse": 93,
+   "inVerse": true
+  },
+  {
+   "n": 873,
+   "dev": "अर्हः",
+   "witness": {
+    "hf": 873,
+    "op": "1:1"
+   },
+   "verse": 93,
+   "inVerse": true
+  },
+  {
+   "n": 874,
+   "dev": "प्रियकृत्",
+   "witness": {
+    "hf": 874,
+    "op": "1:1"
+   },
+   "verse": 93,
+   "inVerse": true
+  },
+  {
+   "n": 875,
+   "dev": "प्रीतिवर्धनः",
+   "witness": {
+    "hf": 875,
+    "op": "1:1"
+   },
+   "verse": 93,
+   "inVerse": true
+  },
+  {
+   "n": 876,
+   "dev": "विहायसगतिः",
+   "witness": {
+    "hf": 876,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 877,
+   "dev": "ज्योतिः",
+   "witness": {
+    "hf": 877,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 878,
+   "dev": "सुरुचिः",
+   "witness": {
+    "hf": 878,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 879,
+   "dev": "हुतभुक्",
+   "witness": {
+    "hf": 879,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 880,
+   "dev": "विभुः",
+   "witness": {
+    "hf": 880,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 881,
+   "dev": "रविः",
+   "witness": {
+    "hf": 881,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 882,
+   "dev": "विरोचनः",
+   "witness": {
+    "hf": 882,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 883,
+   "dev": "सूर्यः",
+   "witness": {
+    "hf": 883,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 884,
+   "dev": "सविता",
+   "witness": {
+    "hf": 884,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 885,
+   "dev": "रविलोचनः",
+   "witness": {
+    "hf": 885,
+    "op": "1:1"
+   },
+   "verse": 94,
+   "inVerse": true
+  },
+  {
+   "n": 886,
+   "dev": "अनन्तः",
+   "witness": {
+    "hf": 886,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 887,
+   "dev": "हुतभुक्",
+   "witness": {
+    "hf": 887,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 888,
+   "dev": "भोक्ता",
+   "witness": {
+    "hf": 888,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 889,
+   "dev": "सुखदः",
+   "witness": {
+    "hf": 889,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 890,
+   "dev": "नैकजः",
+   "witness": {
+    "hf": 890,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 891,
+   "dev": "अग्रजः",
+   "witness": {
+    "hf": 891,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 892,
+   "dev": "अनिर्विण्णः",
+   "witness": {
+    "hf": 892,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 893,
+   "dev": "सदामर्षी",
+   "witness": {
+    "hf": 893,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 894,
+   "dev": "लोकाधिष्ठानम्",
+   "witness": {
+    "hf": 894,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 895,
+   "dev": "अद्भुतः",
+   "witness": {
+    "hf": 895,
+    "op": "1:1"
+   },
+   "verse": 95,
+   "inVerse": true
+  },
+  {
+   "n": 896,
+   "dev": "सनात्",
+   "witness": {
+    "hf": 896,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 897,
+   "dev": "सनातनतमः",
+   "witness": {
+    "hf": 897,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 898,
+   "dev": "कपिलः",
+   "witness": {
+    "hf": 898,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 899,
+   "dev": "कपिः",
+   "witness": {
+    "hf": 899,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 900,
+   "dev": "अव्ययः",
+   "witness": {
+    "hf": 900,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 901,
+   "dev": "स्वस्तिदः",
+   "witness": {
+    "hf": 901,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 902,
+   "dev": "स्वस्तिकृत्",
+   "witness": {
+    "hf": 902,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 903,
+   "dev": "स्वस्ति",
+   "witness": {
+    "hf": 903,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 904,
+   "dev": "स्वस्तिभुक्",
+   "witness": {
+    "hf": 904,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 905,
+   "dev": "स्वस्तिदक्षिणः",
+   "witness": {
+    "hf": 905,
+    "op": "1:1"
+   },
+   "verse": 96,
+   "inVerse": true
+  },
+  {
+   "n": 906,
+   "dev": "अरौद्रः",
+   "witness": {
+    "hf": 906,
+    "op": "1:1"
+   },
+   "verse": 97,
+   "inVerse": true
+  },
+  {
+   "n": 907,
+   "dev": "कुण्डली",
+   "witness": {
+    "hf": 907,
+    "op": "1:1"
+   },
+   "verse": 97,
+   "inVerse": true
+  },
+  {
+   "n": 908,
+   "dev": "चक्री",
+   "witness": {
+    "hf": 908,
+    "op": "1:1"
+   },
+   "verse": 97,
+   "inVerse": true
+  },
+  {
+   "n": 909,
+   "dev": "विक्रमी",
+   "witness": {
+    "hf": 909,
+    "op": "1:1"
+   },
+   "verse": 97,
+   "inVerse": true
+  },
+  {
+   "n": 910,
+   "dev": "ऊर्जितशासनः",
+   "witness": {
+    "hf": 910,
+    "op": "1:1"
+   },
+   "verse": 97,
+   "inVerse": true
+  },
+  {
+   "n": 911,
+   "dev": "शब्दातिगः",
+   "witness": {
+    "hf": 911,
+    "op": "1:1"
+   },
+   "verse": 97,
+   "inVerse": true
+  },
+  {
+   "n": 912,
+   "dev": "शब्दसहः",
+   "witness": {
+    "hf": 912,
+    "op": "1:1"
+   },
+   "verse": 97,
+   "inVerse": true
+  },
+  {
+   "n": 913,
+   "dev": "शिशिरः",
+   "witness": {
+    "hf": 913,
+    "op": "1:1"
+   },
+   "verse": 97,
+   "inVerse": true
+  },
+  {
+   "n": 914,
+   "dev": "शर्वरीकरः",
+   "witness": {
+    "hf": 914,
+    "op": "1:1"
+   },
+   "verse": 97,
+   "inVerse": true
+  },
+  {
+   "n": 915,
+   "dev": "अक्रूरः",
+   "witness": {
+    "hf": 915,
+    "op": "1:1"
+   },
+   "verse": 98,
+   "inVerse": true
+  },
+  {
+   "n": 916,
+   "dev": "पेशलः",
+   "witness": {
+    "hf": 916,
+    "op": "1:1"
+   },
+   "verse": 98,
+   "inVerse": true
+  },
+  {
+   "n": 917,
+   "dev": "दक्षः",
+   "witness": {
+    "hf": 917,
+    "op": "1:1"
+   },
+   "verse": 98,
+   "inVerse": true
+  },
+  {
+   "n": 918,
+   "dev": "दक्षिणः",
+   "witness": {
+    "hf": 918,
+    "op": "1:1"
+   },
+   "verse": 98,
+   "inVerse": true
+  },
+  {
+   "n": 919,
+   "dev": "क्षमिणां वरः",
+   "witness": {
+    "hf": 919,
+    "op": "1:1"
+   },
+   "verse": 98,
+   "inVerse": true
+  },
+  {
+   "n": 920,
+   "dev": "विद्वत्तमः",
+   "witness": {
+    "hf": 920,
+    "op": "1:1"
+   },
+   "verse": 98,
+   "inVerse": true
+  },
+  {
+   "n": 921,
+   "dev": "वीतभयः",
+   "witness": {
+    "hf": 921,
+    "op": "1:1"
+   },
+   "verse": 98,
+   "inVerse": true
+  },
+  {
+   "n": 922,
+   "dev": "पुण्यश्रवणकीर्तनः",
+   "witness": {
+    "hf": 922,
+    "op": "1:1"
+   },
+   "verse": 98,
+   "inVerse": true
+  },
+  {
+   "n": 923,
+   "dev": "उत्तारणः",
+   "witness": {
+    "hf": 923,
+    "op": "1:1"
+   },
+   "verse": 99,
+   "inVerse": true
+  },
+  {
+   "n": 924,
+   "dev": "दुष्कृतिहा",
+   "witness": {
+    "hf": 924,
+    "op": "1:1"
+   },
+   "verse": 99,
+   "inVerse": true
+  },
+  {
+   "n": 925,
+   "dev": "पुण्यः",
+   "witness": {
+    "hf": 925,
+    "op": "1:1"
+   },
+   "verse": 99,
+   "inVerse": true
+  },
+  {
+   "n": 926,
+   "dev": "दुःस्वप्ननाशनः",
+   "witness": {
+    "hf": 926,
+    "op": "1:1"
+   },
+   "verse": 99,
+   "inVerse": true
+  },
+  {
+   "n": 927,
+   "dev": "वीरहा",
+   "witness": {
+    "hf": 927,
+    "op": "1:1"
+   },
+   "verse": 99,
+   "inVerse": true
+  },
+  {
+   "n": 928,
+   "dev": "रक्षणः",
+   "witness": {
+    "hf": 928,
+    "op": "1:1"
+   },
+   "verse": 99,
+   "inVerse": true
+  },
+  {
+   "n": 929,
+   "dev": "सन्तः",
+   "witness": {
+    "hf": 929,
+    "op": "1:1"
+   },
+   "verse": 99,
+   "inVerse": true
+  },
+  {
+   "n": 930,
+   "dev": "जीवनः",
+   "witness": {
+    "hf": 930,
+    "op": "1:1"
+   },
+   "verse": 99,
+   "inVerse": true
+  },
+  {
+   "n": 931,
+   "dev": "पर्यवस्थितः",
+   "witness": {
+    "hf": 931,
+    "op": "1:1"
+   },
+   "verse": 99,
+   "inVerse": true
+  },
+  {
+   "n": 932,
+   "dev": "अनन्तरूपः",
+   "witness": {
+    "hf": 932,
+    "op": "1:1"
+   },
+   "verse": 100,
+   "inVerse": true
+  },
+  {
+   "n": 933,
+   "dev": "अनन्तश्रीः",
+   "witness": {
+    "hf": 933,
+    "op": "1:1"
+   },
+   "verse": 100,
+   "inVerse": true
+  },
+  {
+   "n": 934,
+   "dev": "जितमन्युः",
+   "witness": {
+    "hf": 934,
+    "op": "1:1"
+   },
+   "verse": 100,
+   "inVerse": true
+  },
+  {
+   "n": 935,
+   "dev": "भयापहः",
+   "witness": {
+    "hf": 935,
+    "op": "1:1"
+   },
+   "verse": 100,
+   "inVerse": true
+  },
+  {
+   "n": 936,
+   "dev": "चतुरस्रः",
+   "witness": {
+    "hf": 936,
+    "op": "1:1"
+   },
+   "variant": {
+    "recited": "चतुरश्रः",
+    "ce": "चतुरस्रः",
+    "note": "CE 13.135.113c and Sastry (Chaturasrah) read caturasraḥ; the recited text has caturaśraḥ."
+   },
+   "verse": 100,
+   "inVerse": true
+  },
+  {
+   "n": 937,
+   "dev": "गभीरात्मा",
+   "witness": {
+    "hf": 937,
+    "op": "1:1"
+   },
+   "verse": 100,
+   "inVerse": true
+  },
+  {
+   "n": 938,
+   "dev": "विदिशः",
+   "witness": {
+    "hf": 938,
+    "op": "1:1"
+   },
+   "verse": 100,
+   "inVerse": true
+  },
+  {
+   "n": 939,
+   "dev": "व्यादिशः",
+   "witness": {
+    "hf": 939,
+    "op": "1:1"
+   },
+   "verse": 100,
+   "inVerse": true
+  },
+  {
+   "n": 940,
+   "dev": "दिशः",
+   "witness": {
+    "hf": 940,
+    "op": "1:1"
+   },
+   "verse": 100,
+   "inVerse": true
+  },
+  {
+   "n": 941,
+   "dev": "अनादिः",
+   "witness": {
+    "hf": 941,
+    "op": "1:1"
+   },
+   "verse": 101,
+   "inVerse": true
+  },
+  {
+   "n": 942,
+   "dev": "भूर्भुवः",
+   "witness": {
+    "hf": 942,
+    "op": "1:1"
+   },
+   "verse": 101,
+   "inVerse": true
+  },
+  {
+   "n": 943,
+   "dev": "लक्ष्मीः",
+   "witness": {
+    "hf": 943,
+    "op": "1:1"
+   },
+   "verse": 101,
+   "inVerse": true
+  },
+  {
+   "n": 944,
+   "dev": "सुवीरः",
+   "witness": {
+    "hf": 944,
+    "op": "1:1"
+   },
+   "verse": 101,
+   "inVerse": true
+  },
+  {
+   "n": 945,
+   "dev": "रुचिराङ्गदः",
+   "witness": {
+    "hf": 945,
+    "op": "1:1"
+   },
+   "verse": 101,
+   "inVerse": true
+  },
+  {
+   "n": 946,
+   "dev": "जननः",
+   "witness": {
+    "hf": 946,
+    "op": "1:1"
+   },
+   "verse": 101,
+   "inVerse": true
+  },
+  {
+   "n": 947,
+   "dev": "जनजन्मादिः",
+   "witness": {
+    "hf": 947,
+    "op": "1:1"
+   },
+   "verse": 101,
+   "inVerse": true
+  },
+  {
+   "n": 948,
+   "dev": "भीमः",
+   "witness": {
+    "hf": 948,
+    "op": "1:1"
+   },
+   "verse": 101,
+   "inVerse": true
+  },
+  {
+   "n": 949,
+   "dev": "भीमपराक्रमः",
+   "witness": {
+    "hf": 949,
+    "op": "1:1"
+   },
+   "verse": 101,
+   "inVerse": true
+  },
+  {
+   "n": 950,
+   "dev": "आधारनिलयः",
+   "witness": {
+    "hf": 950,
+    "op": "1:1"
+   },
+   "verse": 102,
+   "inVerse": true
+  },
+  {
+   "n": 951,
+   "dev": "अधाता",
+   "witness": {
+    "hf": 951,
+    "op": "1:1"
+   },
+   "verse": 102,
+   "inVerse": true
+  },
+  {
+   "n": 952,
+   "dev": "पुष्पहासः",
+   "witness": {
+    "hf": 952,
+    "op": "1:1"
+   },
+   "verse": 102,
+   "inVerse": true
+  },
+  {
+   "n": 953,
+   "dev": "प्रजागरः",
+   "witness": {
+    "hf": 953,
+    "op": "1:1"
+   },
+   "verse": 102,
+   "inVerse": true
+  },
+  {
+   "n": 954,
+   "dev": "ऊर्ध्वगः",
+   "witness": {
+    "hf": 954,
+    "op": "1:1"
+   },
+   "verse": 102,
+   "inVerse": true
+  },
+  {
+   "n": 955,
+   "dev": "सत्पथाचारः",
+   "witness": {
+    "hf": 955,
+    "op": "1:1"
+   },
+   "verse": 102,
+   "inVerse": true
+  },
+  {
+   "n": 956,
+   "dev": "प्राणदः",
+   "witness": {
+    "hf": 956,
+    "op": "1:1"
+   },
+   "verse": 102,
+   "inVerse": true
+  },
+  {
+   "n": 957,
+   "dev": "प्रणवः",
+   "witness": {
+    "hf": 957,
+    "op": "1:1"
+   },
+   "verse": 102,
+   "inVerse": true
+  },
+  {
+   "n": 958,
+   "dev": "पणः",
+   "witness": {
+    "hf": 958,
+    "op": "1:1"
+   },
+   "verse": 102,
+   "inVerse": true
+  },
+  {
+   "n": 959,
+   "dev": "प्रमाणम्",
+   "witness": {
+    "hf": 959,
+    "op": "1:1"
+   },
+   "verse": 103,
+   "inVerse": true
+  },
+  {
+   "n": 960,
+   "dev": "प्राणनिलयः",
+   "witness": {
+    "hf": 960,
+    "op": "1:1"
+   },
+   "verse": 103,
+   "inVerse": true
+  },
+  {
+   "n": 961,
+   "dev": "प्राणभृत्",
+   "witness": {
+    "hf": 961,
+    "op": "1:1"
+   },
+   "verse": 103,
+   "inVerse": true
+  },
+  {
+   "n": 962,
+   "dev": "प्राणजीवनः",
+   "witness": {
+    "hf": 962,
+    "op": "1:1"
+   },
+   "verse": 103,
+   "inVerse": true
+  },
+  {
+   "n": 963,
+   "dev": "तत्त्वम्",
+   "witness": {
+    "hf": 963,
+    "op": "1:1"
+   },
+   "verse": 103,
+   "inVerse": true
+  },
+  {
+   "n": 964,
+   "dev": "तत्त्वविद्",
+   "witness": {
+    "hf": 964,
+    "op": "1:1"
+   },
+   "verse": 103,
+   "inVerse": true
+  },
+  {
+   "n": 965,
+   "dev": "एकात्मा",
+   "witness": {
+    "hf": 965,
+    "op": "1:1"
+   },
+   "verse": 103,
+   "inVerse": true
+  },
+  {
+   "n": 966,
+   "dev": "जन्ममृत्युजरातिगः",
+   "witness": {
+    "hf": 966,
+    "op": "1:1"
+   },
+   "verse": 103,
+   "inVerse": true
+  },
+  {
+   "n": 967,
+   "dev": "भूर्भुवःस्वस्तरुः",
+   "witness": {
+    "hf": 967,
+    "op": "1:1"
+   },
+   "verse": 104,
+   "inVerse": true
+  },
+  {
+   "n": 968,
+   "dev": "तारः",
+   "witness": {
+    "hf": 968,
+    "op": "1:1"
+   },
+   "verse": 104,
+   "inVerse": true
+  },
+  {
+   "n": 969,
+   "dev": "सविता",
+   "witness": {
+    "hf": 969,
+    "op": "1:1"
+   },
+   "verse": 104,
+   "inVerse": true
+  },
+  {
+   "n": 970,
+   "dev": "प्रपितामहः",
+   "witness": {
+    "hf": 970,
+    "op": "1:1"
+   },
+   "verse": 104,
+   "inVerse": true
+  },
+  {
+   "n": 971,
+   "dev": "यज्ञः",
+   "witness": {
+    "hf": 971,
+    "op": "1:1"
+   },
+   "verse": 104,
+   "inVerse": true
+  },
+  {
+   "n": 972,
+   "dev": "यज्ञपतिः",
+   "witness": {
+    "hf": 972,
+    "op": "1:1"
+   },
+   "verse": 104,
+   "inVerse": true
+  },
+  {
+   "n": 973,
+   "dev": "यज्वा",
+   "witness": {
+    "hf": 973,
+    "op": "1:1"
+   },
+   "verse": 104,
+   "inVerse": true
+  },
+  {
+   "n": 974,
+   "dev": "यज्ञाङ्गः",
+   "witness": {
+    "hf": 974,
+    "op": "1:1"
+   },
+   "verse": 104,
+   "inVerse": true
+  },
+  {
+   "n": 975,
+   "dev": "यज्ञवाहनः",
+   "witness": {
+    "hf": 975,
+    "op": "1:1"
+   },
+   "verse": 104,
+   "inVerse": true
+  },
+  {
+   "n": 976,
+   "dev": "यज्ञभृत्",
+   "witness": {
+    "hf": 976,
+    "op": "1:1"
+   },
+   "verse": 105,
+   "inVerse": true
+  },
+  {
+   "n": 977,
+   "dev": "यज्ञकृत्",
+   "witness": {
+    "hf": 977,
+    "op": "1:1"
+   },
+   "verse": 105,
+   "inVerse": true
+  },
+  {
+   "n": 978,
+   "dev": "यज्ञी",
+   "witness": {
+    "hf": 978,
+    "op": "1:1"
+   },
+   "verse": 105,
+   "inVerse": true
+  },
+  {
+   "n": 979,
+   "dev": "यज्ञभुक्",
+   "witness": {
+    "hf": 979,
+    "op": "1:1"
+   },
+   "verse": 105,
+   "inVerse": true
+  },
+  {
+   "n": 980,
+   "dev": "यज्ञसाधनः",
+   "witness": {
+    "hf": 980,
+    "op": "1:1"
+   },
+   "verse": 105,
+   "inVerse": true
+  },
+  {
+   "n": 981,
+   "dev": "यज्ञान्तकृत्",
+   "witness": {
+    "hf": 981,
+    "op": "1:1"
+   },
+   "verse": 105,
+   "inVerse": true
+  },
+  {
+   "n": 982,
+   "dev": "यज्ञगुह्यम्",
+   "witness": {
+    "hf": 982,
+    "op": "1:1"
+   },
+   "verse": 105,
+   "inVerse": true
+  },
+  {
+   "n": 983,
+   "dev": "अन्नम्",
+   "witness": {
+    "hf": 983,
+    "op": "1:1"
+   },
+   "verse": 105,
+   "inVerse": true
+  },
+  {
+   "n": 984,
+   "dev": "अन्नादः",
+   "witness": {
+    "hf": 984,
+    "op": "1:1"
+   },
+   "verse": 105,
+   "inVerse": true
+  },
+  {
+   "n": 985,
+   "dev": "आत्मयोनिः",
+   "witness": {
+    "hf": 985,
+    "op": "1:1"
+   },
+   "verse": 106,
+   "inVerse": true
+  },
+  {
+   "n": 986,
+   "dev": "स्वयंजातः",
+   "witness": {
+    "hf": 986,
+    "op": "1:1"
+   },
+   "verse": 106,
+   "inVerse": true
+  },
+  {
+   "n": 987,
+   "dev": "वैखानः",
+   "witness": {
+    "hf": 987,
+    "op": "1:1"
+   },
+   "verse": 106,
+   "inVerse": true
+  },
+  {
+   "n": 988,
+   "dev": "सामगायनः",
+   "witness": {
+    "hf": 988,
+    "op": "1:1"
+   },
+   "verse": 106,
+   "inVerse": true
+  },
+  {
+   "n": 989,
+   "dev": "देवकीनन्दनः",
+   "witness": {
+    "hf": 989,
+    "op": "1:1"
+   },
+   "verse": 106,
+   "inVerse": true
+  },
+  {
+   "n": 990,
+   "dev": "स्रष्टा",
+   "witness": {
+    "hf": 990,
+    "op": "1:1"
+   },
+   "verse": 106,
+   "inVerse": true
+  },
+  {
+   "n": 991,
+   "dev": "क्षितीशः",
+   "witness": {
+    "hf": 991,
+    "op": "1:1"
+   },
+   "verse": 106,
+   "inVerse": true
+  },
+  {
+   "n": 992,
+   "dev": "पापनाशनः",
+   "witness": {
+    "hf": 992,
+    "op": "1:1"
+   },
+   "verse": 106,
+   "inVerse": true
+  },
+  {
+   "n": 993,
+   "dev": "शङ्खभृत्",
+   "witness": {
+    "hf": 993,
+    "op": "1:1"
+   },
+   "verse": 107,
+   "inVerse": true
+  },
+  {
+   "n": 994,
+   "dev": "नन्दकी",
+   "witness": {
+    "hf": 994,
+    "op": "1:1"
+   },
+   "verse": 107,
+   "inVerse": true
+  },
+  {
+   "n": 995,
+   "dev": "चक्री",
+   "witness": {
+    "hf": 995,
+    "op": "1:1"
+   },
+   "verse": 107,
+   "inVerse": true
+  },
+  {
+   "n": 996,
+   "dev": "शार्ङ्गधन्वा",
+   "witness": {
+    "hf": 996,
+    "op": "1:1"
+   },
+   "verse": 107,
+   "inVerse": true
+  },
+  {
+   "n": 997,
+   "dev": "गदाधरः",
+   "witness": {
+    "hf": 997,
+    "op": "1:1"
+   },
+   "verse": 107,
+   "inVerse": true
+  },
+  {
+   "n": 998,
+   "dev": "रथाङ्गपाणिः",
+   "witness": {
+    "hf": 998,
+    "op": "1:1"
+   },
+   "verse": 107,
+   "inVerse": true
+  },
+  {
+   "n": 999,
+   "dev": "अक्षोभ्यः",
+   "witness": {
+    "hf": 999,
+    "op": "1:1"
+   },
+   "verse": 107,
+   "inVerse": true
+  },
+  {
+   "n": 1000,
+   "dev": "सर्वप्रहरणायुधः",
+   "witness": {
+    "hf": 1000,
+    "op": "1:1"
+   },
+   "verse": 107,
+   "inVerse": true
+  }
+ ],
+ "countCheck": {
+  "printedCounts": 103,
+  "matched": 100,
+  "unmatched": [
+   862,
+   888,
+   981
+  ],
+  "ourEnds": [
+   9,
+   17,
+   24,
+   37,
+   46,
+   55,
+   64,
+   73,
+   84,
+   94,
+   103,
+   113,
+   122,
+   132,
+   140,
+   150,
+   162,
+   172,
+   180,
+   188,
+   197,
+   208,
+   217,
+   227,
+   235,
+   246,
+   255,
+   264,
+   274,
+   282,
+   289,
+   299,
+   307,
+   317,
+   326,
+   335,
+   345,
+   354,
+   362,
+   372,
+   383,
+   393,
+   404,
+   415,
+   425,
+   434,
+   444,
+   454,
+   464,
+   474,
+   485,
+   493,
+   502,
+   512,
+   520,
+   530,
+   537,
+   546,
+   557,
+   566,
+   573,
+   585,
+   595,
+   604,
+   614,
+   623,
+   632,
+   641,
+   650,
+   660,
+   670,
+   678,
+   689,
+   698,
+   707,
+   716,
+   724,
+   736,
+   746,
+   756,
+   764,
+   772,
+   781,
+   789,
+   799,
+   806,
+   816,
+   825,
+   834,
+   846,
+   856,
+   866,
+   875,
+   885,
+   895,
+   905,
+   914,
+   922,
+   931,
+   940,
+   949,
+   958,
+   966,
+   975,
+   984,
+   992,
+   1000
+  ]
+ }
+}

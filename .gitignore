@@ -1,0 +1,5 @@
+node_modules/
+sources/external-crosscheck/
+test-results/
+playwright-report/
+.DS_Store

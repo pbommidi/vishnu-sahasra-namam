@@ -1,0 +1,10 @@
+{
+  "name": "Śrī Viṣṇu Sahasranāma — శ్రీ విష్ణు సహస్రనామము",
+  "short_name": "Viṣṇu Sahasranāma",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c111d",
+  "theme_color": "#0c111d",
+  "icons": [{ "src": "assets/images/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

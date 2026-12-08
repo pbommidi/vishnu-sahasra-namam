@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Śrī Viṣṇu Sahasranāma — Nāma Cards · శ్రీ విష్ణు సహస్రనామము</title>
+<meta name="description" content="The thousand names of Lord Viṣṇu from the Mahābhārata, with Śaṅkara's Bhāṣya (Sastry's translation), in English and Telugu.">
+<meta name="theme-color" content="#0c111d">
+<link rel="icon" href="assets/images/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/styles/fonts.css">
+<link rel="stylesheet" href="assets/styles/main.css">
+<script>
+  // Apply saved reading preferences before first paint.
+  try {
+    const p = JSON.parse(localStorage.getItem('vsn.prefs') || '{}');
+    if (p.theme) document.documentElement.dataset.theme = p.theme;
+    if (p.fs) document.documentElement.style.setProperty('--fs', p.fs + 'px');
+  } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<!-- Title page: shown on first load, reopened from the header title. -->
+<div id="intro" role="dialog" aria-modal="true" aria-labelledby="i-title">
+  <div class="ipanel">
+    <div class="iom" aria-hidden="true">ॐ</div>
+    <div class="idev" lang="sa" id="i-title">श्रीविष्णुसहस्रनामस्तोत्रम्</div>
+    <div class="itel" lang="te">శ్రీ విష్ణు సహస్రనామ స్తోత్రము</div>
+    <div class="ilat">Śrī Viṣṇu Sahasranāma</div>
+    <div class="isub">The Thousand Divine Names of Lord Vishnu</div>
+    <div class="isub te" lang="te">శ్రీ మహావిష్ణువు యొక్క వేయి దివ్య నామాలు</div>
+    <div class="irule"></div>
+
+    <figure class="ifigure">
+      <img src="assets/images/seshanarayana-ravi-varma.jpg" width="480" height="669" loading="lazy"
+           alt="Śrī Viṣṇu seated on the serpent Ādiśeṣa, with Śrīdevī and Bhūdevī — Śeṣanārāyaṇa, oleograph by Raja Ravi Varma">
+      <figcaption id="i-figcap">Śeṣanārāyaṇa — Raja Ravi Varma (1848–1906), Ravi Varma Press oleograph. Public domain.</figcaption>
+    </figure>
+
+    <div id="i-text"></div>
+
+    <div class="itriad" aria-hidden="false">
+      <figure>
+        <svg class="em" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Śaṅkha (conch)">
+          <path d="M50 10 C64 14 74 28 76 44 C78 60 72 74 62 84 C58 88 52 90 46 90 C40 90 36 86 36 80 C36 74 40 70 44 66 C34 62 26 52 26 40 C26 24 36 12 50 10 Z"/>
+          <path d="M50 10 C46 20 44 30 46 40 C48 50 54 58 62 62"/>
+          <path d="M44 66 C50 64 56 64 62 62"/>
+          <path d="M36 80 C42 78 48 78 54 80"/>
+          <path d="M56 22 C62 28 66 36 66 44"/>
+          <circle cx="50" cy="44" r="2" fill="currentColor" stroke="none"/>
+        </svg>
+        <figcaption>Śaṅkha</figcaption>
+      </figure>
+      <figure>
+        <svg class="em" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" role="img" aria-label="Sudarśana Cakra">
+          <circle cx="50" cy="50" r="34"/><circle cx="50" cy="50" r="27"/><circle cx="50" cy="50" r="7"/>
+          <g id="spokes"><path d="M50 43 V23 M50 57 V77 M43 50 H23 M57 50 H77 M45 45 L31 31 M55 55 L69 69 M55 45 L69 31 M45 55 L31 69"/></g>
+          <path d="M50 16 l3 -6 l3 6 M84 50 l6 3 l-6 3 M50 84 l-3 6 l-3 -6 M16 50 l-6 -3 l6 -3 M74 26 l5 -4 l-1 6 M74 74 l5 4 l-6 -1 M26 74 l-5 4 l1 -6 M26 26 l-5 -4 l6 1"/>
+        </svg>
+        <figcaption>Cakra</figcaption>
+      </figure>
+      <figure>
+        <svg class="em" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" role="img" aria-label="Padma (lotus)">
+          <path d="M50 20 C58 32 60 46 50 62 C40 46 42 32 50 20 Z"/>
+          <path d="M50 62 C60 50 72 44 84 44 C80 56 68 64 50 62 Z"/>
+          <path d="M50 62 C40 50 28 44 16 44 C20 56 32 64 50 62 Z"/>
+          <path d="M50 62 C56 48 66 36 76 30 C76 44 66 56 50 62"/>
+          <path d="M50 62 C44 48 34 36 24 30 C24 44 34 56 50 62"/>
+          <path d="M28 70 C40 66 60 66 72 70"/><path d="M50 62 V84"/>
+        </svg>
+        <figcaption>Padma</figcaption>
+      </figure>
+      <figure>
+        <svg class="em" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ūrdhva-puṇḍra (Vaiṣṇava tilaka)">
+          <path d="M34 16 V58 C34 72 42 80 50 80 C58 80 66 72 66 58 V16"/>
+          <path d="M40 16 V58 C40 68 44 74 50 74 C56 74 60 68 60 58 V16"/>
+          <path d="M50 26 V66" stroke-width="3.2"/>
+          <path d="M44 86 C48 90 52 90 56 86"/>
+        </svg>
+        <figcaption>Ūrdhvapuṇḍra</figcaption>
+      </figure>
+    </div>
+
+    <div class="ifacts" id="i-facts"></div>
+    <div class="irule"></div>
+    <div class="ilang" role="group" aria-label="Language · భాష">
+      <button type="button" data-lang="en">English</button>
+      <button type="button" data-lang="te" lang="te">తెలుగు</button>
+      <button type="button" data-lang="both">English + తెలుగు</button>
+    </div>
+    <div><button class="ienter" id="i-enter" type="button">Enter ›</button></div>
+    <div class="icont" id="i-cont"></div>
+  </div>
+</div>
+
+<header class="top">
+  <div class="hrow">
+    <h1 id="h-title" title="Title page" tabindex="0" role="button">॥ Śrī Viṣṇu Sahasranāma — Nāma Cards</h1>
+    <div class="search" role="search">
+      <label class="sr-only" for="q">Search</label>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search…">
+    </div>
+    <span class="count" id="count" aria-live="polite"></span>
+    <span class="hspacer"></span>
+    <form class="jump" id="jump-nama" aria-label="Go to nāma">
+      <label for="jn" data-i18n="goNama">Nāma</label>
+      <input id="jn" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="1–1000">
+    </form>
+    <form class="jump" id="jump-shloka" aria-label="Go to śloka">
+      <label for="js" data-i18n="goShloka">Śloka</label>
+      <input id="js" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="1–107">
+    </form>
+    <div class="seg" role="group" aria-label="Language" id="langseg">
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="te" lang="te">తె</button>
+      <button type="button" data-lang="both">EN+తె</button>
+    </div>
+    <button class="iconbtn" id="btn-settings" type="button" aria-expanded="false" aria-controls="settings" title="Reading settings">Aa</button>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+  <div id="settings" role="dialog" aria-label="Reading settings">
+    <div class="srow"><span data-i18n="fontSize">Text size</span>
+      <span><button class="iconbtn" id="fs-minus" type="button" aria-label="Smaller text">A−</button>
+            <button class="iconbtn" id="fs-plus" type="button" aria-label="Larger text">A+</button></span></div>
+    <div class="srow"><span data-i18n="theme">Theme</span>
+      <span class="seg"><button type="button" data-theme="dark" data-i18n="themeDark">Night</button><button type="button" data-theme="light" data-i18n="themeLight">Day</button></span></div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div id="banner"></div>
+  <div id="rows"></div>
+  <div id="page" hidden></div>
+</main>
+
+<div id="backdrop">
+  <div id="card" role="dialog" aria-modal="true" aria-labelledby="c-title">
+    <div class="card-head">
+      <span class="title" id="c-title"></span>
+      <span class="sub" id="c-sub"></span>
+      <span class="spacer"></span>
+      <button class="iconbtn" id="c-prev" type="button">&#9666;</button>
+      <button class="iconbtn" id="c-next" type="button">&#9656;</button>
+      <button class="iconbtn" id="c-close" type="button">&times;</button>
+    </div>
+    <div class="verse" id="c-verse"></div>
+    <div class="sections" id="c-sections"></div>
+    <div class="card-foot" id="c-foot"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="padding:20px">This library needs JavaScript to display the thousand names.</p></noscript>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

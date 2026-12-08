@@ -1,0 +1,106 @@
+{
+ "_about": "Hand-verified heading locations in the Sastry 1927 OCR (sources/raw/sastry-1927-ambuda-ocr.txt) for headings the automatic parser cannot place. 'anchor' is an exact substring of the OCR text where the heading begins; gloss/name are the heading as printed, with OCR damage corrected. 'note' records Sastry's own segmentation remarks.",
+ "1": {
+  "anchor": "1 The universe. (Visvam.)",
+  "gloss": "The universe",
+  "name": "Visvam",
+  "note": "Heading printed without a full stop after the number."
+ },
+ "3": {
+  "anchor": "3. Vashatkārah (a technical word",
+  "gloss": "Vaṣaṭkāra (the technical word through which oblations are offered in fire to the Gods)",
+  "name": "Vashatkarah",
+  "headEnd": "to Gods)."
+ },
+ "19": {
+  "anchor": "The leader of those that know Yoga. (Yogavidām netā.)",
+  "gloss": "The leader of those that know Yoga",
+  "name": "Yogavidam neta",
+  "note": "Heading printed without its number."
+ },
+ "30": {
+  "anchor": "30. The resting place (Nidhih).",
+  "gloss": "The resting place",
+  "name": "Nidhih",
+  "note": "Sastry: “Some acharyas make 30 and 31 one name.” (common numbering: 30 nidhir-avyayaḥ)"
+ },
+ "275": {
+  "anchor": "275.¹ Possessed of life-energy (Ojah).",
+  "gloss": "Possessed of life-energy, valour and effulgence",
+  "name": "Ojastejodyutidharah",
+  "note": "Sastry explains ojaḥ, tejaḥ and dyutidharaḥ under one name."
+ },
+ "280": {
+  "anchor": "280. The Mantrah.",
+  "gloss": "The Mantra",
+  "name": "Mantrah",
+  "note": "Sastry: “Some make this into three names.”"
+ },
+ "334": {
+  "anchor": "334. The first deity (Ādidevah).",
+  "gloss": "The first deity",
+  "name": "Adidevah"
+ },
+ "396": {
+  "anchor": "396. Passionless (Virajah or Viratah).",
+  "gloss": "Passionless",
+  "name": "Virajah"
+ },
+ "531": {
+  "anchor": "(Maharshih 531. Kapilacharya, the great Sage. Kapilācharyah).",
+  "gloss": "Kapila the great sage",
+  "name": "Maharshih Kapilacharyah",
+  "note": "Sastry's footnote: “531 makes two names” (i.e. others count maharṣiḥ and kapilācāryaḥ separately)."
+ },
+ "568": {
+  "anchor": "568. With a punishing axe (Khandaparas'uh or Akhandaparusuh).",
+  "gloss": "With a punishing axe",
+  "name": "Khandaparasuh"
+ },
+ "665": {
+  "anchor": ". The increaser of Brahman dhanah).",
+  "gloss": "The increaser of Brahman",
+  "name": "Brahmavivardhanah",
+  "note": "Heading damaged in the OCR."
+ },
+ "744": {
+  "anchor": "He who is free from all wishes (thritästh).",
+  "gloss": "He who is free from all wishes",
+  "name": "Ghritasih",
+  "note": "Number and name damaged in the OCR."
+ },
+ "785": {
+  "anchor": "785. The progressor of the expanded (Universe) (Tantuvardhanah).",
+  "gloss": "The progressor of the expanded (Universe)",
+  "name": "Tantuvardhanah"
+ },
+ "811": {
+  "anchor": "811. The purifier (Pavanah or Pavanah).",
+  "gloss": "The purifier",
+  "name": "Pavanah"
+ },
+ "824": {
+  "anchor": "824. The Asvattha.",
+  "gloss": "The Aśvattha (the tree of saṃsāra)",
+  "name": "Asvatthah"
+ },
+ "856": {
+  "anchor": "856. (Through whose fear) Vayu sustains (the beings) (Vayuvahanah).",
+  "gloss": "(Through whose fear) Vāyu sustains (the beings)",
+  "name": "Vayuvahanah"
+ },
+ "950": {
+  "anchor": "950. The resting place of that which supports (Ādha- ranilayah).",
+  "gloss": "The resting place of that which supports",
+  "name": "Adharanilayah"
+ },
+ "191": {
+  "fixName": "Hamsah"
+ },
+ "256": {
+  "fixName": "Vrishahi"
+ },
+ "477": {
+  "fixName": "Dharmi"
+ }
+}

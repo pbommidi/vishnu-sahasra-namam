@@ -1,0 +1,5 @@
+The thousand names of Śrī Viṣṇu, as they stand in the *Anuśāsana Parva* of the **Mahābhārata** — taught by **Bhīṣma**, lying on his bed of arrows after the war, to **Yudhiṣṭhira**, with **Śrī Kṛṣṇa** himself among the listeners.
+
+Having heard from Bhīṣma all the duties of kings and men, Yudhiṣṭhira asks: *Who is the one God in the world? What is the one supreme refuge? By praising whom, by worshipping whom, may men attain the good? Which dharma do you hold to be the highest of all? By repeating what is a being freed from the bondage of birth and death?* Bhīṣma answers that a person who always praises the Lord of the universe, the God of gods, the infinite Puruṣottama, with His thousand names, passes beyond all sorrow — and then recites the names.
+
+Included here is the *Bhāṣya* of **Śrī Śaṅkara Bhagavatpāda**, the earliest surviving commentary on the hymn, in **R. Ananthakrishna Sastry**’s English translation (Adyar, 1927), together with the other readings — chiefly those of **Śrī Parāśara Bhaṭṭar** — that Sastry appended name by name. Telugu meanings and explanations are newly prepared and are labelled as such.
