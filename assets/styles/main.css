@@ -317,3 +317,7 @@ details.more > .inner { margin-top: 8px; }
   .card-head .title { flex: 1; }
   .card-foot .spacer { display: none; }
 }
+.search[hidden], .count[hidden] { display: none; }
+.pgnav { flex-wrap: nowrap; }
+.pgat { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 600px) { .pgat { font-size: .82rem; } .pgof { margin-left: 0; } .jump input { width: 4em; } }

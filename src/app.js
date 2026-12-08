@@ -122,8 +122,8 @@ const go = h => { if (location.hash !== h) location.hash = h; else route(); };
 function render() {
   const list = state.route.view === 'namas' || state.route.view === 'saved';
   $('#rows').hidden = !list; $('#page').hidden = list;
-  $('.search').style.visibility = state.route.view === 'namas' ? '' : 'hidden';
-  $('#count').style.visibility = state.route.view === 'namas' ? '' : 'hidden';
+  $('.search').hidden = state.route.view !== 'namas';
+  $('#count').hidden = state.route.view !== 'namas';
   if (state.route.view === 'namas') renderList();
   else if (state.route.view === 'saved') renderSaved();
   else if (state.route.view === 'stotram') renderStotram();
