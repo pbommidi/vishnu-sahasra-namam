@@ -285,7 +285,7 @@ async function bodyHtml(x) {
     <div class="status">${esc(t('status.' + x.namavali.status))}${x.namavali.traditional ? ' · ' + esc(t('traditionalReading')) + ': <span lang="sa">' + esc(x.namavali.traditional) + '</span>' : ''}</div></div>`);
   // meanings
   if (en) o.push(`<div class="blk">${L('fields.meaning')}<div class="mean">${esc(x.meaning.en)}</div>
-    <div class="status">${x.meaning.enSource === 'sastry-heading' ? 'Sastry 1927 (heading)' : 'Sastry 1927 (opening words of the commentary)'}</div></div>`);
+    <div class="status">${{ 'sastry-heading': 'Sastry 1927 (heading)', 'sastry-commentary-first-sentence': 'Sastry 1927 (opening words of the commentary)', 'editorial-from-sastry': 'Editorial condensation of Sastry 1927' }[x.meaning.enSource]}</div></div>`);
   if (te) o.push(`<div class="blk">${L('fields.meaningTe', true)}${x.meaning.te ? `<div class="mean te" lang="te">${esc(x.meaning.te)}</div><div class="status te" lang="te">${esc(t('teNewTranslation', {}, 'te'))}</div>` : `<div class="pending te" lang="te">${esc(t('notYetTe', {}, 'te'))}</div>`}</div>`);
   // word by word
   if (x.wbw && x.wbw.split) {

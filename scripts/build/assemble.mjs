@@ -33,6 +33,7 @@ function mergeDir(dir) {
   return out;
 }
 const TE_MEANING = mergeDir('content/te-meanings');
+const EN_MEANING = mergeDir('content/en-meanings');
 const WBW = mergeDir('content/wbw');
 const EXPL_EN = mergeDir('content/explanations-en');
 const EXPL_TE = mergeDir('content/explanations-te');
@@ -40,6 +41,7 @@ const SHANKARA_TE = mergeDir('content/shankara-te');
 
 // OCR tidy-up for display (conservative: character-level only).
 const tidy = s => (s || '')
+  .replace(/VISHNU\s+[SB]AHAS[RH]ANAMA\s*\d{0,3}/g, ' ').replace(/(\w)- (\w)/g, '$1$2')
   .replace(/[äâ]/g, 'ā').replace(/[ÄÂ]/g, 'Ā').replace(/[üû]/g, 'ū').replace(/[î]/g, 'ī').replace(/ı/g, 'ī')
   .replace(/Å/g, 'Ā').replace(/å/g, 'ā')
   .replace(/\s+([,.;:])/g, '$1').replace(/\s{2,}/g, ' ').trim();
@@ -72,7 +74,9 @@ const namas = names.map(x => {
   const nvIast = devToIast(nv.namavali);
   const v = verses[x.verse - 1];
   const gloss = tidy(s.gloss).replace(/^[“"']|[”"']$/g, '');
-  const meaningEn = gloss || tidy(firstSentence(s.shankara));
+  const fromComm = tidy(firstSentence(s.shankara.replace(/^\s*\d{1,3}\s+/, '').replace(/^(\(\d[^)]*\)\s*)+/, '')));
+  const meaningEn = EN_MEANING[x.n] || gloss || fromComm;
+  const enSource = EN_MEANING[x.n] ? 'editorial-from-sastry' : gloss ? 'sastry-heading' : 'sastry-commentary-first-sentence';
   const repeats = byForm.get(x.dev.replace(/\s/g, '')).filter(k => k !== x.n);
   return {
     n: x.n,
@@ -86,7 +90,7 @@ const namas = names.map(x => {
     namavali: { dev: nv.namavali, te: devToTelugu(nv.namavali), iast: capitalise(nvIast), status: nv.status, rule: nv.rule, ...(nv.traditionalReading ? { traditional: nv.traditionalReading } : {}) },
     meaning: {
       en: meaningEn,
-      enSource: gloss ? 'sastry-heading' : 'sastry-commentary-first-sentence',
+      enSource,
       te: TE_MEANING[x.n] || null,
     },
     wbw: WBW[x.n] || null,
