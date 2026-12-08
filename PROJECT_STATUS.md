@@ -20,7 +20,7 @@ _Last updated: 2026-12-08 (session 1)_
 | 6. Commentary library & full Stotram reading | ✅ (Bhaṭṭar limited to Sastry's Vyākhyā — see open issues) |
 | 7. Search, navigation, language integration | ✅ |
 | 8. Validation, tests, visual comparison | ✅ 25/25 data checks; Playwright + axe suite; screenshots in `docs/screenshots/` |
-| 9. Production readiness & Pages deployment prep | ✅ workflow ready; **not pushed** (awaiting owner approval) |
+| 9. Production readiness & Pages deployment | ✅ live at https://pbommidi.github.io/vishnu-sahasra-namam/ (repo pbommidi/vishnu-sahasra-namam, deployed by CI on push to `main`) |
 
 ## Content checklist (per name, 1,000 each)
 
@@ -58,7 +58,7 @@ Suggested next batches: word-by-word + Telugu Śaṅkara summary, 100 names per 
 3. **Bhaṭṭar's Bhagavad-guṇa-darpaṇa** — no licensed full text found; currently only Sastry's appended readings.
 4. **Sanskrit original of Śaṅkara's Bhāṣya** — not yet included; needs a licensed e-text.
 5. **OCR quality** — commentary text is OCR from Ambuda; page-break displacement can put a sentence under a neighbouring name. Proof-reading against the printed book recommended.
-6. **Deployment** — GitHub repository not created; nothing pushed (per instruction).
+6. **Deployment** — published 2026-12-08 with owner approval. CI shows a Node 20 deprecation warning for the GitHub actions used; update action versions when newer majors are confirmed.
 7. **Scholarly review** of Telugu meanings and the 18 grammar-only nāmāvalī forms.
 
 ## Session log
