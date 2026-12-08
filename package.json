@@ -3,13 +3,20 @@
   "version": "1.0.0",
   "description": "Bilingual (English/Telugu) digital library of Sri Vishnu Sahasranama",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node scripts/build/all.mjs",
+    "build:assemble": "node scripts/build/assemble.mjs",
+    "validate": "node scripts/validate.mjs --no-report",
+    "report": "node scripts/validate.mjs",
+    "test": "playwright test",
+    "serve": "node scripts/serve.mjs 8080",
+    "screenshots": "node scripts/screenshot-app.mjs http://localhost:8080/ docs/screenshots/app"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.65.2"
   },
   "private": true

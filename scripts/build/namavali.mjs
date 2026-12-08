@@ -16,7 +16,13 @@ try {
   const sdRaw = fs.readFileSync(ROOT + 'sources/external-crosscheck/vishnaam.html', 'utf8');
   SD = sdRaw.replace(/<[^>]*>/g, '\n').split('\n').map(l => l.trim()).filter(l => /^[०-९]+\s+ॐ/.test(l))
     .map(l => l.replace(/^[०-९]+\s+/, '').replace(/।.*$/, '').trim());
-} catch { console.warn('sanskritdocuments witness not present (git-ignored); skipping'); }
+} catch { /* handled below */ }
+if (!SD.length) {
+  // Without the second witness the attestation statuses would be understated;
+  // keep the committed result instead of overwriting it.
+  console.warn('sanskritdocuments witness not present (git-ignored): keeping existing data/build/namavali.json');
+  process.exit(0);
+}
 const HFN = H.map(h => h.namavali);
 
 const norm = f => skel((f || '').replace(/ॐ|नमः|नमो/g, ''));

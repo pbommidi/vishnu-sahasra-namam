@@ -5,7 +5,7 @@
 
 :root {
   --bg: #0c111d; --panel: #131a2b; --panel-2: #0f1524; --line: #27304a;
-  --gold: #d6a531; --gold-dim: #9a7a2e; --ink: #efe8d8; --ink-dim: #a9a6b4;
+  --gold: #d6a531; --gold-dim: #b8913c; --ink: #efe8d8; --ink-dim: #a9a6b4;
   --ink-soft: #e2dccd; --accent: #8fb5d9; --hl: rgba(214,165,49,.12);
   --shadow: 0 18px 50px rgba(0,0,0,.55);
   --fs: 17px;
@@ -16,7 +16,7 @@
 }
 :root[data-theme="light"] {
   --bg: #f5efe0; --panel: #fbf7ec; --panel-2: #f1e9d6; --line: #d8cbaa;
-  --gold: #8f5f00; --gold-dim: #9b7c3c; --ink: #2a2418; --ink-dim: #675c47;
+  --gold: #8a5a00; --gold-dim: #765a22; --ink: #2a2418; --ink-dim: #675c47;
   --ink-soft: #3a3222; --accent: #2f5d8a; --hl: rgba(143,95,0,.09);
   --shadow: 0 14px 40px rgba(60,40,0,.18);
   color-scheme: light;
@@ -84,8 +84,9 @@ button { font: inherit; color: inherit; }
 header.top { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line);
              padding: 12px 20px 0; }
 .hrow { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
-header h1 { font-size: 1.08rem; margin: 0; color: var(--gold); font-weight: normal; letter-spacing: .05em; cursor: pointer; }
-header h1:hover { filter: brightness(1.15); }
+header h1 { font-size: 1.08rem; margin: 0; font-weight: normal; }
+header h1 button { background: none; border: 0; padding: 0; color: var(--gold); font: inherit; letter-spacing: .05em; cursor: pointer; }
+header h1 button:hover { filter: brightness(1.15); }
 .search { flex: 1; min-width: 220px; max-width: 460px; display: flex; }
 .search input { width: 100%; background: var(--panel-2); border: 1px solid var(--line); color: var(--ink);
                 padding: 8px 12px; border-radius: 3px; font: inherit; font-size: .95rem; }

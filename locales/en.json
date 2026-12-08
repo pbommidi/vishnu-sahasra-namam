@@ -4,7 +4,13 @@
   "headerTitle": "॥ Śrī Viṣṇu Sahasranāma — Nāma Cards",
   "enter": "Enter",
   "titlePage": "Title page",
-  "tabs": { "namas": "Nāmas", "stotram": "Stotram", "commentary": "Commentaries", "sources": "Sources", "saved": "Saved" },
+  "tabs": {
+    "namas": "Nāmas",
+    "stotram": "Stotram",
+    "commentary": "Commentaries",
+    "sources": "Sources",
+    "saved": "Saved"
+  },
   "searchPlaceholder": "Search by name, meaning, number…",
   "countOf": "{shown} of 1000",
   "goNama": "Nāma",
@@ -84,5 +90,7 @@
   "quoted": "Quoted from {src}",
   "speaker": "{who} said",
   "readStotram": "Read the Stotram",
-  "skip": "Skip to content"
+  "skip": "Skip to content",
+  "sastryVerse": "Sastry's translation with Śaṅkara's comments",
+  "attrSastryVerse": "R. Ananthakrishna Sastry (tr.), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, Adyar, 1927 — verse {ref}."
 }

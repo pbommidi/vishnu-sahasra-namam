@@ -4,7 +4,13 @@
   "headerTitle": "॥ శ్రీ విష్ణు సహస్రనామము — నామ ఫలకాలు",
   "enter": "ప్రవేశించండి",
   "titlePage": "ముఖపత్రం",
-  "tabs": { "namas": "నామాలు", "stotram": "స్తోత్రం", "commentary": "వ్యాఖ్యానాలు", "sources": "ఆధారాలు", "saved": "భద్రపరచినవి" },
+  "tabs": {
+    "namas": "నామాలు",
+    "stotram": "స్తోత్రం",
+    "commentary": "వ్యాఖ్యానాలు",
+    "sources": "ఆధారాలు",
+    "saved": "భద్రపరచినవి"
+  },
   "searchPlaceholder": "నామం, అర్థం లేదా సంఖ్యతో వెతకండి…",
   "countOf": "1000 లో {shown}",
   "goNama": "నామం",
@@ -84,5 +90,7 @@
   "quoted": "{src} నుండి",
   "speaker": "{who}",
   "readStotram": "స్తోత్రం పఠించండి",
-  "skip": "విషయానికి వెళ్ళండి"
+  "skip": "విషయానికి వెళ్ళండి",
+  "sastryVerse": "శాస్త్రి గారి అనువాదం, శంకర వ్యాఖ్యతో (ఆంగ్లం)",
+  "attrSastryVerse": "R. Ananthakrishna Sastry (tr.), Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, Adyar, 1927 — verse {ref}."
 }

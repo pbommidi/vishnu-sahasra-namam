@@ -22,7 +22,9 @@ async function boot() {
   wire();
   applyLang();
   route();
-  if (!prefs.seenIntro || location.hash === '' || location.hash === '#/') openIntro(); else closeIntro(true);
+  // The title page greets every visit to the front of the library (as in the
+  // reference reader), but never covers a deep link such as #/nama/7.
+  if (location.hash === '' || location.hash === '#/') openIntro(); else closeIntro(true);
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register(BASE + 'sw.js').catch(() => {});
 }
 
@@ -143,7 +145,7 @@ function glossLines(x) {
 }
 function rowHtml(x) {
   const bm = prefs.bookmarks.includes(x.n) ? '<span class="mark" title="saved">★</span>' : '';
-  return `<a class="row" id="n${x.n}" href="#/nama/${x.n}" aria-label="${esc(t('openCard', { n: x.n }))}">
+  return `<a class="row" id="n${x.n}" href="#/nama/${x.n}">
     <span class="num">${x.n}.</span>
     <span class="stack"><span class="nm">${nameCols(x)}${bm}</span>${glossLines(x)}</span></a>`;
 }
@@ -208,6 +210,7 @@ function closeCard(fromRoute) {
   $('#backdrop').classList.remove('open'); document.body.classList.remove('card-open');
   if (!fromRoute) history.pushState(null, '', state.route.view === 'saved' ? '#/saved' : '#/');
   if (fromRoute !== true) state.route = { view: state.route.view === 'saved' ? 'saved' : 'namas' };
+  renderBanner();
   const row = document.getElementById('n' + n);
   if (row) { row.scrollIntoView({ block: 'nearest' }); row.focus({ preventScroll: true }); }
 }
@@ -325,12 +328,13 @@ async function renderStotram() {
   const s = secs[i];
   const title = uiLang() === 'te' ? s.title.te : s.title.en;
   const meanings = await stotramMeanings();
-  const rail = `<nav class="fnav" aria-label="${esc(t('sections'))}"><b>${esc(t('sections'))}</b>${secs.map(x => `<a href="#/stotram/${x.id}" ${x.id === s.id ? 'aria-current="true"' : ''}>${esc(uiLang() === 'te' ? x.title.te : x.title.en.split(' — ')[0])}</a>`).join('')}</nav>`;
+  if (!state.stSastry) state.stSastry = await fetch(BASE + 'data/commentary/stotram-sastry.json').then(r => r.json()).catch(() => ({}));
+  const rail = `<nav class="fnav" aria-label="${esc(t('sections'))} — ${esc(t('tabs.stotram'))}"><b>${esc(t('sections'))}</b>${secs.map(x => `<a href="#/stotram/${x.id}" ${x.id === s.id ? 'aria-current="true"' : ''}>${esc(uiLang() === 'te' ? x.title.te : x.title.en.split(' — ')[0])}</a>`).join('')}</nav>`;
   const bar = foot => `<div class="pgnav${foot ? ' foot' : ''}"><button class="pgb" type="button" data-stp="${i - 1}" ${i === 0 ? 'disabled' : ''} aria-label="${esc(t('prevSection'))}">‹</button>
     <span class="pgat">${esc(title)}</span><button class="pgb" type="button" data-stp="${i + 1}" ${i === secs.length - 1 ? 'disabled' : ''} aria-label="${esc(t('nextSection'))}">›</button>
     <span class="pgof">${esc(t('pageOf', { i: i + 1, n: secs.length }))}</span></div>`;
   const verses = s.verses.map((v, k) => {
-    const id = s.id === 'stotram' && v.kind === 'nama' ? 'v' + v.n : `${s.id}-${k}`;
+    const id = s.id === 'stotram' && v.n ? 'v' + v.n : `${s.id}-${k}`;
     const src = v.source === 'mbh'
       ? `<span class="pvsrc">${esc(t('mbhSource'))} · BORI CE ${esc(v.ce)}</span>`
       : `<span class="pvsrc trad">${esc(t('traditional'))}${v.quoted ? ' · ' + esc(t('quoted', { src: v.quoted })) : ''}</span>`;
@@ -345,7 +349,9 @@ async function renderStotram() {
     return `<div class="pv" id="${id}">${src}<span class="pvn">${v.n ? '॥ ' + v.n + ' ॥' : ''}</span>
       ${v.speaker ? `<div class="spk" lang="sa">${esc(v.speaker)}${showTe() ? ' · <span lang="te">' + esc(devToTelugu(v.speaker)) + '</span>' : ''}</div>` : ''}
       <p class="vdev" lang="sa">${dev}</p>${showTe() ? `<p class="vte" lang="te">${tel}</p>` : ''}${showEn() ? `<p class="viast">${ia}</p>` : ''}
-      ${showEn() && m.en ? `<p class="ven">${esc(m.en)}</p>` : ''}${showTe() && m.te ? `<p class="vten" lang="te">${esc(m.te)}</p>` : ''}${names}</div>`;
+      ${showEn() && m.en ? `<p class="ven">${esc(m.en)}</p>` : ''}${showTe() && m.te ? `<p class="vten" lang="te">${esc(m.te)}</p>` : ''}
+      ${(m.en || m.te) ? `<div class="status">${esc(t('editorial'))}</div>` : ''}
+      ${v.ce && s.id !== 'stotram' && state.stSastry[v.ce] ? `<details class="more"><summary>${esc(t('sastryVerse'))}</summary><div class="inner"><div class="bhk">${esc(state.stSastry[v.ce])}</div><div class="attr">${esc(t('attrSastryVerse', { ref: v.ce }, 'en'))}</div></div></details>` : ''}${names}</div>`;
   }).join('');
   const intro = await page('stotram-' + s.id);
   const introHtml = [showEn() && intro.en ? `<div class="md">${md(intro.en)}</div>` : '', showTe() && intro.te ? `<div class="md te" lang="te">${md(intro.te)}</div>` : ''].join('');
@@ -378,7 +384,7 @@ async function renderProse(view) {
   const titleOf = p => ((uiLang() === 'te' && p.te ? p.te : p.en).match(/^#\s+(.*)$/m) || [, ''])[1];
   const i = ids.indexOf(id);
   const p = pages[i];
-  const rail = `<nav class="fnav" aria-label="${esc(t('sections'))}"><b>${esc(t('tabs.' + view))}</b>${ids.map((x, k) => `<a href="#/${view}/${x}" ${x === id ? 'aria-current="true"' : ''}>${esc(titleOf(pages[k]))}</a>`).join('')}</nav>`;
+  const rail = `<nav class="fnav" aria-label="${esc(t('sections'))} — ${esc(t('tabs.stotram'))}"><b>${esc(t('tabs.' + view))}</b>${ids.map((x, k) => `<a href="#/${view}/${x}" ${x === id ? 'aria-current="true"' : ''}>${esc(titleOf(pages[k]))}</a>`).join('')}</nav>`;
   const bar = foot => `<div class="pgnav${foot ? ' foot' : ''}"><button class="pgb" type="button" data-pp="${view}/${ids[i - 1] || ''}" ${i === 0 ? 'disabled' : ''} aria-label="${esc(t('prevSection'))}">‹</button>
     <span class="pgat">${esc(titleOf(p))}</span><button class="pgb" type="button" data-pp="${view}/${ids[i + 1] || ''}" ${i === ids.length - 1 ? 'disabled' : ''} aria-label="${esc(t('nextSection'))}">›</button>
     <span class="pgof">${esc(t('pageOf', { i: i + 1, n: ids.length }))}</span></div>`;
@@ -419,7 +425,6 @@ function shareUrl(n) { return location.href.split('#')[0] + '#/nama/' + n; }
 function wire() {
   $('#q').addEventListener('input', () => { renderList(); renderBanner(); });
   $('#h-title').addEventListener('click', openIntro);
-  $('#h-title').addEventListener('keydown', e => { if (e.key === 'Enter') openIntro(); });
   $('#i-enter').addEventListener('click', () => closeIntro());
   $('#intro').addEventListener('click', e => {
     if (e.target.id === 'intro') closeIntro();

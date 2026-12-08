@@ -1,0 +1,41 @@
+This repository contains material under several licences. See docs/LICENSING.md
+for the full picture, including third-party sources.
+
+1. CODE — MIT License
+   (index.html, sw.js, src/, scripts/, tests/, assets/styles/, .github/)
+
+   Copyright (c) 2026 The Śrī Viṣṇu Sahasranāma library contributors
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. DATASET AND NEWLY PREPARED CONTENT — Creative Commons Attribution-ShareAlike 4.0
+   (data/, content/, locales/)
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+   The Sanskrit stotram text is derived from Sanskrit Wikisource (CC BY-SA 4.0),
+   so the dataset is shared under the same licence. Telugu translations and
+   editorial notes are original to this project and released under CC BY-SA 4.0.
+
+3. THIRD-PARTY MATERIAL — under its own terms
+   - Sastry's 1927 English translation (data/commentary/, sources/raw/sastry-*):
+     public domain in the United States; see docs/LICENSING.md for other countries.
+   - BORI Critical Edition digital text (sources/raw/bori-ce-13-135.txt): via an
+     MIT-licensed repository (shreevatsa/mahabharata-align-copy).
+   - Fonts (assets/fonts/): SIL Open Font License 1.1 — see assets/fonts/LICENSE.md.
+   - Image (assets/images/seshanarayana-ravi-varma.jpg): public domain.
